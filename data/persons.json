@@ -15418,6 +15418,161 @@
       "id": "sadio-camara",
       "name": {"fr": "Sadio Camara", "en": "Sadio Camara", "de": "Sadio Camara", "draft": ["en", "de"]},
       "status": "draft"
+    },
+    {
+      "id": "claudia-sheinbaum",
+      "name": {
+        "fr": "Claudia Sheinbaum",
+        "en": "Claudia Sheinbaum",
+        "de": "Claudia Sheinbaum",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "edmundo-gonzalez",
+      "name": {
+        "fr": "Edmundo González Urrutia",
+        "en": "Edmundo González Urrutia",
+        "de": "Edmundo González Urrutia",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "maria-corina-machado",
+      "name": {
+        "fr": "María Corina Machado",
+        "en": "María Corina Machado",
+        "de": "María Corina Machado",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "delcy-rodriguez",
+      "name": {
+        "fr": "Delcy Rodríguez",
+        "en": "Delcy Rodríguez",
+        "de": "Delcy Rodríguez",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "daniel-noboa",
+      "name": {"fr": "Daniel Noboa", "en": "Daniel Noboa", "de": "Daniel Noboa", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "ariel-henry",
+      "name": {"fr": "Ariel Henry", "en": "Ariel Henry", "de": "Ariel Henry", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "jimmy-cherizier",
+      "name": {
+        "fr": "Jimmy Chérizier",
+        "en": "Jimmy Chérizier",
+        "de": "Jimmy Chérizier",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "rodrigo-paz",
+      "name": {
+        "fr": "Rodrigo Paz Pereira",
+        "en": "Rodrigo Paz Pereira",
+        "de": "Rodrigo Paz Pereira",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "jorge-quiroga",
+      "name": {"fr": "Jorge Quiroga", "en": "Jorge Quiroga", "de": "Jorge Quiroga", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "luis-arce",
+      "name": {"fr": "Luis Arce", "en": "Luis Arce", "de": "Luis Arce", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "dina-boluarte",
+      "name": {"fr": "Dina Boluarte", "en": "Dina Boluarte", "de": "Dina Boluarte", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "jose-jeri",
+      "name": {"fr": "José Jerí", "en": "José Jerí", "de": "José Jerí", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "jose-antonio-kast",
+      "name": {
+        "fr": "José Antonio Kast",
+        "en": "José Antonio Kast",
+        "de": "José Antonio Kast",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "jeannette-jara",
+      "name": {
+        "fr": "Jeannette Jara",
+        "en": "Jeannette Jara",
+        "de": "Jeannette Jara",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "keiko-fujimori",
+      "name": {
+        "fr": "Keiko Fujimori",
+        "en": "Keiko Fujimori",
+        "de": "Keiko Fujimori",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "roberto-sanchez",
+      "name": {
+        "fr": "Roberto Sánchez",
+        "en": "Roberto Sánchez",
+        "de": "Roberto Sánchez",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "abelardo-de-la-espriella",
+      "name": {
+        "fr": "Abelardo de la Espriella",
+        "en": "Abelardo de la Espriella",
+        "de": "Abelardo de la Espriella",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "ivan-cepeda",
+      "name": {"fr": "Iván Cepeda", "en": "Iván Cepeda", "de": "Iván Cepeda", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "flavio-bolsonaro",
+      "name": {
+        "fr": "Flávio Bolsonaro",
+        "en": "Flávio Bolsonaro",
+        "de": "Flávio Bolsonaro",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
     }
   ]
 }

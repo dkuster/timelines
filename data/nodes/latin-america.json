@@ -4334,6 +4334,484 @@
       "places": ["xapuri"],
       "sources": [{"ref": "wp-en-chico-mendes"}, {"ref": "wp-en-xapuri"}],
       "status": "draft"
+    },
+    {
+      "id": "2024-ecuador-internal-armed-conflict",
+      "title": {
+        "orig": "es",
+        "es": "Conflicto armado interno",
+        "fr": "Déclaration du « conflit armé interne » en Équateur",
+        "en": "Declaration of an “internal armed conflict” in Ecuador",
+        "de": "Ausrufung des „internen bewaffneten Konflikts“ in Ecuador",
+        "draft": ["en", "de"]
+      },
+      "type": "repression",
+      "start": {"date": "2024-01-09"},
+      "summary": {
+        "fr": "Après la prise d'une chaîne de télévision par des hommes armés, Noboa déclare 22 gangs « terroristes » et lance l'armée dans les rues et les prisons : plus de 13 000 arrestations, détentions arbitraires et mauvais traitements dénoncés.",
+        "en": "After gunmen seize a TV channel, Noboa declares 22 gangs “terrorists” and sends the army into the streets and prisons: over 13,000 arrests, with arbitrary detention and ill-treatment denounced.",
+        "de": "Nach der Besetzung eines Fernsehsenders durch Bewaffnete erklärt Noboa 22 Banden zu „Terroristen“ und schickt das Militär auf die Straßen und in die Gefängnisse: über 13 000 Festnahmen, willkürliche Haft und Misshandlungen werden angeprangert.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-states-and-wars"}],
+      "persons": ["daniel-noboa"],
+      "places": ["ecuador"],
+      "sources": [{"ref": "hrw-ecuador-armed-conflict-abuses-2024"}],
+      "status": "draft"
+    },
+    {
+      "id": "2024-first-general-strike-against-milei",
+      "title": {
+        "fr": "Première grève générale contre Milei",
+        "en": "First general strike against Milei",
+        "de": "Erster Generalstreik gegen Milei",
+        "draft": ["en", "de"]
+      },
+      "type": "strike",
+      "start": {"date": "2024-01-24"},
+      "summary": {
+        "fr": "Quarante-cinq jours après l'investiture de Milei, la CGT appelle à une grève générale contre le décret de dérégulation et la « loi omnibus » ; des dizaines de milliers de manifestants marchent sur le Congrès.",
+        "en": "Forty-five days after Milei's inauguration, the CGT calls a general strike against the deregulation decree and the “omnibus law”; tens of thousands march on Congress.",
+        "de": "45 Tage nach Mileis Amtsantritt ruft die CGT zum Generalstreik gegen das Deregulierungsdekret und das „Omnibusgesetz“ auf; Zehntausende ziehen zum Kongress.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-labour-and-social-struggles"}],
+      "persons": ["javier-milei"],
+      "places": ["buenos-aires", "argentina"],
+      "organizations": ["cgt-argentina"],
+      "sources": [{"ref": "wp-en-protests-against-javier-milei"}],
+      "status": "draft"
+    },
+    {
+      "id": "2024-haiti-gang-offensive-and-fall-of-ariel-henry",
+      "title": {
+        "fr": "Offensive des gangs et chute d'Ariel Henry en Haïti",
+        "en": "Gang offensive and fall of Ariel Henry in Haiti",
+        "de": "Bandenoffensive und Sturz von Ariel Henry in Haiti",
+        "draft": ["en", "de"]
+      },
+      "type": "crisis",
+      "start": {"date": "2024-02-29"},
+      "end": {"date": "2024-04-25"},
+      "summary": {
+        "fr": "La coalition de gangs Viv Ansanm attaque aéroport, prisons (plus de 4 700 évadés) et ministères de Port-au-Prince ; le Premier ministre Ariel Henry annonce sa démission et un Conseil présidentiel de transition prend le pouvoir le 25 avril.",
+        "en": "The Viv Ansanm gang coalition attacks Port-au-Prince's airport, prisons (over 4,700 escapees) and ministries; Prime Minister Ariel Henry announces his resignation and a Transitional Presidential Council takes power on 25 April.",
+        "de": "Die Bandenkoalition Viv Ansanm greift Flughafen, Gefängnisse (über 4700 Ausbrecher) und Ministerien in Port-au-Prince an; Premierminister Ariel Henry kündigt seinen Rücktritt an, am 25. April übernimmt ein Präsidialer Übergangsrat die Macht.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-states-and-wars"}],
+      "persons": ["ariel-henry", "jimmy-cherizier"],
+      "places": ["port-au-prince", "haiti"],
+      "organizations": ["viv-ansanm"],
+      "sources": [{"ref": "wp-en-viv-ansanm"}, {"ref": "wp-en-transitional-presidential-council"}],
+      "status": "draft"
+    },
+    {
+      "id": "2024-election-of-claudia-sheinbaum",
+      "title": {
+        "fr": "Élection de Claudia Sheinbaum",
+        "en": "Election of Claudia Sheinbaum",
+        "de": "Wahl von Claudia Sheinbaum",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2024-06-02"},
+      "summary": {
+        "fr": "La candidate de Morena, héritière de López Obrador, est élue présidente du Mexique avec 61 % des voix, record historique, et sa coalition obtient la majorité des deux tiers à la Chambre des députés.",
+        "en": "Morena's candidate, López Obrador's heir, is elected president of Mexico with a record 61% of the vote, and her coalition wins a two-thirds majority in the Chamber of Deputies.",
+        "de": "Die Kandidatin von Morena, Erbin López Obradors, wird mit dem Rekordergebnis von 61 % zur Präsidentin Mexikos gewählt; ihre Koalition erringt die Zweidrittelmehrheit in der Abgeordnetenkammer.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-states-and-wars"}],
+      "persons": ["claudia-sheinbaum"],
+      "places": ["mexico"],
+      "organizations": ["morena"],
+      "sources": [{"ref": "wp-en-2024-mexican-general-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2024-ley-bases-and-repression-at-congress",
+      "title": {
+        "orig": "es",
+        "es": "Ley Bases",
+        "fr": "Vote de la loi Bases et répression devant le Congrès",
+        "en": "Ley Bases vote and repression outside Congress",
+        "de": "Abstimmung über das Ley Bases und Repression vor dem Kongress",
+        "draft": ["en", "de"]
+      },
+      "type": "law",
+      "start": {"date": "2024-06-12"},
+      "summary": {
+        "fr": "Le Sénat adopte à une voix près la loi Bases de Milei (privatisations, pouvoirs délégués, précarisation du travail) ; dehors, la police disperse les manifestants aux gaz et canons à eau, avec des centaines de blessés selon la CIDH et des dizaines d'arrestations.",
+        "en": "The Senate passes Milei's Ley Bases (privatisations, delegated powers, more precarious labour) by one vote; outside, police disperse protesters with tear gas and water cannon, injuring hundreds according to the IACHR, with dozens arrested.",
+        "de": "Der Senat verabschiedet Mileis Ley Bases (Privatisierungen, Sondervollmachten, prekärere Arbeit) mit einer Stimme Mehrheit; draußen löst die Polizei die Proteste mit Tränengas und Wasserwerfern auf, laut CIDH mit Hunderten Verletzten und Dutzenden Festnahmen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-labour-and-social-struggles"}, {"id": "latin-america-states-and-wars"}],
+      "persons": ["javier-milei"],
+      "places": ["buenos-aires", "argentina"],
+      "sources": [{"ref": "wp-en-protests-against-javier-milei"}],
+      "status": "draft"
+    },
+    {
+      "id": "2024-venezuelan-election-and-post-electoral-crisis",
+      "title": {
+        "fr": "Présidentielle et crise post-électorale au Venezuela",
+        "en": "Venezuelan presidential election and post-electoral crisis",
+        "de": "Präsidentschaftswahl und Nachwahlkrise in Venezuela",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2024-07-28"},
+      "end": {"date": "2025-01-10"},
+      "summary": {
+        "fr": "Le CNE proclame Maduro réélu sans publier les procès-verbaux, que l'opposition dit favorables à Edmundo González ; les manifestations sont réprimées (plus de 20 morts, plus de 2 000 arrestations), González s'exile et Maduro est investi le 10 janvier 2025.",
+        "en": "The CNE declares Maduro re-elected without publishing the tally sheets, which the opposition says favour Edmundo González; protests are crushed (over 20 dead, over 2,000 arrests), González goes into exile and Maduro is sworn in on 10 January 2025.",
+        "de": "Der CNE erklärt Maduro ohne Veröffentlichung der Wahlprotokolle zum Sieger, die laut Opposition Edmundo González vorn sehen; Proteste werden niedergeschlagen (über 20 Tote, über 2000 Festnahmen), González geht ins Exil, Maduro wird am 10. Januar 2025 vereidigt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-states-and-wars"}],
+      "persons": ["nicolas-maduro", "edmundo-gonzalez", "maria-corina-machado"],
+      "places": ["caracas", "venezuela"],
+      "organizations": ["psuv"],
+      "sources": [{"ref": "wp-en-2024-venezuelan-political-crisis"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-bolivian-general-election",
+      "title": {
+        "fr": "Élections générales boliviennes : fin de l'ère du MAS",
+        "en": "Bolivian general election: end of the MAS era",
+        "de": "Bolivianische Parlaments- und Präsidentschaftswahl: Ende der MAS-Ära",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2025-08-17"},
+      "end": {"date": "2025-10-19"},
+      "summary": {
+        "fr": "Sur fond de pénuries et de scission entre Arce et Morales, le MAS s'effondre (moins de 12 % pour ses deux candidats) ; le second tour du 19 octobre oppose deux droites et porte Rodrigo Paz à la présidence, après vingt ans de gouvernements du MAS.",
+        "en": "Amid shortages and the Arce–Morales split, the MAS collapses (under 12% for its two candidates); the 19 October runoff pits two right-wing candidates and brings Rodrigo Paz to power after twenty years of MAS governments.",
+        "de": "Vor dem Hintergrund von Versorgungsengpässen und der Spaltung zwischen Arce und Morales bricht die MAS ein (unter 12 % für ihre beiden Kandidaten); die Stichwahl am 19. Oktober zwischen zwei Rechten bringt nach zwanzig Jahren MAS-Regierung Rodrigo Paz an die Macht.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-states-and-wars"}],
+      "persons": ["rodrigo-paz", "jorge-quiroga", "luis-arce", "evo-morales"],
+      "places": ["bolivia", "la-paz"],
+      "organizations": ["mas-ipsp"],
+      "sources": [{"ref": "wp-en-2025-bolivian-general-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-us-strikes-on-boats-in-the-caribbean-and-pacific",
+      "title": {
+        "fr": "Frappes américaines contre des bateaux dans les Caraïbes et le Pacifique",
+        "en": "US strikes on boats in the Caribbean and Pacific",
+        "de": "US-Angriffe auf Boote in der Karibik und im Pazifik",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "2025-09-02"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Au nom d'un « conflit armé » contre les cartels, l'armée américaine détruit des embarcations accusées de trafic de drogue, sans procès ni preuves publiées : au moins 110 morts fin 2025, sur fond de déploiement naval face au Venezuela.",
+        "en": "Citing an “armed conflict” with cartels, the US military destroys boats accused of drug trafficking, without trial or published evidence: at least 110 dead by the end of 2025, alongside a naval build-up facing Venezuela.",
+        "de": "Unter Berufung auf einen „bewaffneten Konflikt“ mit Kartellen zerstört das US-Militär angebliche Drogenboote ohne Prozess oder veröffentlichte Beweise: mindestens 110 Tote bis Ende 2025, begleitet von einem Flottenaufmarsch vor Venezuela.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-imperialism"}, {"id": "united-states-empire"}],
+      "persons": ["donald-trump", "nicolas-maduro"],
+      "places": ["venezuela"],
+      "sources": [{"ref": "pbs-us-strikes-alleged-drug-boats"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-conviction-of-jair-bolsonaro",
+      "title": {
+        "fr": "Condamnation de Jair Bolsonaro",
+        "en": "Conviction of Jair Bolsonaro",
+        "de": "Verurteilung von Jair Bolsonaro",
+        "draft": ["en", "de"]
+      },
+      "type": "trial",
+      "start": {"date": "2025-09-11"},
+      "summary": {
+        "fr": "La Cour suprême brésilienne condamne l'ancien président à 27 ans de prison pour sa participation au complot putschiste de 2022-2023 visant à empêcher l'investiture de Lula.",
+        "en": "Brazil's Supreme Court sentences the former president to 27 years in prison for his part in the 2022–2023 coup plot to prevent Lula's inauguration.",
+        "de": "Der Oberste Gerichtshof Brasiliens verurteilt den Ex-Präsidenten wegen seiner Beteiligung am Putschplan 2022–2023 gegen Lulas Amtsantritt zu 27 Jahren Haft.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-states-and-wars"}],
+      "persons": ["jair-bolsonaro"],
+      "places": ["brasilia"],
+      "sources": [{"ref": "wp-en-2026-brazilian-general-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-ecuadorian-national-strike",
+      "title": {
+        "orig": "es",
+        "es": "Paro nacional 2025",
+        "fr": "Grève nationale de la CONAIE en Équateur",
+        "en": "CONAIE national strike in Ecuador",
+        "de": "Nationalstreik der CONAIE in Ecuador",
+        "draft": ["en", "de"]
+      },
+      "type": "strike",
+      "start": {"date": "2025-09-22"},
+      "end": {"date": "2025-10-22"},
+      "summary": {
+        "fr": "Contre la suppression de la subvention au diesel (de 1,80 à 2,80 dollars le gallon), la CONAIE lance une grève avec barrages routiers ; après 31 jours, trois morts et une répression militaire, elle lève le mouvement sans avoir obtenu le retrait du décret.",
+        "en": "Against the removal of the diesel subsidy (from $1.80 to $2.80 a gallon), CONAIE launches a strike with road blockades; after 31 days, three deaths and military repression, it calls it off without winning the decree's withdrawal.",
+        "de": "Gegen die Streichung der Dieselsubvention (von 1,80 auf 2,80 Dollar pro Gallone) ruft die CONAIE zum Streik mit Straßenblockaden auf; nach 31 Tagen, drei Toten und militärischer Repression bricht sie ihn ab, ohne die Rücknahme des Dekrets zu erreichen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "latin-america-labour-and-social-struggles"},
+        {"id": "latin-america-slavery-and-indigenous-peoples"}
+      ],
+      "persons": ["daniel-noboa"],
+      "places": ["ecuador"],
+      "organizations": ["conaie"],
+      "sources": [{"ref": "mercopress-conaie-ends-strike-2025"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-removal-of-dina-boluarte",
+      "title": {
+        "orig": "es",
+        "es": "Vacancia de Dina Boluarte",
+        "fr": "Destitution de Dina Boluarte",
+        "en": "Removal of Dina Boluarte",
+        "de": "Amtsenthebung von Dina Boluarte",
+        "draft": ["en", "de"]
+      },
+      "type": "government",
+      "start": {"date": "2025-10-10"},
+      "summary": {
+        "fr": "Sur fond de vague d'extorsions et de manifestations contre l'insécurité, le Congrès péruvien destitue pour « incapacité morale permanente » la présidente arrivée au pouvoir après la chute de Castillo ; son président José Jerí lui succède.",
+        "en": "Amid a wave of extortion and protests against insecurity, Peru's Congress removes for “permanent moral incapacity” the president who took power after Castillo's fall; its president José Jerí succeeds her.",
+        "de": "Vor dem Hintergrund einer Erpressungswelle und Protesten gegen die Unsicherheit setzt der peruanische Kongress die nach Castillos Sturz ins Amt gekommene Präsidentin wegen „dauerhafter moralischer Unfähigkeit“ ab; Kongresspräsident José Jerí folgt ihr nach.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-states-and-wars"}, {"id": "2022-castillo-crisis-and-repression"}],
+      "persons": ["dina-boluarte", "jose-jeri"],
+      "places": ["lima", "peru"],
+      "sources": [{"ref": "idea-peru-october-2025"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-argentine-legislative-election",
+      "title": {
+        "fr": "Victoire de Milei aux législatives de mi-mandat",
+        "en": "Milei's victory in the midterm elections",
+        "de": "Mileis Sieg bei den Zwischenwahlen",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2025-10-26"},
+      "summary": {
+        "fr": "Après une défaite dans la province de Buenos Aires et une aide de 20 milliards de dollars liée par Trump au résultat, La Libertad Avanza obtient environ 41 % et prive l'opposition de la minorité de blocage contre ses vetos ; l'abstention bat un record.",
+        "en": "After a defeat in Buenos Aires province and a $20 billion US lifeline that Trump tied to the result, La Libertad Avanza wins about 41% and strips the opposition of its power to override vetoes; turnout hits a record low.",
+        "de": "Nach einer Niederlage in der Provinz Buenos Aires und einer von Trump an das Ergebnis geknüpften US-Hilfe von 20 Milliarden Dollar erreicht La Libertad Avanza rund 41 % und nimmt der Opposition die Möglichkeit, Vetos zu überstimmen; die Wahlbeteiligung ist so niedrig wie nie.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-states-and-wars"}, {"id": "latin-america-imperialism"}],
+      "persons": ["javier-milei", "donald-trump"],
+      "places": ["argentina"],
+      "organizations": ["la-libertad-avanza"],
+      "sources": [{"ref": "wp-en-2025-argentine-legislative-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-ecuadorian-referendum",
+      "title": {
+        "fr": "Rejet du référendum de Noboa",
+        "en": "Rejection of Noboa's referendum",
+        "de": "Ablehnung von Noboas Referendum",
+        "draft": ["en", "de"]
+      },
+      "type": "vote",
+      "start": {"date": "2025-11-16"},
+      "summary": {
+        "fr": "Un mois après la grève, les Équatoriens rejettent les quatre questions de Noboa, dont le retour de bases militaires étrangères (près de 61 % de non) et une Assemblée constituante (près de 62 % de non).",
+        "en": "A month after the strike, Ecuadorians reject all four of Noboa's questions, including the return of foreign military bases (about 61% no) and a constituent assembly (about 62% no).",
+        "de": "Einen Monat nach dem Streik lehnen die Ecuadorianer alle vier Fragen Noboas ab, darunter die Rückkehr ausländischer Militärbasen (rund 61 % Nein) und eine verfassunggebende Versammlung (rund 62 % Nein).",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-states-and-wars"}, {"id": "latin-america-imperialism"}],
+      "persons": ["daniel-noboa"],
+      "places": ["ecuador"],
+      "sources": [{"ref": "idea-ecuador-november-2025"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-election-of-jose-antonio-kast",
+      "title": {
+        "fr": "Élection de José Antonio Kast",
+        "en": "Election of José Antonio Kast",
+        "de": "Wahl von José Antonio Kast",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2025-12-14"},
+      "summary": {
+        "fr": "Le candidat d'extrême droite, admirateur déclaré de Pinochet, bat au second tour la communiste Jeannette Jara avec environ 58 % des voix : le plus fort basculement à droite du Chili depuis la fin de la dictature.",
+        "en": "The far-right candidate, an avowed admirer of Pinochet, defeats communist Jeannette Jara in the runoff with about 58% of the vote: Chile's sharpest shift to the right since the end of the dictatorship.",
+        "de": "Der rechtsextreme Kandidat, bekennender Bewunderer Pinochets, schlägt in der Stichwahl die Kommunistin Jeannette Jara mit rund 58 %: der stärkste Rechtsruck Chiles seit dem Ende der Diktatur.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-states-and-wars"}],
+      "persons": ["jose-antonio-kast", "jeannette-jara"],
+      "places": ["chile"],
+      "organizations": ["communist-party-of-chile"],
+      "sources": [{"ref": "wp-en-2025-chilean-presidential-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-delcy-rodriguez-interim-government",
+      "title": {
+        "fr": "Gouvernement intérimaire de Delcy Rodríguez",
+        "en": "Interim government of Delcy Rodríguez",
+        "de": "Übergangsregierung von Delcy Rodríguez",
+        "draft": ["en", "de"]
+      },
+      "type": "government",
+      "start": {"date": "2026-01-05"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Après l'enlèvement de Maduro, sa vice-présidente gouverne sous pression américaine : réforme de la loi sur les hydrocarbures pour attirer les capitaux étrangers, amnistie, levée progressive des sanctions et retour de l'ambassade des États-Unis.",
+        "en": "After Maduro's abduction, his vice-president governs under US pressure: a hydrocarbons law reform to attract foreign capital, an amnesty, gradual lifting of sanctions and the return of the US embassy.",
+        "de": "Nach der Entführung Maduros regiert seine Vizepräsidentin unter US-Druck: Reform des Kohlenwasserstoffgesetzes für ausländisches Kapital, Amnestie, schrittweise Aufhebung der Sanktionen und Rückkehr der US-Botschaft.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-states-and-wars"}, {"id": "latin-america-imperialism"}],
+      "persons": ["delcy-rodriguez", "nicolas-maduro"],
+      "places": ["caracas", "venezuela"],
+      "organizations": ["psuv"],
+      "sources": [{"ref": "emol-delcy-rodriguez-government-chronology"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-us-oil-blockade-of-cuba",
+      "title": {
+        "fr": "Blocus pétrolier américain contre Cuba",
+        "en": "US oil blockade of Cuba",
+        "de": "US-Ölblockade gegen Kuba",
+        "draft": ["en", "de"]
+      },
+      "type": "crisis",
+      "start": {"date": "2026-01"},
+      "summary": {
+        "fr": "Après avoir coupé le pétrole vénézuélien, Washington menace de droits de douane tout pays qui livre du pétrole à Cuba : coupures de courant de longues heures, rationnement du carburant, transports et écoles réduits, menace de crise humanitaire.",
+        "en": "Having cut off Venezuelan oil, Washington threatens tariffs on any country supplying oil to Cuba: hours-long blackouts, fuel rationing, reduced transport and schooling, and the threat of a humanitarian crisis.",
+        "de": "Nachdem es venezolanisches Öl abgeschnitten hat, droht Washington jedem Land mit Zöllen, das Kuba Öl liefert: stundenlange Stromausfälle, Treibstoffrationierung, eingeschränkter Verkehr und Unterricht, drohende humanitäre Krise.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-imperialism"}, {"id": "latin-america-economy-and-disasters"}],
+      "persons": ["donald-trump"],
+      "places": ["cuba"],
+      "sources": [{"ref": "aljazeera-cuba-us-blockade-2026"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-milei-labour-reform-and-general-strike",
+      "title": {
+        "orig": "es",
+        "es": "Ley de Modernización Laboral",
+        "fr": "Réforme du travail de Milei et grève générale",
+        "en": "Milei's labour reform and general strike",
+        "de": "Mileis Arbeitsmarktreform und Generalstreik",
+        "draft": ["en", "de"]
+      },
+      "type": "law",
+      "start": {"date": "2026-02-27"},
+      "summary": {
+        "fr": "Malgré la grève générale du 19 février et des heurts devant le Congrès, le Sénat adopte définitivement (42 voix contre 28) la loi qui facilite les licenciements, permet des journées de 12 heures et restreint le droit de grève.",
+        "en": "Despite the 19 February general strike and clashes outside Congress, the Senate gives final approval (42 to 28) to the law that eases dismissals, allows 12-hour workdays and restricts the right to strike.",
+        "de": "Trotz des Generalstreiks vom 19. Februar und Zusammenstößen vor dem Kongress verabschiedet der Senat endgültig (42 zu 28) das Gesetz, das Entlassungen erleichtert, 12-Stunden-Tage erlaubt und das Streikrecht einschränkt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-labour-and-social-struggles"}, {"id": "latin-america-states-and-wars"}],
+      "persons": ["javier-milei"],
+      "places": ["buenos-aires", "argentina"],
+      "organizations": ["cgt-argentina"],
+      "sources": [
+        {"ref": "fortune-argentina-general-strike-2026-02"},
+        {"ref": "aljazeera-argentina-labour-reform-senate-2026"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2026-peruvian-general-election",
+      "title": {
+        "fr": "Élection de Keiko Fujimori au Pérou",
+        "en": "Election of Keiko Fujimori in Peru",
+        "de": "Wahl von Keiko Fujimori in Peru",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2026-04-12"},
+      "end": {"date": "2026-06-07"},
+      "summary": {
+        "fr": "Après le septième président en neuf ans, la fille de l'ancien dictateur l'emporte au second tour du 7 juin avec 50,13 % contre Roberto Sánchez, allié de Pedro Castillo, qui reconnaît sa défaite le 6 juillet.",
+        "en": "After the seventh president in nine years, the former dictator's daughter wins the 7 June runoff with 50.13% against Roberto Sánchez, an ally of Pedro Castillo, who concedes on 6 July.",
+        "de": "Nach dem siebten Präsidenten in neun Jahren gewinnt die Tochter des Ex-Diktators die Stichwahl am 7. Juni mit 50,13 % gegen Roberto Sánchez, einen Verbündeten Pedro Castillos, der am 6. Juli seine Niederlage einräumt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-states-and-wars"}],
+      "persons": ["keiko-fujimori", "roberto-sanchez"],
+      "places": ["peru"],
+      "sources": [{"ref": "wp-en-2026-peruvian-general-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-colombian-presidential-election",
+      "title": {
+        "fr": "Élection d'Abelardo de la Espriella en Colombie",
+        "en": "Election of Abelardo de la Espriella in Colombia",
+        "de": "Wahl von Abelardo de la Espriella in Kolumbien",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2026-05-31"},
+      "end": {"date": "2026-06-21"},
+      "summary": {
+        "fr": "Après le premier gouvernement de gauche de Petro, le candidat de droite dure bat de justesse Iván Cepeda, candidat du Pacte historique, au second tour du 21 juin (49,7 % contre 48,7 %).",
+        "en": "After Petro's first left-wing government, the hard-right candidate narrowly beats Iván Cepeda, the Historic Pact candidate, in the 21 June runoff (49.7% to 48.7%).",
+        "de": "Nach Petros erster Linksregierung schlägt der Kandidat der harten Rechten in der Stichwahl am 21. Juni knapp Iván Cepeda vom Historischen Pakt (49,7 % zu 48,7 %).",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-states-and-wars"}],
+      "persons": ["abelardo-de-la-espriella", "ivan-cepeda"],
+      "places": ["colombia"],
+      "sources": [{"ref": "wp-en-2026-colombian-presidential-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-re-election-of-lula",
+      "title": {
+        "fr": "Réélection de Lula",
+        "en": "Re-election of Lula",
+        "de": "Wiederwahl Lulas",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2026-10-04"},
+      "end": {"date": "2026-10-25"},
+      "summary": {
+        "fr": "Distancé au premier tour par Flávio Bolsonaro, fils de l'ex-président emprisonné, Lula l'emporte au second tour du 25 octobre avec environ 51,8 % et obtient un quatrième mandat.",
+        "en": "Trailing Flávio Bolsonaro, son of the jailed former president, in the first round, Lula wins the 25 October runoff with about 51.8% and secures a fourth term.",
+        "de": "Im ersten Wahlgang hinter Flávio Bolsonaro, dem Sohn des inhaftierten Ex-Präsidenten, gewinnt Lula die Stichwahl am 25. Oktober mit rund 51,8 % und sichert sich eine vierte Amtszeit.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "latin-america-states-and-wars"}],
+      "persons": ["lula", "flavio-bolsonaro"],
+      "places": ["brazil"],
+      "sources": [
+        {"ref": "riotimes-brazil-election-results-2026"},
+        {"ref": "wp-en-2026-brazilian-general-election"}
+      ],
+      "status": "draft"
     }
   ]
 }

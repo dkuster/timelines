@@ -9156,6 +9156,87 @@
       },
       "type": "party",
       "status": "draft"
+    },
+    {
+      "id": "cgt-argentina",
+      "name": {
+        "orig": "es",
+        "es": "Confederación General del Trabajo de la República Argentina",
+        "fr": "Confédération générale du travail (Argentine)",
+        "en": "General Confederation of Labour (Argentina)",
+        "de": "Allgemeiner Gewerkschaftsbund (Argentinien)",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["CGT"],
+      "type": "union",
+      "status": "draft"
+    },
+    {
+      "id": "conaie",
+      "name": {
+        "orig": "es",
+        "es": "Confederación de Nacionalidades Indígenas del Ecuador",
+        "fr": "Confédération des nationalités indigènes de l'Équateur",
+        "en": "Confederation of Indigenous Nationalities of Ecuador",
+        "de": "Konföderation der indigenen Nationalitäten Ecuadors",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["CONAIE"],
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "viv-ansanm",
+      "name": {
+        "orig": "ht",
+        "ht": "Viv Ansanm",
+        "fr": "Viv Ansanm",
+        "en": "Viv Ansanm",
+        "de": "Viv Ansanm",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "morena",
+      "name": {
+        "orig": "es",
+        "es": "Movimiento Regeneración Nacional",
+        "fr": "Morena",
+        "en": "Morena",
+        "de": "Morena",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "la-libertad-avanza",
+      "name": {
+        "orig": "es",
+        "es": "La Libertad Avanza",
+        "fr": "La Libertad Avanza",
+        "en": "La Libertad Avanza",
+        "de": "La Libertad Avanza",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "mas-ipsp",
+      "name": {
+        "orig": "es",
+        "es": "Movimiento al Socialismo – Instrumento Político por la Soberanía de los Pueblos",
+        "fr": "Mouvement vers le socialisme",
+        "en": "Movement for Socialism",
+        "de": "Bewegung zum Sozialismus",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["MAS"],
+      "type": "party",
+      "status": "draft"
     }
   ]
 }

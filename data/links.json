@@ -4443,6 +4443,33 @@
       "status": "draft",
       "provenance": {"by": "claude", "date": "2026-11-26"},
       "justification": "Le roman montre les réfugiés de la Nakba réduits à l'exil clandestin."
+    },
+    {
+      "id": "2026-capture-of-maduro-leads-to-us-oil-blockade-of-cuba",
+      "from": "node:2026-capture-of-nicolas-maduro",
+      "to": "node:2026-us-oil-blockade-of-cuba",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "La capture de Maduro permet à Washington de couper le pétrole vénézuélien qui couvrait un tiers des importations cubaines."
+    },
+    {
+      "id": "2026-capture-of-maduro-leads-to-delcy-rodriguez-government",
+      "from": "node:2026-capture-of-nicolas-maduro",
+      "to": "node:2026-delcy-rodriguez-interim-government",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "La Cour suprême confie l'intérim à la vice-présidente au lendemain de l'enlèvement de Maduro."
+    },
+    {
+      "id": "2025-ecuadorian-national-strike-leads-to-referendum-rejection",
+      "from": "node:2025-ecuadorian-national-strike",
+      "to": "node:2025-ecuadorian-referendum",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Le référendum, rejeté un mois après la grève réprimée, sanctionne le gouvernement qui l'a brisée."
     }
   ]
 }
