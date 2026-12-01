@@ -15679,6 +15679,44 @@
       "name": {"orig": "de", "fr": "Siegmund", "en": "Siegmund", "de": "Siegmund"},
       "full_name": {"orig": "de", "fr": "Ulrich Siegmund", "en": "Ulrich Siegmund", "de": "Ulrich Siegmund"},
       "status": "draft"
+    },
+    {
+      "id": "prabowo-subianto",
+      "name": {
+        "fr": "Prabowo Subianto",
+        "en": "Prabowo Subianto",
+        "de": "Prabowo Subianto",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "sanae-takaichi",
+      "name": {
+        "fr": "Sanae Takaichi",
+        "en": "Sanae Takaichi",
+        "de": "Sanae Takaichi",
+        "draft": ["en", "de"],
+        "orig": "ja",
+        "ja": "高市早苗"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "tarique-rahman",
+      "name": {
+        "fr": "Tarique Rahman",
+        "en": "Tarique Rahman",
+        "de": "Tarique Rahman",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "balen-shah",
+      "name": {"fr": "Balen Shah", "en": "Balen Shah", "de": "Balen Shah", "draft": ["en", "de"]},
+      "aliases": ["Balendra Shah"],
+      "status": "draft"
     }
   ]
 }

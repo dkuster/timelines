@@ -19,7 +19,7 @@
     {"id": "hungary", "group": 2, "last_checked": "2026-04"},
     {"id": "russia", "group": 3, "last_checked": "2026-08"},
     {"id": "china", "group": 3, "last_checked": "2025-11"},
-    {"id": "asia", "group": 3, "last_checked": "2025-08"},
+    {"id": "asia", "group": 3, "last_checked": "2026-10", "checked_on": "2026-12-01"},
     {"id": "united-states", "group": 3, "last_checked": "2026-04"},
     {"id": "trotskyism", "group": 3, "last_checked": "2026-10", "checked_on": "2026-12-01"},
     {"id": "bolshevism", "active": false, "note": "période close (fin 1927)"},

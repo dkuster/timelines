@@ -3739,6 +3739,323 @@
       "places": ["kathmandu"],
       "sources": [{"ref": "idea-democracy-tracker-nepal-2025-09"}],
       "status": "draft"
+    },
+    {
+      "id": "2025-indonesian-protests",
+      "title": {
+        "fr": "Révolte d'août 2025 en Indonésie",
+        "en": "August 2025 Indonesian protests",
+        "de": "Proteste in Indonesien im August 2025",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2025-08-25"},
+      "end": {"date": "2025-09"},
+      "summary": {
+        "fr": "La hausse des indemnités des députés, en pleine vague de licenciements, soulève la rue ; la mort d'Affan Kurniawan, livreur écrasé par un blindé de la police, étend la révolte au pays. 7 à 10 morts ; Prabowo retire ces avantages et renvoie la ministre Sri Mulyani le 8 septembre.",
+        "en": "A rise in MPs' allowances amid mass layoffs sparks protests; the death of Affan Kurniawan, a delivery rider run over by a police armoured vehicle, spreads the revolt nationwide. 7 to 10 dead; Prabowo withdraws the perks and dismisses finance minister Sri Mulyani on 8 September.",
+        "de": "Höhere Abgeordnetenzulagen inmitten von Massenentlassungen lösen Proteste aus; der Tod des Kuriers Affan Kurniawan, von einem Polizeipanzerwagen überrollt, weitet die Revolte aus. 7 bis 10 Tote; Prabowo streicht die Privilegien und entlässt am 8. September Finanzministerin Sri Mulyani.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "asia-labour-and-social-struggles"}],
+      "persons": ["prabowo-subianto"],
+      "places": ["jakarta"],
+      "sources": [
+        {"ref": "jakartapost-2025-08-31-five-things-unrest"},
+        {"ref": "aljazeera-2025-09-09-prabowo-reshuffle"},
+        {"ref": "wp-en-2025-indonesian-protests"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-philippine-anti-corruption-protests",
+      "title": {
+        "fr": "Manifestations contre la corruption aux Philippines",
+        "en": "2025 Philippine anti-corruption protests",
+        "de": "Antikorruptionsproteste auf den Philippinen 2025",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Trillion Peso March", "Baha sa Luneta"],
+      "type": "demonstration",
+      "start": {"date": "2025-09-21"},
+      "summary": {
+        "fr": "Le scandale des chantiers fictifs contre les inondations rassemble des dizaines de milliers de manifestants à Manille ; des jeunes affrontent la police près du palais présidentiel, plus de 200 arrestations. Les présidents de la Chambre et du Sénat tombent ; nouveaux rassemblements le 30 novembre.",
+        "en": "The scandal of ghost flood-control projects brings tens of thousands of protesters to Manila; young people clash with police near Malacañang Palace, with more than 200 arrests. The heads of the House and Senate fall; further rallies follow on 30 November.",
+        "de": "Der Skandal um fiktive Hochwasserschutzprojekte bringt Zehntausende in Manila auf die Straße; Jugendliche liefern sich nahe dem Malacañang-Palast Zusammenstöße mit der Polizei, über 200 Festnahmen. Die Präsidenten von Repräsentantenhaus und Senat stürzen; am 30. November folgen weitere Kundgebungen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "asia-labour-and-social-struggles"}],
+      "places": ["manila"],
+      "sources": [
+        {"ref": "aljazeera-2025-09-22-philippines-anticorruption-arrests"},
+        {"ref": "wp-en-trillion-peso-march"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-afghanistan-pakistan-war",
+      "title": {
+        "fr": "Guerre afghano-pakistanaise",
+        "en": "Afghanistan–Pakistan war",
+        "de": "Afghanisch-pakistanischer Krieg",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "2025-10-09"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Des frappes pakistanaises sur Kaboul visant les talibans pakistanais (TTP) ouvrent des combats frontaliers ; la trêve conclue à Doha le 19 octobre ne tient pas et, le 27 février 2026, Islamabad déclare une « guerre ouverte » au gouvernement taliban et bombarde Kaboul et Kandahar.",
+        "en": "Pakistani strikes on Kabul targeting the Pakistani Taliban (TTP) open border fighting; the truce agreed in Doha on 19 October fails and on 27 February 2026 Islamabad declares “open war” on the Taliban government, bombing Kabul and Kandahar.",
+        "de": "Pakistanische Luftangriffe auf Kabul gegen die pakistanischen Taliban (TTP) eröffnen Grenzkämpfe; der am 19. Oktober in Doha vereinbarte Waffenstillstand hält nicht, und am 27. Februar 2026 erklärt Islamabad der Taliban-Regierung den „offenen Krieg“ und bombardiert Kabul und Kandahar.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "asia-states-and-wars"}, {"id": "world-wars"}],
+      "places": ["kabul", "pakistan"],
+      "organizations": ["taliban"],
+      "sources": [
+        {"ref": "wp-en-2025-afghanistan-pakistan-conflict"},
+        {"ref": "ecoi-2026-03-pakistan-open-war-afghanistan"},
+        {"ref": "aljazeera-2026-04-02-pakistan-afghanistan-talks"},
+        {"ref": "wp-en-2026-afghanistan-pakistan-war"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-indian-labour-codes",
+      "title": {
+        "fr": "Mise en vigueur des codes du travail en Inde",
+        "en": "India's labour codes come into force",
+        "de": "Inkrafttreten der Arbeitsgesetzbücher in Indien",
+        "draft": ["en", "de"]
+      },
+      "type": "law",
+      "start": {"date": "2025-11-21"},
+      "summary": {
+        "fr": "Malgré les syndicats, le gouvernement Modi met en vigueur quatre codes qui remplacent 29 lois du travail : l'autorisation préalable des licenciements ne vaut plus qu'au-delà de 300 salariés (contre 100), les horaires sont assouplis ; les syndicats y voient une attaque contre le droit de grève.",
+        "en": "Despite union opposition, the Modi government brings into force four codes replacing 29 labour laws: prior approval for layoffs now applies only above 300 workers (instead of 100) and working hours are loosened; unions see an attack on the right to strike.",
+        "de": "Trotz gewerkschaftlichen Widerstands setzt die Regierung Modi vier Gesetzbücher in Kraft, die 29 Arbeitsgesetze ersetzen: Entlassungen bedürfen erst ab 300 Beschäftigten (statt 100) einer Genehmigung, Arbeitszeiten werden flexibilisiert; die Gewerkschaften sehen das Streikrecht angegriffen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "asia-labour-and-social-struggles"}],
+      "persons": ["narendra-modi"],
+      "places": ["delhi"],
+      "organizations": ["bjp"],
+      "sources": [
+        {"ref": "aljazeera-2025-11-21-india-labour-codes"},
+        {"ref": "industriall-2026-02-india-general-strike"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-south-and-southeast-asia-floods",
+      "title": {
+        "fr": "Cyclones et inondations de fin 2025 en Asie du Sud et du Sud-Est",
+        "en": "Late 2025 South and Southeast Asia floods",
+        "de": "Wirbelstürme und Überschwemmungen in Süd- und Südostasien Ende 2025",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Cyclone Ditwah", "Cyclone Senyar"],
+      "type": "disaster",
+      "start": {"date": "2025-11-17"},
+      "end": {"date": "2025-12-03"},
+      "summary": {
+        "fr": "Les cyclones Senyar et Ditwah et des pluies extrêmes inondent Sumatra, le sud de la Thaïlande, la Malaisie et le Sri Lanka : plus de 1 600 morts, dont plus de 830 en Indonésie, et près de 11 millions de sinistrés.",
+        "en": "Cyclones Senyar and Ditwah and extreme rainfall flood Sumatra, southern Thailand, Malaysia and Sri Lanka: more than 1,600 dead, over 830 of them in Indonesia, and nearly 11 million people affected.",
+        "de": "Die Wirbelstürme Senyar und Ditwah und extreme Regenfälle überfluten Sumatra, Südthailand, Malaysia und Sri Lanka: mehr als 1.600 Tote, davon über 830 in Indonesien, und fast 11 Millionen Betroffene.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "asia-economy-and-disasters"}, {"id": "world-disasters"}, {"id": "world-ecology"}],
+      "places": ["aceh", "colombo"],
+      "sources": [{"ref": "ungeneva-2025-12-asia-storms"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-thai-cambodian-border-war",
+      "title": {
+        "fr": "Guerre frontalière Thaïlande-Cambodge de décembre 2025",
+        "en": "December 2025 Cambodian–Thai border war",
+        "de": "Thailändisch-kambodschanischer Grenzkrieg im Dezember 2025",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "2025-12-07"},
+      "end": {"date": "2025-12-27"},
+      "summary": {
+        "fr": "Les combats de juillet reprennent malgré l'accord signé à Kuala Lumpur en octobre en présence de Trump : vingt jours de guerre font plus de 100 morts et plus d'un demi-million de déplacés, avant un cessez-le-feu le 27 décembre. Le nationalisme porte le Bhumjaithai aux élections thaïes de février.",
+        "en": "The July fighting resumes despite the accord signed in Kuala Lumpur in October in Trump's presence: twenty days of war leave more than 100 dead and over half a million displaced before a ceasefire on 27 December. Nationalism lifts Bhumjaithai in Thailand's February election.",
+        "de": "Die Kämpfe vom Juli flammen trotz des im Oktober vor Trump in Kuala Lumpur unterzeichneten Abkommens neu auf: zwanzig Kriegstage fordern über 100 Tote und mehr als eine halbe Million Vertriebene bis zur Waffenruhe am 27. Dezember. Der Nationalismus stärkt Bhumjaithai bei der Wahl im Februar.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "asia-states-and-wars"}],
+      "places": ["preah-vihear-temple", "bangkok", "phnom-penh"],
+      "sources": [
+        {"ref": "aljazeera-2025-12-27-thailand-cambodia-ceasefire"},
+        {"ref": "wp-en-2026-thai-general-election"},
+        {"ref": "wp-en-preah-vihear-temple"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-myanmar-general-election",
+      "title": {
+        "fr": "Élections de la junte birmane",
+        "en": "2025–26 Myanmar general election",
+        "de": "Parlamentswahl in Myanmar 2025/26",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2025-12-28"},
+      "end": {"date": "2026-01-25"},
+      "summary": {
+        "fr": "La junte organise en trois phases un scrutin sans la NLD, dissoute, ni Aung San Suu Kyi, et en exclut les zones de guerre ; son parti, l'USDP, obtient la majorité à la chambre basse. L'ONU y voit une mascarade destinée à légitimer le régime militaire et l'ASEAN refuse de le reconnaître.",
+        "en": "The junta holds a three-phase vote without the dissolved NLD or Aung San Suu Kyi and excludes war zones; its party, the USDP, wins a majority in the lower house. The UN sees a sham meant to legitimise military rule and ASEAN refuses to recognise it.",
+        "de": "Die Junta hält in drei Phasen eine Wahl ohne die aufgelöste NLD und ohne Aung San Suu Kyi ab und schließt Kriegsgebiete aus; ihre Partei USDP erringt die Mehrheit im Unterhaus. Die UNO sieht darin eine Farce zur Legitimierung der Militärherrschaft, die ASEAN erkennt sie nicht an.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "asia-states-and-wars"}, {"id": "2021-myanmar-coup"}],
+      "persons": ["min-aung-hlaing"],
+      "places": ["naypyidaw"],
+      "organizations": ["usdp"],
+      "sources": [{"ref": "wp-en-2025-26-myanmar-general-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-japanese-general-election",
+      "title": {
+        "fr": "Triomphe de Takaichi aux législatives japonaises",
+        "en": "2026 Japanese general election",
+        "de": "Unterhauswahl in Japan 2026",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2026-02-08"},
+      "summary": {
+        "fr": "Première ministre depuis octobre 2025 (coalition PLD-Ishin), la conservatrice Sanae Takaichi dissout la Chambre : le PLD obtient seul 316 sièges sur 465, record d'après-guerre et majorité des deux tiers ; l'opposition centriste s'effondre, le Sanseitō d'extrême droite passe à 15 sièges, le PCJ à 4.",
+        "en": "Prime minister since October 2025 (LDP–Ishin coalition), the conservative Sanae Takaichi dissolves the House: the LDP alone wins 316 of 465 seats, a postwar record and a two-thirds majority; the centrist opposition collapses, far-right Sanseitō rises to 15 seats and the JCP falls to 4.",
+        "de": "Die Konservative Sanae Takaichi, seit Oktober 2025 Premierministerin (LDP-Ishin), löst das Unterhaus auf: Die LDP gewinnt allein 316 von 465 Sitzen, Nachkriegsrekord und Zweidrittelmehrheit; die Mitte-Opposition bricht ein, die rechtsextreme Sanseitō steigt auf 15, die KPJ fällt auf 4 Sitze.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "asia-states-and-wars"}],
+      "persons": ["sanae-takaichi"],
+      "places": ["tokyo"],
+      "organizations": ["ldp-japan", "japanese-communist-party"],
+      "sources": [{"ref": "wp-en-2026-japanese-general-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-bangladeshi-general-election",
+      "title": {
+        "fr": "Victoire du BNP aux législatives bangladaises",
+        "en": "2026 Bangladeshi general election",
+        "de": "Parlamentswahl in Bangladesch 2026",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2026-02-12"},
+      "summary": {
+        "fr": "Premier scrutin depuis la chute de Sheikh Hasina, sans la Ligue Awami, interdite : le BNP remporte 209 des 300 sièges, le Jamaat-e-Islami 68 et le NCP né du soulèvement étudiant 6. Tarique Rahman devient Premier ministre ; un référendum sur la Charte de juillet se tient le même jour.",
+        "en": "First vote since the fall of Sheikh Hasina, without the banned Awami League: the BNP wins 209 of 300 seats, Jamaat-e-Islami 68 and the NCP born of the student uprising 6. Tarique Rahman becomes prime minister; a referendum on the July Charter is held the same day.",
+        "de": "Erste Wahl seit dem Sturz Sheikh Hasinas, ohne die verbotene Awami-Liga: Die BNP gewinnt 209 von 300 Sitzen, Jamaat-e-Islami 68 und die aus dem Studentenaufstand hervorgegangene NCP 6. Tarique Rahman wird Premierminister; am selben Tag findet ein Referendum über die Juli-Charta statt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "asia-states-and-wars"}],
+      "persons": ["tarique-rahman"],
+      "places": ["dhaka"],
+      "organizations": ["bnp", "jamaat-e-islami-bangladesh", "awami-league"],
+      "sources": [{"ref": "wp-en-2026-bangladeshi-general-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-indian-general-strike",
+      "title": {
+        "fr": "Grève générale du 12 février 2026 en Inde",
+        "en": "12 February 2026 Indian general strike",
+        "de": "Generalstreik vom 12. Februar 2026 in Indien",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Bharat Bandh du 12 février 2026"],
+      "type": "strike",
+      "start": {"date": "2026-02-12"},
+      "summary": {
+        "fr": "La plateforme commune des centrales syndicales appelle à une grève générale pour l'abrogation des quatre codes du travail ; les syndicats revendiquent plus de 300 millions de participants, ouvriers, paysans et étudiants, dans plus de 600 districts (mines de charbon, énergie, industrie, transports).",
+        "en": "The joint platform of central trade unions calls a general strike to repeal the four labour codes; unions claim more than 300 million participants, workers, farmers and students, in over 600 districts (coal mines, energy, industry, transport).",
+        "de": "Die gemeinsame Plattform der Gewerkschaftsdachverbände ruft zum Generalstreik für die Rücknahme der vier Arbeitsgesetzbücher auf; die Gewerkschaften melden über 300 Millionen Beteiligte, Arbeiter, Bauern und Studierende, in mehr als 600 Distrikten (Kohlebergbau, Energie, Industrie, Verkehr).",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "asia-labour-and-social-struggles"}],
+      "places": ["delhi", "kerala"],
+      "sources": [{"ref": "industriall-2026-02-india-general-strike"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-yoon-life-sentence",
+      "title": {
+        "fr": "Yoon Suk Yeol condamné à la prison à vie",
+        "en": "Yoon Suk Yeol sentenced to life imprisonment",
+        "de": "Yoon Suk Yeol zu lebenslanger Haft verurteilt",
+        "draft": ["en", "de"]
+      },
+      "type": "trial",
+      "start": {"date": "2026-02-19"},
+      "summary": {
+        "fr": "Le tribunal central de Séoul reconnaît l'ancien président coupable d'avoir dirigé une insurrection en proclamant la loi martiale le 3 décembre 2024 et le condamne à la réclusion à perpétuité ; le parquet avait requis la peine de mort.",
+        "en": "Seoul Central District Court finds the former president guilty of leading an insurrection by declaring martial law on 3 December 2024 and sentences him to life imprisonment; prosecutors had sought the death penalty.",
+        "de": "Das Zentrale Bezirksgericht Seoul spricht den Ex-Präsidenten schuldig, mit der Verhängung des Kriegsrechts am 3. Dezember 2024 einen Aufstand angeführt zu haben, und verurteilt ihn zu lebenslanger Haft; die Anklage hatte die Todesstrafe gefordert.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "asia-states-and-wars"}, {"id": "2024-south-korean-martial-law"}],
+      "persons": ["yoon-suk-yeol"],
+      "places": ["seoul"],
+      "sources": [{"ref": "aljazeera-2026-02-19-yoon-life-sentence"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-nepalese-general-election",
+      "title": {
+        "fr": "Raz-de-marée du RSP et de Balen Shah au Népal",
+        "en": "2026 Nepalese general election",
+        "de": "Parlamentswahl in Nepal 2026",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2026-03-05"},
+      "summary": {
+        "fr": "Six mois après le soulèvement de la génération Z, le Rastriya Swatantra Party de l'ancien maire de Katmandou Balen Shah remporte 182 des 275 sièges ; le Congrès népalais (38), l'UML (25) et le Parti communiste népalais (17) s'effondrent, et K. P. Sharma Oli perd son siège face à Shah.",
+        "en": "Six months after the Gen Z uprising, the Rastriya Swatantra Party of former Kathmandu mayor Balen Shah wins 182 of 275 seats; the Nepali Congress (38), the UML (25) and the Nepali Communist Party (17) collapse, and K. P. Sharma Oli loses his seat to Shah.",
+        "de": "Sechs Monate nach dem Gen-Z-Aufstand gewinnt die Rastriya Swatantra Party des früheren Bürgermeisters von Kathmandu, Balen Shah, 182 von 275 Sitzen; Nepali Congress (38), UML (25) und Nepalische Kommunistische Partei (17) brechen ein, K. P. Sharma Oli verliert seinen Sitz an Shah.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "asia-states-and-wars"}],
+      "persons": ["balen-shah", "kp-sharma-oli"],
+      "places": ["kathmandu"],
+      "organizations": ["rastriya-swatantra-party", "cpn-uml"],
+      "sources": [{"ref": "wp-en-2026-nepalese-general-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-indian-state-elections",
+      "title": {
+        "fr": "Élections régionales indiennes de 2026 : la gauche perd le Kerala",
+        "en": "2026 Indian state elections",
+        "de": "Landtagswahlen in Indien 2026",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2026-05-04"},
+      "summary": {
+        "fr": "Le BJP conquiert pour la première fois le Bengale-Occidental (207 sièges sur 294) ; au Kerala, le Front démocratique uni mené par le Congrès bat le Front démocratique de gauche (97 sièges contre 35) : pour la première fois, aucun État indien n'est gouverné par la gauche.",
+        "en": "The BJP wins West Bengal for the first time (207 of 294 seats); in Kerala the Congress-led United Democratic Front defeats the Left Democratic Front (97 seats to 35): for the first time, no Indian state is governed by the Left.",
+        "de": "Die BJP erobert erstmals Westbengalen (207 von 294 Sitzen); in Kerala schlägt die Kongress-geführte Vereinigte Demokratische Front die Linksdemokratische Front (97 zu 35 Sitzen): Erstmals regiert in keinem indischen Bundesstaat die Linke.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "asia-states-and-wars"}, {"id": "asia-communism-and-ideas"}],
+      "places": ["kerala", "bengal"],
+      "organizations": ["bjp", "left-democratic-front", "cpi-m", "indian-national-congress"],
+      "sources": [
+        {"ref": "isas-2026-05-india-state-elections"},
+        {"ref": "indiatvnews-2026-05-04-assembly-results"}
+      ],
+      "status": "draft"
     }
   ]
 }

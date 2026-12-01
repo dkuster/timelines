@@ -9884,6 +9884,21 @@
       "country": "DE",
       "coords": {"lat": 53.63, "lon": 11.42},
       "status": "draft"
+    },
+    {
+      "id": "preah-vihear-temple",
+      "name": {
+        "fr": "Temple de Preah Vihear",
+        "en": "Preah Vihear Temple",
+        "de": "Tempel Preah Vihear",
+        "draft": ["en", "de"],
+        "orig": "km",
+        "km": "ប្រាសាទព្រះវិហារ"
+      },
+      "kind": "site",
+      "country": "KH",
+      "coords": {"lat": 14.39, "lon": 104.68},
+      "status": "draft"
     }
   ]
 }

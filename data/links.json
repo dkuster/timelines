@@ -4506,6 +4506,33 @@
       "status": "draft",
       "provenance": {"by": "claude", "date": "2026-12-01"},
       "justification": "Le scrutin de 2026 confirme et élargit la conquête de la mairie de Graz par le KPÖ en 2021."
+    },
+    {
+      "id": "2026-indian-general-strike-reaction-to-2025-indian-labour-codes",
+      "from": "node:2026-indian-general-strike",
+      "to": "node:2025-indian-labour-codes",
+      "type": "reaction_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "La grève générale a pour revendication centrale l'abrogation des quatre codes du travail."
+    },
+    {
+      "id": "2025-nepal-gen-z-protests-leads-to-2026-nepalese-general-election",
+      "from": "node:2025-nepal-gen-z-protests",
+      "to": "node:2026-nepalese-general-election",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Les élections anticipées de mars 2026 sont l'issue du soulèvement de septembre 2025 et du gouvernement de transition."
+    },
+    {
+      "id": "2024-bangladesh-july-revolution-leads-to-2026-bangladeshi-general-election",
+      "from": "node:2024-bangladesh-july-revolution",
+      "to": "node:2026-bangladeshi-general-election",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Le scrutin de février 2026 clôt la transition ouverte par la chute de Sheikh Hasina."
     }
   ]
 }

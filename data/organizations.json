@@ -9511,6 +9511,96 @@
       "aliases": ["BSW"],
       "type": "party",
       "status": "draft"
+    },
+    {
+      "id": "taliban",
+      "name": {"fr": "Talibans", "en": "Taliban", "de": "Taliban", "draft": ["en", "de"]},
+      "aliases": ["Émirat islamique d'Afghanistan"],
+      "type": "government",
+      "status": "draft"
+    },
+    {
+      "id": "usdp",
+      "name": {
+        "fr": "Parti de l'union, de la solidarité et du développement",
+        "en": "Union Solidarity and Development Party",
+        "de": "Partei der Solidarität und Entwicklung der Union",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["USDP"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "ldp-japan",
+      "name": {
+        "fr": "Parti libéral-démocrate (Japon)",
+        "en": "Liberal Democratic Party (Japan)",
+        "de": "Liberaldemokratische Partei (Japan)",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["PLD", "LDP"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "bnp",
+      "name": {
+        "fr": "Parti nationaliste du Bangladesh",
+        "en": "Bangladesh Nationalist Party",
+        "de": "Bangladesh Nationalist Party",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["BNP"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "jamaat-e-islami-bangladesh",
+      "name": {
+        "fr": "Jamaat-e-Islami (Bangladesh)",
+        "en": "Bangladesh Jamaat-e-Islami",
+        "de": "Bangladesh Jamaat-e-Islami",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "rastriya-swatantra-party",
+      "name": {
+        "fr": "Parti national indépendant (Népal)",
+        "en": "Rastriya Swatantra Party",
+        "de": "Rastriya Swatantra Party",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["RSP"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "cpn-uml",
+      "name": {
+        "fr": "Parti communiste du Népal (marxiste-léniniste unifié)",
+        "en": "Communist Party of Nepal (Unified Marxist–Leninist)",
+        "de": "Kommunistische Partei Nepals (Vereinigte Marxisten-Leninisten)",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["CPN (UML)", "UML"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "left-democratic-front",
+      "name": {
+        "fr": "Front démocratique de gauche (Kerala)",
+        "en": "Left Democratic Front",
+        "de": "Linksdemokratische Front",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["LDF"],
+      "type": "other",
+      "status": "draft"
     }
   ]
 }

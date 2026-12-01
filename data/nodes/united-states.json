@@ -7654,7 +7654,8 @@
       "parents": [
         {"id": "2008-crisis-polarisation-and-new-struggles"},
         {"id": "world-economy"},
-        {"id": "middle-east-economy-and-disasters"}
+        {"id": "middle-east-economy-and-disasters"},
+        {"id": "asia-economy-and-disasters"}
       ],
       "sources": [{"ref": "wp-en-timeline-trump-2026-q1"}, {"ref": "wp-en-timeline-trump-2026-q2"}],
       "status": "draft"
