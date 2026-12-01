@@ -218,7 +218,7 @@ Ajouté le 1er décembre 2026. Plutôt qu'un export vidéo intégré, l'applicat
 - **Défilement automatique après 3 s**.
 - **Crédit** : aucun, en haut ou en bas, sur une pastille discrète ; texte libre, par défaut l'adresse du site.
 
-Pendant le tournage, l'invite de mise à jour est masquée. On quitte par le menu (« Quitter le mode tournage ») ou Échap. Si les boutons sont masqués, deux zones invisibles de 64 px réagissent à un appui long : en haut à droite (0,7 s), lancer ou arrêter le défilement automatique ; en haut à gauche (2 s), quitter. Ces zones s'effacent quand un panneau est ouvert ; un tap court y est sans effet.
+Pendant le tournage, l'invite de mise à jour est masquée. On quitte par le menu (« Quitter le mode tournage ») ou Échap. Si les boutons sont masqués, deux zones invisibles en haut de l'écran (64 px de haut) servent de commandes : au centre (44 % de la largeur, 220 px au plus), un double tap quitte le mode tournage ; en haut à droite (64 px), un appui long de 0,7 s lance ou arrête le défilement automatique. Un tap seul y est sans effet. Ces zones s'effacent quand un panneau est ouvert.
 
 ## 10. État de la vue
 

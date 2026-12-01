@@ -272,7 +272,7 @@ body.film #upd{display:none!important}
 #credit.top{bottom:auto;top:10px}
 body.film-norail #credit{left:50%}
 .fcorner{display:none;position:fixed;top:var(--st);width:64px;height:64px;z-index:150;touch-action:none;-webkit-touch-callout:none}
-#fcTL{left:var(--sl)} #fcTR{right:var(--sr)}
+#fcTC{left:50%;width:44%;max-width:220px;transform:translateX(-50%)} #fcTR{right:var(--sr)}
 body.film-norail .fcorner{display:block}
 body.hasov .fcorner{display:none!important}
 .tp{position:fixed;left:-22px;top:-22px;width:44px;height:44px;border-radius:50%;background:rgba(128,128,128,.32);border:2px solid rgba(255,255,255,.85);box-shadow:0 0 0 1px rgba(0,0,0,.25);pointer-events:none;z-index:300;transition:opacity .25s}
@@ -346,7 +346,7 @@ body.hasov .fcorner{display:none!important}
   </dl>
   <button class="btn primary" data-act="helpok" data-i18n="m.help.ok">Compris</button>
 </div></section>
-<div class="fcorner" id="fcTL"></div><div class="fcorner" id="fcTR"></div>
+<div class="fcorner" id="fcTC"></div><div class="fcorner" id="fcTR"></div>
 <div id="toast"></div>
 <div id="upd" role="status"><span></span><button class="go"></button><button class="x">×</button></div>
 <div id="loader"><div><h2 data-i18n="m.loading">Chargement…</h2><div id="loadmsg" data-i18n="m.loading.sub">Lecture de la base de timelines</div></div></div>

@@ -1104,8 +1104,8 @@ function setPlayIcon(){
 
 // ---------------------------------------------------------------- mode tournage
 // Prépare l'écran pour l'enregistreur d'écran du téléphone : on choisit ce qui reste visible (boutons, en-tête),
-// un crédit et l'affichage des touchers. Sans les boutons, deux coins réagissent à un appui long :
-// en haut à droite, défilement ▶/■ ; en haut à gauche (2 s), sortie. Échap quitte aussi.
+// un crédit et l'affichage des touchers. Sans les boutons, deux zones invisibles en haut de l'écran :
+// double tap au centre pour quitter, appui long à droite pour le défilement ▶/■. Échap quitte aussi.
 const FILM = {on:false, rail:true, hdr:true, touch:true, fs:true, auto:false, credit:"bottom", text:""};
 let filmAutoT = 0;
 function filmLoad(){ try { Object.assign(FILM, JSON.parse(localStorage.getItem("tldb-m-film") || "{}")); } catch(_){} FILM.on = false; }
@@ -1179,7 +1179,17 @@ function cornerHold(el, ms, fn){
   for (const k of ["pointerup", "pointercancel", "pointerleave"]) el.addEventListener(k, c);
   el.addEventListener("contextmenu", e => e.preventDefault());
 }
-cornerHold($("fcTL"), 2000, filmStop);
+// double tap (deux taps en moins de 450 ms) : un tap seul est sans effet
+(() => {
+  const el = $("fcTC"); let last = 0;
+  el.addEventListener("pointerdown", e => { e.preventDefault(); });
+  el.addEventListener("pointerup", e => {
+    const now = e.timeStamp || performance.now();
+    if (now - last < 450){ last = 0; try { navigator.vibrate?.(15); } catch(_){} filmStop(); }
+    else last = now;
+  });
+  el.addEventListener("contextmenu", e => e.preventDefault());
+})();
 cornerHold($("fcTR"), 700, () => { S.playing ? stopPlay() : startPlay(); });
 
 // ---------------------------------------------------------------- reset
