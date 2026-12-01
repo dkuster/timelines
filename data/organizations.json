@@ -8990,6 +8990,617 @@
       "type": "international",
       "founded": {"date": "1945-03-22"},
       "status": "draft"
+    },
+    {
+      "id": "aes",
+      "name": {
+        "fr": "Alliance des États du Sahel",
+        "en": "Alliance of Sahel States",
+        "de": "Allianz der Sahelstaaten",
+        "draft": ["en", "de"]
+      },
+      "type": "international",
+      "status": "draft"
+    },
+    {
+      "id": "ecowas",
+      "name": {
+        "fr": "Communauté économique des États de l'Afrique de l'Ouest (CEDEAO)",
+        "en": "Economic Community of West African States (ECOWAS)",
+        "de": "Westafrikanische Wirtschaftsgemeinschaft (ECOWAS)",
+        "draft": ["en", "de"]
+      },
+      "type": "international",
+      "status": "draft"
+    },
+    {
+      "id": "pastef",
+      "name": {
+        "fr": "Pastef (Patriotes africains du Sénégal pour le travail, l'éthique et la fraternité)",
+        "en": "Pastef",
+        "de": "Pastef",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "democratic-alliance",
+      "name": {
+        "fr": "Alliance démocratique",
+        "en": "Democratic Alliance",
+        "de": "Democratic Alliance",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "mk-party",
+      "name": {
+        "fr": "Parti uMkhonto weSizwe (MK)",
+        "en": "uMkhonto weSizwe Party (MK)",
+        "de": "uMkhonto-weSizwe-Partei (MK)",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "podemos-mozambique",
+      "name": {
+        "fr": "Podemos (Mozambique)",
+        "en": "Podemos (Mozambique)",
+        "de": "Podemos (Mosambik)",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "m23",
+      "name": {
+        "fr": "Mouvement du 23 mars (M23)",
+        "en": "March 23 Movement (M23)",
+        "de": "Bewegung 23. März (M23)",
+        "draft": ["en", "de"]
+      },
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "jnim",
+      "name": {
+        "fr": "Groupe de soutien à l'islam et aux musulmans (JNIM)",
+        "en": "Jama'at Nusrat al-Islam wal-Muslimin (JNIM)",
+        "de": "Gruppe zur Unterstützung des Islam und der Muslime (JNIM)",
+        "draft": ["en", "de"]
+      },
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "azawad-liberation-front",
+      "name": {
+        "fr": "Front de libération de l'Azawad (FLA)",
+        "en": "Azawad Liberation Front (FLA)",
+        "de": "Befreiungsfront des Azawad (FLA)",
+        "draft": ["en", "de"]
+      },
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "africa-corps",
+      "name": {
+        "fr": "Africa Corps (Russie)",
+        "en": "Africa Corps (Russia)",
+        "de": "Afrikakorps (Russland)",
+        "draft": ["en", "de"]
+      },
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "rapid-support-forces",
+      "name": {
+        "fr": "Forces de soutien rapide (FSR)",
+        "en": "Rapid Support Forces (RSF)",
+        "de": "Rapid Support Forces (RSF)",
+        "draft": ["en", "de"]
+      },
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "capsat",
+      "name": {
+        "fr": "CAPSAT (Corps d'administration des personnels et des services de l'armée de terre)",
+        "en": "CAPSAT",
+        "de": "CAPSAT",
+        "draft": ["en", "de"]
+      },
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "genz-212",
+      "name": {"fr": "GenZ 212", "en": "GenZ 212", "de": "GenZ 212", "draft": ["en", "de"]},
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "ccm",
+      "name": {
+        "fr": "Chama Cha Mapinduzi (CCM)",
+        "en": "Chama Cha Mapinduzi (CCM)",
+        "de": "Chama Cha Mapinduzi (CCM)",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "chadema",
+      "name": {"fr": "Chadema", "en": "Chadema", "de": "Chadema", "draft": ["en", "de"]},
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "national-unity-platform",
+      "name": {
+        "fr": "Plateforme d'unité nationale (NUP)",
+        "en": "National Unity Platform (NUP)",
+        "de": "National Unity Platform (NUP)",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "cgt-argentina",
+      "name": {
+        "orig": "es",
+        "es": "Confederación General del Trabajo de la República Argentina",
+        "fr": "Confédération générale du travail (Argentine)",
+        "en": "General Confederation of Labour (Argentina)",
+        "de": "Allgemeiner Gewerkschaftsbund (Argentinien)",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["CGT"],
+      "type": "union",
+      "status": "draft"
+    },
+    {
+      "id": "conaie",
+      "name": {
+        "orig": "es",
+        "es": "Confederación de Nacionalidades Indígenas del Ecuador",
+        "fr": "Confédération des nationalités indigènes de l'Équateur",
+        "en": "Confederation of Indigenous Nationalities of Ecuador",
+        "de": "Konföderation der indigenen Nationalitäten Ecuadors",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["CONAIE"],
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "viv-ansanm",
+      "name": {
+        "orig": "ht",
+        "ht": "Viv Ansanm",
+        "fr": "Viv Ansanm",
+        "en": "Viv Ansanm",
+        "de": "Viv Ansanm",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "morena",
+      "name": {
+        "orig": "es",
+        "es": "Movimiento Regeneración Nacional",
+        "fr": "Morena",
+        "en": "Morena",
+        "de": "Morena",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "la-libertad-avanza",
+      "name": {
+        "orig": "es",
+        "es": "La Libertad Avanza",
+        "fr": "La Libertad Avanza",
+        "en": "La Libertad Avanza",
+        "de": "La Libertad Avanza",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "mas-ipsp",
+      "name": {
+        "orig": "es",
+        "es": "Movimiento al Socialismo – Instrumento Político por la Soberanía de los Pueblos",
+        "fr": "Mouvement vers le socialisme",
+        "en": "Movement for Socialism",
+        "de": "Bewegung zum Sozialismus",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["MAS"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "svp",
+      "name": {
+        "fr": "Union démocratique du centre",
+        "en": "Swiss People's Party",
+        "de": "Schweizerische Volkspartei",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["UDC", "SVP"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "swiss-young-socialists",
+      "name": {
+        "fr": "Jeunesse socialiste suisse",
+        "en": "Young Socialists Switzerland",
+        "de": "JUSO Schweiz",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["JS", "JUSO"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "unia-trade-union",
+      "name": {"fr": "Unia", "en": "Unia", "de": "Unia", "draft": ["en", "de"]},
+      "type": "union",
+      "status": "draft"
+    },
+    {
+      "id": "syna",
+      "name": {"fr": "Syna", "en": "Syna", "de": "Syna", "draft": ["en", "de"]},
+      "type": "union",
+      "status": "draft"
+    },
+    {
+      "id": "ssp-vpod",
+      "name": {
+        "fr": "Syndicat des services publics",
+        "en": "Swiss Public Service Union",
+        "de": "Schweizerischer Verband des Personals öffentlicher Dienste",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["SSP", "VPOD"],
+      "type": "union",
+      "status": "draft"
+    },
+    {
+      "id": "asloca",
+      "name": {
+        "fr": "Association suisse des locataires",
+        "en": "Swiss Tenants' Association",
+        "de": "Schweizerischer Mieterinnen- und Mieterverband",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["ASLOCA", "MV"],
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "european-union",
+      "name": {
+        "fr": "Union européenne",
+        "en": "European Union",
+        "de": "Europäische Union",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["UE", "EU"],
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "isa",
+      "name": {
+        "orig": "en",
+        "en": "International Socialist Alternative",
+        "fr": "Alternative socialiste internationale",
+        "de": "Internationale Sozialistische Alternative",
+        "draft": ["fr", "de"]
+      },
+      "aliases": ["ISA"],
+      "type": "international",
+      "founded": {"date": "2020"},
+      "status": "draft"
+    },
+    {
+      "id": "pcr-france",
+      "name": {
+        "fr": "Parti communiste révolutionnaire",
+        "en": "Revolutionary Communist Party (France)",
+        "de": "Revolutionäre Kommunistische Partei (Frankreich)",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["PCR"],
+      "type": "party",
+      "founded": {"date": "2024-11-30"},
+      "parent": "imt",
+      "status": "draft"
+    },
+    {
+      "id": "lit-ci",
+      "name": {
+        "orig": "es",
+        "es": "Liga Internacional de los Trabajadores – Cuarta Internacional",
+        "fr": "Ligue internationale des travailleurs – Quatrième Internationale",
+        "en": "International Workers' League – Fourth International",
+        "de": "Internationale Arbeiterliga – Vierte Internationale",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["LIT-CI", "LIT-QI", "IWL-FI"],
+      "type": "international",
+      "status": "draft"
+    },
+    {
+      "id": "oci-brazil",
+      "name": {
+        "orig": "pt",
+        "pt": "Organização Comunista Internacionalista",
+        "fr": "Organisation communiste internationaliste (Brésil)",
+        "en": "Internationalist Communist Organisation (Brazil)",
+        "de": "Internationalistische Kommunistische Organisation (Brasilien)",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["OCI", "Esquerda Marxista"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "fit-u",
+      "name": {
+        "orig": "es",
+        "es": "Frente de Izquierda y de Trabajadores – Unidad",
+        "fr": "Front de gauche et des travailleurs – Unité",
+        "en": "Workers' Left Front – Unity",
+        "de": "Front der Linken und Arbeiter – Einheit",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["FIT-U", "FIT"],
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "neos",
+      "name": {
+        "orig": "de",
+        "de": "NEOS – Das Neue Österreich und Liberales Forum",
+        "fr": "NEOS",
+        "en": "NEOS – The New Austria and Liberal Forum",
+        "draft": ["en"]
+      },
+      "aliases": ["NEOS"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "pro-ge",
+      "name": {
+        "orig": "de",
+        "de": "Gewerkschaft PRO-GE",
+        "fr": "Syndicat PRO-GE (production)",
+        "en": "PRO-GE union (production workers)",
+        "draft": ["en"]
+      },
+      "aliases": ["PRO-GE"],
+      "type": "union",
+      "parent": "ogb",
+      "status": "draft"
+    },
+    {
+      "id": "gpa",
+      "name": {
+        "orig": "de",
+        "de": "Gewerkschaft GPA",
+        "fr": "Syndicat GPA (employés du privé)",
+        "en": "GPA union (private-sector employees)",
+        "draft": ["en"]
+      },
+      "aliases": ["GPA", "GPA-djp"],
+      "type": "union",
+      "parent": "ogb",
+      "status": "draft"
+    },
+    {
+      "id": "oh",
+      "name": {
+        "orig": "de",
+        "de": "Österreichische Hochschüler_innenschaft",
+        "fr": "Union des étudiants autrichiens",
+        "en": "Austrian National Union of Students",
+        "draft": ["en"]
+      },
+      "aliases": ["ÖH"],
+      "type": "union",
+      "status": "draft"
+    },
+    {
+      "id": "cdu",
+      "name": {
+        "orig": "de",
+        "fr": "Union chrétienne-démocrate d'Allemagne",
+        "en": "Christian Democratic Union of Germany",
+        "de": "Christlich Demokratische Union Deutschlands",
+        "draft": ["en"]
+      },
+      "aliases": ["CDU"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "csu",
+      "name": {
+        "orig": "de",
+        "fr": "Union chrétienne-sociale en Bavière",
+        "en": "Christian Social Union in Bavaria",
+        "de": "Christlich-Soziale Union in Bayern",
+        "draft": ["en"]
+      },
+      "aliases": ["CSU"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "dgb",
+      "name": {
+        "orig": "de",
+        "fr": "Confédération allemande des syndicats",
+        "en": "German Trade Union Confederation",
+        "de": "Deutscher Gewerkschaftsbund",
+        "draft": ["en"]
+      },
+      "aliases": ["DGB"],
+      "type": "union",
+      "status": "draft"
+    },
+    {
+      "id": "verdi",
+      "name": {
+        "orig": "de",
+        "fr": "Syndicat unifié des services",
+        "en": "United Services Trade Union",
+        "de": "Vereinte Dienstleistungsgewerkschaft",
+        "draft": ["en"]
+      },
+      "aliases": ["ver.di", "Verdi"],
+      "type": "union",
+      "status": "draft"
+    },
+    {
+      "id": "bfv",
+      "name": {
+        "orig": "de",
+        "fr": "Office fédéral de protection de la Constitution",
+        "en": "Federal Office for the Protection of the Constitution",
+        "de": "Bundesamt für Verfassungsschutz",
+        "draft": ["en"]
+      },
+      "aliases": ["BfV", "Verfassungsschutz"],
+      "type": "state",
+      "status": "draft"
+    },
+    {
+      "id": "bsw",
+      "name": {
+        "orig": "de",
+        "fr": "Alliance Sahra Wagenknecht",
+        "en": "Sahra Wagenknecht Alliance",
+        "de": "Bündnis Sahra Wagenknecht",
+        "draft": ["en"]
+      },
+      "aliases": ["BSW"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "taliban",
+      "name": {"fr": "Talibans", "en": "Taliban", "de": "Taliban", "draft": ["en", "de"]},
+      "aliases": ["Émirat islamique d'Afghanistan"],
+      "type": "government",
+      "status": "draft"
+    },
+    {
+      "id": "usdp",
+      "name": {
+        "fr": "Parti de l'union, de la solidarité et du développement",
+        "en": "Union Solidarity and Development Party",
+        "de": "Partei der Solidarität und Entwicklung der Union",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["USDP"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "ldp-japan",
+      "name": {
+        "fr": "Parti libéral-démocrate (Japon)",
+        "en": "Liberal Democratic Party (Japan)",
+        "de": "Liberaldemokratische Partei (Japan)",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["PLD", "LDP"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "bnp",
+      "name": {
+        "fr": "Parti nationaliste du Bangladesh",
+        "en": "Bangladesh Nationalist Party",
+        "de": "Bangladesh Nationalist Party",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["BNP"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "jamaat-e-islami-bangladesh",
+      "name": {
+        "fr": "Jamaat-e-Islami (Bangladesh)",
+        "en": "Bangladesh Jamaat-e-Islami",
+        "de": "Bangladesh Jamaat-e-Islami",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "rastriya-swatantra-party",
+      "name": {
+        "fr": "Parti national indépendant (Népal)",
+        "en": "Rastriya Swatantra Party",
+        "de": "Rastriya Swatantra Party",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["RSP"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "cpn-uml",
+      "name": {
+        "fr": "Parti communiste du Népal (marxiste-léniniste unifié)",
+        "en": "Communist Party of Nepal (Unified Marxist–Leninist)",
+        "de": "Kommunistische Partei Nepals (Vereinigte Marxisten-Leninisten)",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["CPN (UML)", "UML"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "left-democratic-front",
+      "name": {
+        "fr": "Front démocratique de gauche (Kerala)",
+        "en": "Left Democratic Front",
+        "de": "Linksdemokratische Front",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["LDF"],
+      "type": "other",
+      "status": "draft"
     }
   ]
 }

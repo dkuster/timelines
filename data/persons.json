@@ -15283,6 +15283,440 @@
         "draft": ["en", "de"]
       },
       "status": "draft"
+    },
+    {
+      "id": "william-ruto",
+      "name": {"fr": "William Ruto", "en": "William Ruto", "de": "William Ruto", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "bassirou-diomaye-faye",
+      "name": {
+        "fr": "Bassirou Diomaye Faye",
+        "en": "Bassirou Diomaye Faye",
+        "de": "Bassirou Diomaye Faye",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "ousmane-sonko",
+      "name": {"fr": "Ousmane Sonko", "en": "Ousmane Sonko", "de": "Ousmane Sonko", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "macky-sall",
+      "name": {"fr": "Macky Sall", "en": "Macky Sall", "de": "Macky Sall", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "cyril-ramaphosa",
+      "name": {
+        "fr": "Cyril Ramaphosa",
+        "en": "Cyril Ramaphosa",
+        "de": "Cyril Ramaphosa",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "jacob-zuma",
+      "name": {"fr": "Jacob Zuma", "en": "Jacob Zuma", "de": "Jacob Zuma", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "bola-tinubu",
+      "name": {"fr": "Bola Tinubu", "en": "Bola Tinubu", "de": "Bola Tinubu", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "venancio-mondlane",
+      "name": {
+        "fr": "Venâncio Mondlane",
+        "en": "Venâncio Mondlane",
+        "de": "Venâncio Mondlane",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "faure-gnassingbe",
+      "name": {
+        "fr": "Faure Gnassingbé",
+        "en": "Faure Gnassingbé",
+        "de": "Faure Gnassingbé",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "andry-rajoelina",
+      "name": {
+        "fr": "Andry Rajoelina",
+        "en": "Andry Rajoelina",
+        "de": "Andry Rajoelina",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "michael-randrianirina",
+      "name": {
+        "fr": "Michael Randrianirina",
+        "en": "Michael Randrianirina",
+        "de": "Michael Randrianirina",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "samia-suluhu-hassan",
+      "name": {
+        "fr": "Samia Suluhu Hassan",
+        "en": "Samia Suluhu Hassan",
+        "de": "Samia Suluhu Hassan",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "tundu-lissu",
+      "name": {"fr": "Tundu Lissu", "en": "Tundu Lissu", "de": "Tundu Lissu", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "umaro-sissoco-embalo",
+      "name": {
+        "fr": "Umaro Sissoco Embaló",
+        "en": "Umaro Sissoco Embaló",
+        "de": "Umaro Sissoco Embaló",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "patrice-talon",
+      "name": {"fr": "Patrice Talon", "en": "Patrice Talon", "de": "Patrice Talon", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "yoweri-museveni",
+      "name": {
+        "fr": "Yoweri Museveni",
+        "en": "Yoweri Museveni",
+        "de": "Yoweri Museveni",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "bobi-wine",
+      "name": {"fr": "Bobi Wine", "en": "Bobi Wine", "de": "Bobi Wine", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "sadio-camara",
+      "name": {"fr": "Sadio Camara", "en": "Sadio Camara", "de": "Sadio Camara", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "claudia-sheinbaum",
+      "name": {
+        "fr": "Claudia Sheinbaum",
+        "en": "Claudia Sheinbaum",
+        "de": "Claudia Sheinbaum",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "edmundo-gonzalez",
+      "name": {
+        "fr": "Edmundo González Urrutia",
+        "en": "Edmundo González Urrutia",
+        "de": "Edmundo González Urrutia",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "maria-corina-machado",
+      "name": {
+        "fr": "María Corina Machado",
+        "en": "María Corina Machado",
+        "de": "María Corina Machado",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "delcy-rodriguez",
+      "name": {
+        "fr": "Delcy Rodríguez",
+        "en": "Delcy Rodríguez",
+        "de": "Delcy Rodríguez",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "daniel-noboa",
+      "name": {"fr": "Daniel Noboa", "en": "Daniel Noboa", "de": "Daniel Noboa", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "ariel-henry",
+      "name": {"fr": "Ariel Henry", "en": "Ariel Henry", "de": "Ariel Henry", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "jimmy-cherizier",
+      "name": {
+        "fr": "Jimmy Chérizier",
+        "en": "Jimmy Chérizier",
+        "de": "Jimmy Chérizier",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "rodrigo-paz",
+      "name": {
+        "fr": "Rodrigo Paz Pereira",
+        "en": "Rodrigo Paz Pereira",
+        "de": "Rodrigo Paz Pereira",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "jorge-quiroga",
+      "name": {"fr": "Jorge Quiroga", "en": "Jorge Quiroga", "de": "Jorge Quiroga", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "luis-arce",
+      "name": {"fr": "Luis Arce", "en": "Luis Arce", "de": "Luis Arce", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "dina-boluarte",
+      "name": {"fr": "Dina Boluarte", "en": "Dina Boluarte", "de": "Dina Boluarte", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "jose-jeri",
+      "name": {"fr": "José Jerí", "en": "José Jerí", "de": "José Jerí", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "jose-antonio-kast",
+      "name": {
+        "fr": "José Antonio Kast",
+        "en": "José Antonio Kast",
+        "de": "José Antonio Kast",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "jeannette-jara",
+      "name": {
+        "fr": "Jeannette Jara",
+        "en": "Jeannette Jara",
+        "de": "Jeannette Jara",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "keiko-fujimori",
+      "name": {
+        "fr": "Keiko Fujimori",
+        "en": "Keiko Fujimori",
+        "de": "Keiko Fujimori",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "roberto-sanchez",
+      "name": {
+        "fr": "Roberto Sánchez",
+        "en": "Roberto Sánchez",
+        "de": "Roberto Sánchez",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "abelardo-de-la-espriella",
+      "name": {
+        "fr": "Abelardo de la Espriella",
+        "en": "Abelardo de la Espriella",
+        "de": "Abelardo de la Espriella",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "ivan-cepeda",
+      "name": {"fr": "Iván Cepeda", "en": "Iván Cepeda", "de": "Iván Cepeda", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "flavio-bolsonaro",
+      "name": {
+        "fr": "Flávio Bolsonaro",
+        "en": "Flávio Bolsonaro",
+        "de": "Flávio Bolsonaro",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "peter-taaffe",
+      "name": {
+        "orig": "en",
+        "fr": "Peter Taaffe",
+        "en": "Peter Taaffe",
+        "de": "Peter Taaffe",
+        "draft": ["de"]
+      },
+      "born": {"date": "1942-04-07"},
+      "died": {"date": "2025-04-23"},
+      "status": "draft"
+    },
+    {
+      "id": "myriam-bregman",
+      "name": {
+        "orig": "es",
+        "es": "Myriam Bregman",
+        "fr": "Myriam Bregman",
+        "en": "Myriam Bregman",
+        "de": "Myriam Bregman",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nicolas-del-cano",
+      "name": {
+        "orig": "es",
+        "es": "Nicolás del Caño",
+        "fr": "Nicolás del Caño",
+        "en": "Nicolás del Caño",
+        "de": "Nicolás del Caño",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "herbert-kickl",
+      "name": {"orig": "de", "de": "Herbert Kickl", "fr": "Herbert Kickl", "en": "Herbert Kickl"},
+      "status": "draft"
+    },
+    {
+      "id": "christian-stocker",
+      "name": {
+        "orig": "de",
+        "de": "Christian Stocker",
+        "fr": "Christian Stocker",
+        "en": "Christian Stocker"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "karl-nehammer",
+      "name": {"orig": "de", "de": "Karl Nehammer", "fr": "Karl Nehammer", "en": "Karl Nehammer"},
+      "status": "draft"
+    },
+    {
+      "id": "andreas-babler",
+      "name": {"orig": "de", "de": "Andreas Babler", "fr": "Andreas Babler", "en": "Andreas Babler"},
+      "status": "draft"
+    },
+    {
+      "id": "markus-marterbauer",
+      "name": {
+        "orig": "de",
+        "de": "Markus Marterbauer",
+        "fr": "Markus Marterbauer",
+        "en": "Markus Marterbauer"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "michael-ludwig",
+      "name": {"orig": "de", "de": "Michael Ludwig", "fr": "Michael Ludwig", "en": "Michael Ludwig"},
+      "status": "draft"
+    },
+    {
+      "id": "mario-kunasek",
+      "name": {"orig": "de", "de": "Mario Kunasek", "fr": "Mario Kunasek", "en": "Mario Kunasek"},
+      "status": "draft"
+    },
+    {
+      "id": "lars-klingbeil",
+      "name": {"orig": "de", "fr": "Klingbeil", "en": "Klingbeil", "de": "Klingbeil"},
+      "full_name": {"orig": "de", "fr": "Lars Klingbeil", "en": "Lars Klingbeil", "de": "Lars Klingbeil"},
+      "status": "draft"
+    },
+    {
+      "id": "barbel-bas",
+      "name": {"orig": "de", "fr": "Bas", "en": "Bas", "de": "Bas"},
+      "full_name": {"orig": "de", "fr": "Bärbel Bas", "en": "Bärbel Bas", "de": "Bärbel Bas"},
+      "status": "draft"
+    },
+    {
+      "id": "boris-pistorius",
+      "name": {"orig": "de", "fr": "Pistorius", "en": "Pistorius", "de": "Pistorius"},
+      "full_name": {"orig": "de", "fr": "Boris Pistorius", "en": "Boris Pistorius", "de": "Boris Pistorius"},
+      "status": "draft"
+    },
+    {
+      "id": "ulrich-siegmund",
+      "name": {"orig": "de", "fr": "Siegmund", "en": "Siegmund", "de": "Siegmund"},
+      "full_name": {"orig": "de", "fr": "Ulrich Siegmund", "en": "Ulrich Siegmund", "de": "Ulrich Siegmund"},
+      "status": "draft"
+    },
+    {
+      "id": "prabowo-subianto",
+      "name": {
+        "fr": "Prabowo Subianto",
+        "en": "Prabowo Subianto",
+        "de": "Prabowo Subianto",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "sanae-takaichi",
+      "name": {
+        "fr": "Sanae Takaichi",
+        "en": "Sanae Takaichi",
+        "de": "Sanae Takaichi",
+        "draft": ["en", "de"],
+        "orig": "ja",
+        "ja": "高市早苗"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "tarique-rahman",
+      "name": {
+        "fr": "Tarique Rahman",
+        "en": "Tarique Rahman",
+        "de": "Tarique Rahman",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "balen-shah",
+      "name": {"fr": "Balen Shah", "en": "Balen Shah", "de": "Balen Shah", "draft": ["en", "de"]},
+      "aliases": ["Balendra Shah"],
+      "status": "draft"
     }
   ]
 }

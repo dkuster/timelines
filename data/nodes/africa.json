@@ -2883,6 +2883,466 @@
       "organizations": ["mosop", "royal-dutch-shell"],
       "sources": [{"ref": "wp-en-ken-saro-wiwa"}, {"ref": "wp-en-ogoni-people"}],
       "status": "draft"
+    },
+    {
+      "id": "2023-ethiopian-sovereign-default",
+      "title": {
+        "fr": "Défaut de paiement de l'Éthiopie",
+        "en": "Ethiopian sovereign default",
+        "de": "Zahlungsausfall Äthiopiens",
+        "draft": ["en", "de"]
+      },
+      "type": "crisis",
+      "start": {"date": "2023-12"},
+      "summary": {
+        "fr": "Faute de devises après la guerre du Tigré et l'échec des négociations avec ses créanciers privés, l'Éthiopie ne paie pas un coupon de 33 millions de dollars de son euro-obligation : troisième défaut africain en trois ans après la Zambie et le Ghana.",
+        "en": "Short of foreign currency after the Tigray war and failed talks with private creditors, Ethiopia misses a 33-million-dollar Eurobond coupon: the third African default in three years after Zambia and Ghana.",
+        "de": "Mangels Devisen nach dem Tigray-Krieg und gescheiterter Verhandlungen mit privaten Gläubigern zahlt Äthiopien einen Kupon von 33 Millionen Dollar seiner Euroanleihe nicht: dritter afrikanischer Zahlungsausfall in drei Jahren nach Sambia und Ghana.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-economy-and-disasters"}],
+      "places": ["ethiopia"],
+      "sources": [{"ref": "africanews-2023-ethiopia-default"}],
+      "status": "draft"
+    },
+    {
+      "id": "2024-aes-withdrawal-from-ecowas",
+      "title": {
+        "fr": "Sortie des États de l'AES de la CEDEAO",
+        "en": "AES states leave ECOWAS",
+        "de": "Austritt der AES-Staaten aus der ECOWAS",
+        "draft": ["en", "de"]
+      },
+      "type": "split",
+      "start": {"date": "2024-01-28"},
+      "end": {"date": "2025-01-29"},
+      "summary": {
+        "fr": "Le Mali, le Burkina Faso et le Niger annoncent leur retrait de la CEDEAO, jugée inféodée à la France ; ils forment une confédération à Niamey le 6 juillet 2024 et quittent effectivement l'organisation le 29 janvier 2025.",
+        "en": "Mali, Burkina Faso and Niger announce their withdrawal from ECOWAS, seen as subservient to France; they form a confederation in Niamey on 6 July 2024 and formally leave the organisation on 29 January 2025.",
+        "de": "Mali, Burkina Faso und Niger kündigen ihren Austritt aus der als frankreichhörig betrachteten ECOWAS an; sie bilden am 6. Juli 2024 in Niamey eine Konföderation und verlassen die Organisation am 29. Januar 2025 endgültig.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-states-and-wars"}, {"id": "2023-alliance-of-sahel-states"}],
+      "places": ["bamako", "ouagadougou", "niamey"],
+      "organizations": ["aes", "ecowas"],
+      "sources": [{"ref": "wp-en-alliance-of-sahel-states"}],
+      "status": "draft"
+    },
+    {
+      "id": "2024-senegalese-presidential-election",
+      "title": {
+        "fr": "Élection de Bassirou Diomaye Faye",
+        "en": "Election of Bassirou Diomaye Faye",
+        "de": "Wahl von Bassirou Diomaye Faye",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2024-03-24"},
+      "summary": {
+        "fr": "Après l'échec du report du scrutin tenté par Macky Sall et dix jours après sa sortie de prison, le candidat du Pastef, remplaçant d'Ousmane Sonko, est élu dès le premier tour avec 54 % des voix sur un programme de souveraineté.",
+        "en": "After Macky Sall's failed attempt to postpone the vote and ten days after his release from prison, the Pastef candidate, standing in for Ousmane Sonko, wins in the first round with 54% on a sovereignty platform.",
+        "de": "Nach Macky Salls gescheitertem Versuch, die Wahl zu verschieben, und zehn Tage nach seiner Haftentlassung gewinnt der Pastef-Kandidat als Ersatz für Ousmane Sonko im ersten Wahlgang mit 54 % auf einem Souveränitätsprogramm.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-states-and-wars"}],
+      "persons": ["bassirou-diomaye-faye", "ousmane-sonko", "macky-sall"],
+      "places": ["dakar"],
+      "organizations": ["pastef"],
+      "sources": [{"ref": "wp-en-2024-senegalese-presidential-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2024-south-african-general-election",
+      "title": {
+        "fr": "L'ANC perd sa majorité absolue",
+        "en": "ANC loses its majority",
+        "de": "Der ANC verliert seine absolute Mehrheit",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2024-05-29"},
+      "summary": {
+        "fr": "Pour la première fois depuis 1994, l'ANC tombe à 40 % des voix et perd la majorité au Parlement, concurrencé par le parti MK de Jacob Zuma ; Cyril Ramaphosa forme un gouvernement d'unité nationale avec l'Alliance démocratique, parti libéral.",
+        "en": "For the first time since 1994 the ANC falls to 40% and loses its parliamentary majority, challenged by Jacob Zuma's MK party; Cyril Ramaphosa forms a government of national unity with the liberal Democratic Alliance.",
+        "de": "Zum ersten Mal seit 1994 fällt der ANC auf 40 % und verliert seine Parlamentsmehrheit, bedrängt von Jacob Zumas MK-Partei; Cyril Ramaphosa bildet eine Regierung der nationalen Einheit mit der liberalen Democratic Alliance.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-states-and-wars"}],
+      "persons": ["cyril-ramaphosa", "jacob-zuma"],
+      "places": ["pretoria"],
+      "organizations": ["anc", "democratic-alliance", "mk-party"],
+      "sources": [{"ref": "wp-en-2024-south-african-general-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2024-kenya-finance-bill-protests",
+      "title": {
+        "fr": "Révolte de la génération Z contre la loi de finances au Kenya",
+        "en": "Kenya Finance Bill protests",
+        "de": "Proteste gegen das Finanzgesetz in Kenia",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2024-06-18"},
+      "end": {"date": "2024-08-08"},
+      "summary": {
+        "fr": "La jeunesse, organisée sur les réseaux sociaux, se soulève contre les hausses d'impôts exigées par le FMI et envahit le Parlement le 25 juin ; la police tire. Ruto retire la loi et renvoie presque tout son gouvernement ; plus de 80 morts.",
+        "en": "Young people, organised on social media, rise up against IMF-demanded tax rises and storm Parliament on 25 June; police open fire. Ruto withdraws the bill and dismisses almost his entire cabinet; more than 80 dead.",
+        "de": "Die über soziale Medien organisierte Jugend erhebt sich gegen vom IWF verlangte Steuererhöhungen und stürmt am 25. Juni das Parlament; die Polizei schießt. Ruto zieht das Gesetz zurück und entlässt fast sein ganzes Kabinett; über 80 Tote.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-labour-and-social-struggles"}, {"id": "africa-economy-and-disasters"}],
+      "persons": ["william-ruto"],
+      "places": ["nairobi"],
+      "organizations": ["imf"],
+      "sources": [{"ref": "wp-en-kenya-finance-bill-protests"}],
+      "status": "draft"
+    },
+    {
+      "id": "2024-end-bad-governance-protests",
+      "title": {
+        "fr": "Manifestations #EndBadGovernance au Nigeria",
+        "en": "#EndBadGovernance protests",
+        "de": "#EndBadGovernance-Proteste in Nigeria",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2024-08-01"},
+      "end": {"date": "2024-08-10"},
+      "summary": {
+        "fr": "Dans tout le pays, la jeunesse manifeste contre la vie chère après la suppression de la subvention aux carburants et la dévaluation du naira décidées par Bola Tinubu ; la répression fait au moins 22 morts et plus de 1 000 arrestations, des manifestants sont inculpés de trahison.",
+        "en": "Across the country young people protest against the cost of living after Bola Tinubu's removal of the fuel subsidy and devaluation of the naira; the crackdown kills at least 22 and leads to over 1,000 arrests, with protesters charged with treason.",
+        "de": "Im ganzen Land protestiert die Jugend gegen die hohen Lebenshaltungskosten nach Bola Tinubus Abschaffung der Treibstoffsubvention und Abwertung der Naira; die Repression fordert mindestens 22 Tote und über 1.000 Festnahmen, Demonstranten werden wegen Hochverrats angeklagt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-labour-and-social-struggles"}],
+      "persons": ["bola-tinubu"],
+      "places": ["abuja", "lagos"],
+      "sources": [{"ref": "wp-en-end-bad-governance-protests"}],
+      "status": "draft"
+    },
+    {
+      "id": "2024-mozambican-post-election-protests",
+      "title": {
+        "fr": "Révolte post-électorale au Mozambique",
+        "en": "Mozambican post-election protests",
+        "de": "Proteste nach der Wahl in Mosambik",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2024-10-11"},
+      "end": {"date": "2025-03-23"},
+      "summary": {
+        "fr": "Contre la victoire contestée du Frelimo, au pouvoir depuis 1975, Venâncio Mondlane appelle à des grèves et manifestations ; son avocat Elvino Dias est assassiné. La répression fait environ 400 morts avant un accord avec le président Daniel Chapo.",
+        "en": "Against the disputed victory of Frelimo, in power since 1975, Venâncio Mondlane calls strikes and protests; his lawyer Elvino Dias is assassinated. The crackdown kills about 400 before an agreement with President Daniel Chapo.",
+        "de": "Gegen den umstrittenen Sieg der seit 1975 regierenden Frelimo ruft Venâncio Mondlane zu Streiks und Protesten auf; sein Anwalt Elvino Dias wird ermordet. Die Repression fordert etwa 400 Tote bis zu einer Einigung mit Präsident Daniel Chapo.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-labour-and-social-struggles"}],
+      "persons": ["venancio-mondlane"],
+      "places": ["maputo"],
+      "organizations": ["frelimo", "podemos-mozambique"],
+      "sources": [{"ref": "wp-en-2024-2025-mozambican-protests"}],
+      "status": "draft"
+    },
+    {
+      "id": "2024-french-military-withdrawal-from-africa",
+      "title": {
+        "fr": "Retrait des bases militaires françaises d'Afrique",
+        "en": "French military withdrawal from Africa",
+        "de": "Abzug der französischen Militärbasen aus Afrika",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "2024-11"},
+      "end": {"date": "2025-07-17"},
+      "summary": {
+        "fr": "Après son expulsion du Sahel, la France doit quitter ses bases du Tchad (dernier camp rendu en janvier 2025), de Côte d'Ivoire (février 2025) et du Sénégal (juillet 2025) : fin de sa présence militaire permanente en Afrique de l'Ouest et centrale, Djibouti excepté.",
+        "en": "After its expulsion from the Sahel, France must leave its bases in Chad (last camp handed over in January 2025), Côte d'Ivoire (February 2025) and Senegal (July 2025): the end of its permanent military presence in West and Central Africa, Djibouti excepted.",
+        "de": "Nach ihrer Vertreibung aus dem Sahel muss Frankreich seine Stützpunkte im Tschad (letztes Lager im Januar 2025 übergeben), in Côte d'Ivoire (Februar 2025) und im Senegal (Juli 2025) räumen: Ende der ständigen Militärpräsenz in West- und Zentralafrika, außer Dschibuti.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-imperialism"}, {"id": "1981-alternation-to-present"}],
+      "places": ["ndjamena", "abidjan", "dakar"],
+      "sources": [{"ref": "euronews-2025-france-chad-base"}, {"ref": "aljazeera-2025-france-senegal-bases"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-m23-capture-of-goma",
+      "title": {
+        "fr": "Prise de Goma par le M23",
+        "en": "M23 capture of Goma",
+        "de": "Einnahme von Goma durch die M23",
+        "draft": ["en", "de"]
+      },
+      "type": "battle",
+      "start": {"date": "2025-01-27"},
+      "summary": {
+        "fr": "Soutenue par des milliers de soldats rwandais selon les experts de l'ONU, la rébellion du M23 s'empare de Goma, capitale du Nord-Kivu riche en minerais ; des milliers de soldats congolais se rendent et les combats font de nombreuses victimes civiles.",
+        "en": "Backed by thousands of Rwandan soldiers according to UN experts, the M23 rebellion seizes Goma, capital of mineral-rich North Kivu; thousands of Congolese soldiers surrender and the fighting causes many civilian casualties.",
+        "de": "Nach Angaben von UN-Experten von tausenden ruandischen Soldaten unterstützt, erobert die M23-Rebellion Goma, die Hauptstadt des rohstoffreichen Nord-Kivu; tausende kongolesische Soldaten ergeben sich, die Kämpfe fordern viele zivile Opfer.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-states-and-wars"}],
+      "places": ["goma"],
+      "organizations": ["m23"],
+      "sources": [{"ref": "wp-en-2025-goma-offensive"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-togolese-protests",
+      "title": {
+        "fr": "Soulèvement de juin 2025 au Togo",
+        "en": "June 2025 Togolese protests",
+        "de": "Proteste im Juni 2025 in Togo",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2025-06-26"},
+      "end": {"date": "2025-06-28"},
+      "summary": {
+        "fr": "À Lomé, des milliers de jeunes manifestent contre la réforme constitutionnelle qui permet à Faure Gnassingbé, héritier d'une dynastie au pouvoir depuis 1967, de gouverner sans limite de mandat ; la répression fait plusieurs morts et des dizaines d'arrestations.",
+        "en": "In Lomé thousands of young people protest against the constitutional reform letting Faure Gnassingbé, heir to a dynasty in power since 1967, rule without term limits; the crackdown leaves several dead and dozens arrested.",
+        "de": "In Lomé protestieren tausende Jugendliche gegen die Verfassungsreform, die Faure Gnassingbé, dem Erben einer seit 1967 herrschenden Dynastie, eine Herrschaft ohne Amtszeitbegrenzung erlaubt; die Repression fordert mehrere Tote und Dutzende Festnahmen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-labour-and-social-struggles"}],
+      "persons": ["faure-gnassingbe"],
+      "places": ["lome"],
+      "sources": [{"ref": "aljazeera-2025-togo-protests"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-mali-fuel-blockade",
+      "title": {
+        "fr": "Blocus du carburant au Mali",
+        "en": "Mali fuel blockade",
+        "de": "Treibstoffblockade in Mali",
+        "draft": ["en", "de"]
+      },
+      "type": "crisis",
+      "start": {"date": "2025-09-03"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Le JNIM, lié à al-Qaida, bloque les convois de carburant venus du Sénégal, de Côte d'Ivoire et de Guinée et en incendie des centaines : pénuries, coupures d'électricité, écoles fermées à Bamako ; le blocus est étendu à la capitale en avril 2026.",
+        "en": "The al-Qaeda-linked JNIM blocks fuel convoys from Senegal, Côte d'Ivoire and Guinea and burns hundreds of tankers: shortages, power cuts and school closures in Bamako; the blockade is extended to the capital in April 2026.",
+        "de": "Die mit al-Qaida verbundene JNIM blockiert Treibstoffkonvois aus Senegal, Côte d'Ivoire und Guinea und zündet hunderte Tanklaster an: Engpässe, Stromausfälle und Schulschließungen in Bamako; im April 2026 wird die Blockade auf die Hauptstadt ausgeweitet.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-states-and-wars"}, {"id": "africa-economy-and-disasters"}],
+      "places": ["bamako"],
+      "organizations": ["jnim"],
+      "sources": [{"ref": "wp-en-mali-fuel-blockade"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-madagascar-gen-z-protests",
+      "title": {
+        "fr": "Soulèvement de la génération Z à Madagascar",
+        "en": "Madagascar Gen Z protests",
+        "de": "Gen-Z-Proteste in Madagaskar",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2025-09-25"},
+      "end": {"date": "2025-10-14"},
+      "summary": {
+        "fr": "Parti des coupures d'eau et d'électricité à Antananarivo, le mouvement de la jeunesse Gen Z Madagascar exige le départ d'Andry Rajoelina ; la répression fait au moins 22 morts selon l'ONU, puis le ralliement d'une unité militaire entraîne la chute du président.",
+        "en": "Sparked by water and power cuts in Antananarivo, the youth movement Gen Z Madagascar demands Andry Rajoelina's resignation; the crackdown kills at least 22 according to the UN, then a military unit's defection brings down the president.",
+        "de": "Ausgelöst durch Wasser- und Stromausfälle in Antananarivo fordert die Jugendbewegung Gen Z Madagascar den Rücktritt von Andry Rajoelina; die Repression fordert laut UNO mindestens 22 Tote, dann führt der Seitenwechsel einer Militäreinheit zum Sturz des Präsidenten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-labour-and-social-struggles"}],
+      "persons": ["andry-rajoelina"],
+      "places": ["antananarivo"],
+      "sources": [{"ref": "wp-en-2025-malagasy-protests"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-moroccan-gen-z-protests",
+      "title": {
+        "fr": "Mouvement GenZ 212 au Maroc",
+        "en": "GenZ 212 protests in Morocco",
+        "de": "GenZ-212-Proteste in Marokko",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2025-09-27"},
+      "end": {"date": "2025-10-18"},
+      "summary": {
+        "fr": "Après la mort de huit femmes en couches à l'hôpital d'Agadir, la jeunesse manifeste dans tout le pays : « des stades, mais où sont les hôpitaux ? ». Trois manifestants sont tués à Lqliaa et plus de 2 400 personnes arrêtées.",
+        "en": "After eight women die in childbirth at Agadir hospital, young people protest nationwide: 'stadiums are here, but where are the hospitals?'. Three protesters are killed at Lqliaa and more than 2,400 people arrested.",
+        "de": "Nach dem Tod von acht Frauen bei der Geburt im Krankenhaus von Agadir protestiert die Jugend landesweit: „Stadien gibt es, aber wo sind die Krankenhäuser?“. Drei Demonstranten werden in Lqliaa getötet, über 2.400 Menschen festgenommen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-labour-and-social-struggles"}],
+      "places": ["rabat", "casablanca"],
+      "organizations": ["genz-212"],
+      "sources": [{"ref": "wp-en-2025-moroccan-gen-z-protests"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-malagasy-coup",
+      "title": {
+        "fr": "Prise du pouvoir par l'armée à Madagascar",
+        "en": "Malagasy military takeover",
+        "de": "Machtübernahme durch das Militär in Madagaskar",
+        "draft": ["en", "de"]
+      },
+      "type": "coup",
+      "start": {"date": "2025-10-14"},
+      "summary": {
+        "fr": "Après le ralliement du CAPSAT aux manifestants et la fuite de Rajoelina, destitué par l'Assemblée, le colonel Michael Randrianirina prend le pouvoir, suspend la Constitution et promet des élections d'ici deux ans ; il est investi le 17 octobre.",
+        "en": "After CAPSAT sides with the protesters and Rajoelina flees and is impeached by the Assembly, Colonel Michael Randrianirina takes power, suspends the constitution and promises elections within two years; he is sworn in on 17 October.",
+        "de": "Nachdem sich die CAPSAT den Demonstranten anschließt und Rajoelina flieht und von der Nationalversammlung abgesetzt wird, übernimmt Oberst Michael Randrianirina die Macht, setzt die Verfassung aus und verspricht Wahlen binnen zwei Jahren; er wird am 17. Oktober vereidigt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-states-and-wars"}, {"id": "2025-madagascar-gen-z-protests"}],
+      "persons": ["michael-randrianirina", "andry-rajoelina"],
+      "places": ["antananarivo"],
+      "organizations": ["capsat"],
+      "sources": [{"ref": "wp-en-2025-malagasy-coup"}, {"ref": "wp-en-2025-malagasy-protests"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-fall-of-el-fasher",
+      "title": {
+        "fr": "Chute d'El Fasher",
+        "en": "Fall of El Fasher",
+        "de": "Fall von El Fasher",
+        "draft": ["en", "de"]
+      },
+      "type": "battle",
+      "start": {"date": "2025-10-26"},
+      "summary": {
+        "fr": "Après dix-huit mois de siège, les Forces de soutien rapide prennent El Fasher, dernier bastion de l'armée au Darfour, et massacrent la population : plus de 2 500 civils tués selon les premiers rapports, des dizaines de milliers selon des estimations ultérieures.",
+        "en": "After an eighteen-month siege the Rapid Support Forces take El Fasher, the army's last stronghold in Darfur, and massacre the population: over 2,500 civilians killed according to early reports, tens of thousands according to later estimates.",
+        "de": "Nach achtzehnmonatiger Belagerung nehmen die Rapid Support Forces El Fasher ein, die letzte Bastion der Armee in Darfur, und massakrieren die Bevölkerung: über 2.500 getötete Zivilisten nach ersten Berichten, Zehntausende nach späteren Schätzungen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2023-sudanese-civil-war"}],
+      "places": ["el-fasher"],
+      "organizations": ["rapid-support-forces"],
+      "sources": [{"ref": "wp-en-siege-of-el-fasher"}, {"ref": "wp-en-el-fasher"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-tanzanian-election-and-crackdown",
+      "title": {
+        "fr": "Élection et répression sanglante en Tanzanie",
+        "en": "Tanzanian election and crackdown",
+        "de": "Wahl und blutige Repression in Tansania",
+        "draft": ["en", "de"]
+      },
+      "type": "repression",
+      "start": {"date": "2025-10-29"},
+      "end": {"date": "2025-11-04"},
+      "summary": {
+        "fr": "Le principal parti d'opposition exclu et son dirigeant Tundu Lissu emprisonné pour trahison, Samia Suluhu Hassan est déclarée élue avec 98 % des voix ; les manifestations sont écrasées sous couvre-feu et coupure d'internet, avec des centaines de morts selon l'opposition.",
+        "en": "With the main opposition party excluded and its leader Tundu Lissu jailed for treason, Samia Suluhu Hassan is declared elected with 98%; protests are crushed under curfew and internet shutdown, with hundreds dead according to the opposition.",
+        "de": "Nach Ausschluss der wichtigsten Oppositionspartei und Inhaftierung ihres Vorsitzenden Tundu Lissu wegen Hochverrats wird Samia Suluhu Hassan mit 98 % zur Siegerin erklärt; Proteste werden unter Ausgangssperre und Internetsperre niedergeschlagen, laut Opposition mit Hunderten Toten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-states-and-wars"}, {"id": "africa-labour-and-social-struggles"}],
+      "persons": ["samia-suluhu-hassan", "tundu-lissu"],
+      "places": ["dar-es-salaam"],
+      "organizations": ["ccm", "chadema"],
+      "sources": [{"ref": "wp-en-2025-tanzanian-general-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-guinea-bissau-coup",
+      "title": {
+        "fr": "Coup d'État en Guinée-Bissau",
+        "en": "Guinea-Bissau coup",
+        "de": "Putsch in Guinea-Bissau",
+        "draft": ["en", "de"]
+      },
+      "type": "coup",
+      "start": {"date": "2025-11-26"},
+      "summary": {
+        "fr": "La veille de la proclamation des résultats d'une élection dont le PAIGC avait été exclu, des officiers arrêtent le président Umaro Sissoco Embalo et suspendent le processus électoral ; la junte annonce une transition d'un an et la CEDEAO suspend le pays.",
+        "en": "On the eve of the results of an election from which the PAIGC had been barred, officers arrest President Umaro Sissoco Embaló and halt the electoral process; the junta announces a one-year transition and ECOWAS suspends the country.",
+        "de": "Am Vorabend der Ergebnisverkündung einer Wahl, von der die PAIGC ausgeschlossen war, verhaften Offiziere Präsident Umaro Sissoco Embaló und stoppen den Wahlprozess; die Junta kündigt einen einjährigen Übergang an, die ECOWAS suspendiert das Land.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-states-and-wars"}],
+      "persons": ["umaro-sissoco-embalo"],
+      "places": ["bissau"],
+      "organizations": ["ecowas"],
+      "sources": [{"ref": "wp-en-2025-guinea-bissau-coup"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-beninese-coup-attempt",
+      "title": {
+        "fr": "Tentative de coup d'État au Bénin",
+        "en": "Beninese coup attempt",
+        "de": "Putschversuch in Benin",
+        "draft": ["en", "de"]
+      },
+      "type": "coup",
+      "start": {"date": "2025-12-07"},
+      "summary": {
+        "fr": "Des mutins menés par le lieutenant-colonel Pascal Tigri annoncent la destitution de Patrice Talon ; à la demande du gouvernement, l'aviation et des troupes nigérianes interviennent, appuyées par la CEDEAO et un soutien français, et le putsch échoue le jour même.",
+        "en": "Mutineers led by Lieutenant Colonel Pascal Tigri announce Patrice Talon's removal; at the government's request Nigerian aircraft and troops intervene, backed by ECOWAS and French support, and the coup fails the same day.",
+        "de": "Meuterer unter Oberstleutnant Pascal Tigri verkünden die Absetzung von Patrice Talon; auf Bitten der Regierung greifen nigerianische Luftwaffe und Truppen ein, unterstützt von der ECOWAS und Frankreich, und der Putsch scheitert noch am selben Tag.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-states-and-wars"}, {"id": "africa-imperialism"}],
+      "persons": ["patrice-talon", "bola-tinubu"],
+      "places": ["cotonou"],
+      "organizations": ["ecowas"],
+      "sources": [{"ref": "wp-en-2025-beninese-coup-attempt"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-ugandan-election-and-protests",
+      "title": {
+        "fr": "Réélection de Museveni et répression en Ouganda",
+        "en": "Museveni re-election and crackdown in Uganda",
+        "de": "Wiederwahl Musevenis und Repression in Uganda",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2026-01-15"},
+      "end": {"date": "2026-01-20"},
+      "summary": {
+        "fr": "Sous coupure d'internet, Yoweri Museveni, au pouvoir depuis 1986, est proclamé réélu avec 72 % des voix contre Bobi Wine ; les manifestations de l'opposition sont réprimées, avec des dizaines de morts et plus de 2 000 arrestations, et Bobi Wine doit s'exiler.",
+        "en": "Under an internet shutdown, Yoweri Museveni, in power since 1986, is declared re-elected with 72% against Bobi Wine; opposition protests are crushed, with dozens dead and more than 2,000 arrests, and Bobi Wine is forced into exile.",
+        "de": "Unter einer Internetsperre wird der seit 1986 regierende Yoweri Museveni mit 72 % gegen Bobi Wine für wiedergewählt erklärt; Oppositionsproteste werden niedergeschlagen, mit Dutzenden Toten und über 2.000 Festnahmen, Bobi Wine muss ins Exil.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-states-and-wars"}, {"id": "africa-labour-and-social-struggles"}],
+      "persons": ["yoweri-museveni", "bobi-wine"],
+      "places": ["kampala"],
+      "organizations": ["national-unity-platform"],
+      "sources": [{"ref": "wp-en-2026-ugandan-general-election"}, {"ref": "wp-en-2026-ugandan-protests"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-mali-offensives",
+      "title": {
+        "fr": "Offensive du JNIM et du FLA au Mali",
+        "en": "2026 Mali offensives",
+        "de": "Offensiven in Mali 2026",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "2026-04-25"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Le JNIM et les rebelles touareg du FLA lancent des attaques coordonnées : le ministre de la Défense Sadio Camara est tué à Kati, Kidal tombe et l'Africa Corps russe se retire du nord ; le JNIM proclame le blocus de Bamako. L'armée reprend Kidal en octobre 2026.",
+        "en": "JNIM and the Tuareg rebels of the FLA launch coordinated attacks: Defence Minister Sadio Camara is killed in Kati, Kidal falls and Russia's Africa Corps withdraws from the north; JNIM declares a blockade of Bamako. The army retakes Kidal in October 2026.",
+        "de": "Die JNIM und die Tuareg-Rebellen der FLA starten koordinierte Angriffe: Verteidigungsminister Sadio Camara wird in Kati getötet, Kidal fällt und das russische Africa Corps zieht sich aus dem Norden zurück; die JNIM verhängt eine Blockade über Bamako. Die Armee erobert Kidal im Oktober 2026 zurück.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "africa-states-and-wars"}],
+      "persons": ["sadio-camara"],
+      "places": ["kidal", "bamako"],
+      "organizations": ["jnim", "azawad-liberation-front", "africa-corps"],
+      "sources": [{"ref": "wp-en-2026-mali-offensives"}, {"ref": "wp-en-kidal"}],
+      "status": "draft"
     }
   ]
 }

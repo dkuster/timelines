@@ -4443,6 +4443,126 @@
       "status": "draft",
       "provenance": {"by": "claude", "date": "2026-11-26"},
       "justification": "Le roman montre les réfugiés de la Nakba réduits à l'exil clandestin."
+    },
+    {
+      "id": "2026-capture-of-maduro-leads-to-us-oil-blockade-of-cuba",
+      "from": "node:2026-capture-of-nicolas-maduro",
+      "to": "node:2026-us-oil-blockade-of-cuba",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "La capture de Maduro permet à Washington de couper le pétrole vénézuélien qui couvrait un tiers des importations cubaines."
+    },
+    {
+      "id": "2026-capture-of-maduro-leads-to-delcy-rodriguez-government",
+      "from": "node:2026-capture-of-nicolas-maduro",
+      "to": "node:2026-delcy-rodriguez-interim-government",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "La Cour suprême confie l'intérim à la vice-présidente au lendemain de l'enlèvement de Maduro."
+    },
+    {
+      "id": "2025-ecuadorian-national-strike-leads-to-referendum-rejection",
+      "from": "node:2025-ecuadorian-national-strike",
+      "to": "node:2025-ecuadorian-referendum",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Le référendum, rejeté un mois après la grève réprimée, sanctionne le gouvernement qui l'a brisée."
+    },
+    {
+      "id": "2026-population-cap-initiative-rejected-comparable-to-1970-schwarzenbach-initiative",
+      "from": "node:2026-population-cap-initiative-rejected",
+      "to": "node:1970-schwarzenbach-initiative",
+      "type": "comparable_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Deux initiatives xénophobes visant à plafonner la population étrangère ou totale par la restriction de l'immigration, rejetées toutes deux par environ 55 % des votants."
+    },
+    {
+      "id": "2025-alarm-for-the-republic-demonstration-reaction-to-2025-failed-fpo-ovp-coalition-talks",
+      "from": "node:2025-alarm-for-the-republic-demonstration",
+      "to": "node:2025-failed-fpo-ovp-coalition-talks",
+      "type": "reaction_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "La manifestation répond directement au mandat de former le gouvernement confié à Kickl trois jours plus tôt."
+    },
+    {
+      "id": "2026-unis-retten-demonstration-comparable-to-2009-uni-brennt",
+      "from": "node:2026-unis-retten-demonstration",
+      "to": "node:2009-uni-brennt",
+      "type": "comparable_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Deux mobilisations étudiantes de masse à Vienne contre le sous-financement des universités, avec occupations de locaux."
+    },
+    {
+      "id": "2026-graz-municipal-election-continues-2021-elke-kahr-mayor-of-graz",
+      "from": "node:2026-graz-municipal-election",
+      "to": "node:2021-elke-kahr-mayor-of-graz",
+      "type": "continues",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Le scrutin de 2026 confirme et élargit la conquête de la mairie de Graz par le KPÖ en 2021."
+    },
+    {
+      "id": "2026-indian-general-strike-reaction-to-2025-indian-labour-codes",
+      "from": "node:2026-indian-general-strike",
+      "to": "node:2025-indian-labour-codes",
+      "type": "reaction_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "La grève générale a pour revendication centrale l'abrogation des quatre codes du travail."
+    },
+    {
+      "id": "2025-nepal-gen-z-protests-leads-to-2026-nepalese-general-election",
+      "from": "node:2025-nepal-gen-z-protests",
+      "to": "node:2026-nepalese-general-election",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Les élections anticipées de mars 2026 sont l'issue du soulèvement de septembre 2025 et du gouvernement de transition."
+    },
+    {
+      "id": "2024-bangladesh-july-revolution-leads-to-2026-bangladeshi-general-election",
+      "from": "node:2024-bangladesh-july-revolution",
+      "to": "node:2026-bangladeshi-general-election",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Le scrutin de février 2026 clôt la transition ouverte par la chute de Sheikh Hasina."
+    },
+    {
+      "id": "2026-santa-marta-conference-reaction-to-2025-cop30-belem",
+      "from": "node:2026-santa-marta-conference",
+      "to": "node:2025-cop30-belem",
+      "type": "reaction_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "La conférence est convoquée par la Colombie et les Pays-Bas parce que la COP30 n'a pas inscrit de feuille de route de sortie des fossiles dans son texte final.",
+      "sources": [{"ref": "carbonbrief-2026-santa-marta-outcomes"}]
+    },
+    {
+      "id": "2026-first-three-year-period-above-1-5-c-continues-2024-first-year-above-1-5-c",
+      "from": "node:2026-first-three-year-period-above-1-5-c",
+      "to": "node:2024-first-year-above-1-5-c",
+      "type": "continues",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Le franchissement de +1,5 °C sur trois ans prolonge celui de 2024, première année isolée au-dessus du seuil.",
+      "sources": [{"ref": "copernicus-2026-01-2025-third-hottest-year"}]
+    },
+    {
+      "id": "2026-us-withdrawal-from-international-organizations-continues-2017-us-withdrawal-from-the-paris-agreement",
+      "from": "node:2026-us-withdrawal-from-international-organizations",
+      "to": "node:2017-us-withdrawal-from-the-paris-agreement",
+      "type": "continues",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Après l'accord de Paris (2017, puis 2025), Washington quitte la convention-cadre sur le climat elle-même.",
+      "sources": [{"ref": "pbs-2026-01-07-us-leaves-66-organizations"}]
     }
   ]
 }

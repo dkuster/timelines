@@ -1989,6 +1989,281 @@
       "parents": [{"id": "1986-far-right-and-european-integration"}],
       "organizations": ["fpo", "ovp", "spo"],
       "status": "draft"
+    },
+    {
+      "id": "2024-fpo-wins-styrian-state-election",
+      "title": {
+        "fr": "Le FPÖ remporte la Styrie",
+        "en": "FPÖ wins the Styrian state election",
+        "de": "FPÖ gewinnt die steirische Landtagswahl",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2024-11-24"},
+      "summary": {
+        "fr": "Le FPÖ arrive en tête des élections régionales de Styrie avec 34,8 % ; le 18 décembre, Mario Kunasek devient, avec les voix de l'ÖVP, le premier gouverneur FPÖ d'un Land autre que la Carinthie.",
+        "en": "The FPÖ comes first in the Styrian state election with 34.8%; on 18 December, with ÖVP votes, Mario Kunasek becomes the first FPÖ governor of a state other than Carinthia.",
+        "de": "Die FPÖ wird bei der steirischen Landtagswahl mit 34,8 % stärkste Partei; am 18. Dezember wird Mario Kunasek mit den Stimmen der ÖVP erster FPÖ-Landeshauptmann außerhalb Kärntens.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1986-far-right-and-european-integration"}],
+      "persons": ["mario-kunasek"],
+      "places": ["styria"],
+      "organizations": ["fpo", "ovp"],
+      "sources": [{"ref": "wp-en-2024-styrian-state-election"}, {"ref": "wp-en-styria"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-failed-fpo-ovp-coalition-talks",
+      "title": {
+        "fr": "Mandat de Kickl et échec des négociations FPÖ-ÖVP",
+        "en": "Kickl's mandate and failed FPÖ-ÖVP coalition talks",
+        "de": "Regierungsauftrag an Kickl und Scheitern der FPÖ-ÖVP-Verhandlungen",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "2025-01-06"},
+      "end": {"date": "2025-02-12"},
+      "summary": {
+        "fr": "Après l'échec des pourparlers ÖVP-SPÖ-NEOS et la démission de Nehammer, le président charge Kickl de former le gouvernement : l'extrême droite approche de la chancellerie, mais les négociations avec l'ÖVP échouent, notamment sur le ministère de l'Intérieur.",
+        "en": "After ÖVP-SPÖ-NEOS talks fail and Nehammer resigns, the president asks Kickl to form a government: the far right comes close to the chancellery, but talks with the ÖVP collapse, notably over the interior ministry.",
+        "de": "Nach dem Scheitern der Gespräche zwischen ÖVP, SPÖ und NEOS und Nehammers Rücktritt beauftragt der Bundespräsident Kickl mit der Regierungsbildung: Die extreme Rechte steht vor dem Kanzleramt, doch die Verhandlungen mit der ÖVP scheitern, vor allem am Innenministerium.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1986-far-right-and-european-integration"}],
+      "persons": ["herbert-kickl", "karl-nehammer", "christian-stocker"],
+      "places": ["vienna"],
+      "organizations": ["fpo", "ovp", "spo", "neos"],
+      "sources": [{"ref": "wp-en-2025-in-austria"}, {"ref": "ap-2025-02-12-kickl-talks-collapse"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-alarm-for-the-republic-demonstration",
+      "title": {
+        "fr": "Manifestation « Alarme pour la République »",
+        "en": "'Alarm for the Republic' demonstration",
+        "de": "Demonstration „Alarm für die Republik“",
+        "draft": ["en", "de"],
+        "orig": "de"
+      },
+      "type": "demonstration",
+      "start": {"date": "2025-01-09"},
+      "summary": {
+        "fr": "Trois jours après le mandat confié à Kickl, des dizaines de milliers de personnes (25 000 selon les autorités, 50 000 selon les organisateurs) manifestent devant la chancellerie contre un gouvernement dirigé par le FPÖ ; rassemblements aussi à Graz, Salzbourg et Innsbruck.",
+        "en": "Three days after Kickl receives his mandate, tens of thousands (25,000 according to the authorities, 50,000 according to organisers) protest outside the chancellery against an FPÖ-led government; rallies also in Graz, Salzburg and Innsbruck.",
+        "de": "Drei Tage nach dem Regierungsauftrag an Kickl demonstrieren Zehntausende (25.000 laut Behörden, 50.000 laut Veranstaltern) vor dem Kanzleramt gegen eine FPÖ-geführte Regierung; auch in Graz, Salzburg und Innsbruck gibt es Kundgebungen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1986-far-right-and-european-integration"}],
+      "places": ["vienna"],
+      "organizations": ["fpo"],
+      "sources": [{"ref": "vienna-at-2025-01-09-demo-against-fpo-government"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-stocker-government",
+      "title": {
+        "fr": "Gouvernement Stocker (ÖVP-SPÖ-NEOS)",
+        "en": "Stocker government (ÖVP-SPÖ-NEOS)",
+        "de": "Bundesregierung Stocker (ÖVP-SPÖ-NEOS)",
+        "draft": ["en", "de"]
+      },
+      "type": "government",
+      "start": {"date": "2025-03-03"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Première coalition à trois partis de la IIe République, dirigée par Christian Stocker (ÖVP), avec Andreas Babler (SPÖ) vice-chancelier ; le FPÖ, premier parti, reste dans l'opposition, et le ministère des Finances, confié au SPÖ, doit conduire l'assainissement budgétaire.",
+        "en": "The Second Republic's first three-party coalition, led by Christian Stocker (ÖVP) with Andreas Babler (SPÖ) as vice-chancellor; the FPÖ, the largest party, stays in opposition, and the finance ministry, held by the SPÖ, is to carry out budget consolidation.",
+        "de": "Erste Dreierkoalition der Zweiten Republik unter Christian Stocker (ÖVP) mit Andreas Babler (SPÖ) als Vizekanzler; die FPÖ als stärkste Partei bleibt in Opposition, und das von der SPÖ geführte Finanzministerium soll das Budget sanieren.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1986-far-right-and-european-integration"}],
+      "persons": ["christian-stocker", "andreas-babler", "markus-marterbauer"],
+      "places": ["vienna"],
+      "organizations": ["ovp", "spo", "neos"],
+      "sources": [{"ref": "aljazeera-2025-03-03-stocker-sworn-in"}, {"ref": "wp-en-2025-in-austria"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-vienna-state-election",
+      "title": {
+        "fr": "Élections municipales et régionales de Vienne",
+        "en": "Vienna state election",
+        "de": "Wiener Landtags- und Gemeinderatswahl",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2025-04-27"},
+      "summary": {
+        "fr": "Le SPÖ garde Vienne avec 39,4 % malgré le bond du FPÖ (20,4 %, +13 points) ; l'ÖVP s'effondre à 9,7 % et la liste KPÖ/LINKS double son score (4,1 %) sans obtenir d'élu. Michael Ludwig reste maire.",
+        "en": "The SPÖ holds Vienna with 39.4% despite the FPÖ's surge (20.4%, +13 points); the ÖVP collapses to 9.7% and the KPÖ/LINKS list doubles its vote (4.1%) without winning a seat. Michael Ludwig remains mayor.",
+        "de": "Die SPÖ behält Wien mit 39,4 % trotz des Sprungs der FPÖ (20,4 %, +13 Punkte); die ÖVP stürzt auf 9,7 % ab, und die Liste KPÖ/LINKS verdoppelt ihr Ergebnis (4,1 %), ohne Mandat. Michael Ludwig bleibt Bürgermeister.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1986-far-right-and-european-integration"}],
+      "persons": ["michael-ludwig"],
+      "places": ["vienna"],
+      "organizations": ["spo", "fpo", "ovp", "neos", "kpo"],
+      "sources": [{"ref": "wp-en-2025-viennese-state-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-double-budget-austerity",
+      "title": {
+        "fr": "Double budget d'austérité 2025-2026",
+        "en": "2025–2026 austerity double budget",
+        "de": "Sparbudget 2025/26 (Doppelbudget)",
+        "draft": ["en", "de"]
+      },
+      "type": "law",
+      "start": {"date": "2025-05-13"},
+      "end": {"date": "2025-06-18"},
+      "summary": {
+        "fr": "Le ministre SPÖ Marterbauer présente un double budget qui économise 6,4 milliards d'euros en 2025 et 8,7 en 2026 : suppression du bonus climat, gel des allocations familiales, hausse des cotisations maladie des retraités, mais aussi des taxes sur les banques et l'énergie.",
+        "en": "SPÖ minister Marterbauer presents a double budget saving €6.4 billion in 2025 and €8.7 billion in 2026: the climate bonus is scrapped, family benefits frozen and pensioners' health contributions raised, alongside higher levies on banks and energy.",
+        "de": "SPÖ-Finanzminister Marterbauer legt ein Doppelbudget vor, das 2025 6,4 und 2026 8,7 Milliarden Euro einspart: Abschaffung des Klimabonus, Aussetzen der Valorisierung der Familienleistungen, höhere Krankenversicherungsbeiträge für Pensionisten, aber auch höhere Banken- und Energieabgaben.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1986-far-right-and-european-integration"}],
+      "persons": ["markus-marterbauer"],
+      "places": ["vienna"],
+      "organizations": ["ovp", "spo", "neos"],
+      "tags": ["austérité"],
+      "sources": [
+        {"ref": "bmf-2025-06-18-double-budget-adopted"},
+        {"ref": "vienna-at-2025-05-14-savings-package"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-messenger-surveillance-law",
+      "title": {
+        "fr": "Loi sur la surveillance des messageries",
+        "en": "Messenger surveillance law",
+        "de": "Messenger-Überwachung",
+        "draft": ["en", "de"]
+      },
+      "type": "law",
+      "start": {"date": "2025-07-09"},
+      "summary": {
+        "fr": "Avec les voix de l'ÖVP, du SPÖ et d'une partie des NEOS, le Parlement autorise le renseignement intérieur (DSN) à lire les messageries chiffrées au moyen de logiciels espions ; le FPÖ et les Verts votent contre, les critiques dénonçant les risques d'abus.",
+        "en": "With votes from the ÖVP, the SPÖ and part of NEOS, parliament allows the domestic intelligence service (DSN) to read encrypted messages using spyware; the FPÖ and the Greens vote against, critics warning of potential abuse.",
+        "de": "Mit den Stimmen von ÖVP, SPÖ und Teilen der NEOS erlaubt der Nationalrat der Direktion Staatsschutz und Nachrichtendienst (DSN), verschlüsselte Nachrichten mittels Spionagesoftware mitzulesen; FPÖ und Grüne stimmen dagegen, Kritiker warnen vor Missbrauch.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1986-far-right-and-european-integration"}],
+      "places": ["vienna"],
+      "organizations": ["ovp", "spo", "neos"],
+      "tags": ["répression"],
+      "sources": [{"ref": "parlament-2025-07-09-messenger-surveillance"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-autumn-wage-restraint",
+      "title": {
+        "fr": "Automne 2025 : retraites, métallurgie et fonctionnaires sous l'inflation",
+        "en": "Autumn 2025: pensions, metalworkers and civil servants below inflation",
+        "de": "Herbst 2025: Pensionen, Metaller und Beamte unter der Inflation",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "2025-09-12"},
+      "end": {"date": "2025-10-07"},
+      "summary": {
+        "fr": "Le gouvernement plafonne la hausse des retraites (2,7 % jusqu'à 2 500 €, forfait au-delà) ; les métallos signent dès le premier tour un accord de crise sous l'inflation (+1,41 %) ; l'accord salarial des fonctionnaires est rouvert : gel jusqu'en juillet 2026.",
+        "en": "The government caps the pension increase (2.7% up to €2,500, a flat sum above); metalworkers sign a below-inflation crisis deal (+1.41%) in the first round; the civil servants' pay deal is reopened: a freeze until July 2026.",
+        "de": "Die Regierung deckelt die Pensionserhöhung (2,7 % bis 2.500 €, darüber ein Fixbetrag); die Metaller schließen schon in der ersten Runde einen Krisenabschluss unter der Inflation (+1,41 %); der Beamtenabschluss wird aufgeschnürt: Nulllohnrunde bis Juli 2026.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1986-far-right-and-european-integration"}],
+      "organizations": ["pro-ge", "gpa", "ogb"],
+      "tags": ["austérité"],
+      "sources": [
+        {"ref": "orf-2025-09-12-pension-adjustment-2026"},
+        {"ref": "orf-2025-09-22-metalworkers-agreement"},
+        {"ref": "orf-2025-10-07-civil-servants-pay-deal"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2026-spring-wage-round-strikes",
+      "title": {
+        "fr": "Grèves de la ronde salariale du printemps 2026",
+        "en": "Strikes in the spring 2026 wage round",
+        "de": "Streiks in der Frühjahrslohnrunde 2026",
+        "draft": ["en", "de"]
+      },
+      "type": "strike",
+      "start": {"date": "2026-03-03"},
+      "end": {"date": "2026-06-12"},
+      "summary": {
+        "fr": "Premières grèves de l'histoire de l'informatique (mars), puis débrayages et grèves allant jusqu'à huit heures dans la chimie (mai-juin) ; les accords restent sous l'inflation (3,35 % dans la chimie), rompant l'usage d'en compenser au moins la hausse des prix.",
+        "en": "First strikes in the history of the IT sector (March), then walkouts and strikes of up to eight hours in the chemical industry (May–June); the deals stay below inflation (3.35% in chemicals), breaking with the practice of at least matching price rises.",
+        "de": "Erste Streiks in der Geschichte der IT-Branche (März), dann Warnstreiks und bis zu achtstündige Streiks in der chemischen Industrie (Mai–Juni); die Abschlüsse bleiben unter der Inflation (3,35 % in der Chemie), die Abgeltung der Teuerung als Untergrenze ist gebrochen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1986-far-right-and-european-integration"}],
+      "organizations": ["gpa", "pro-ge", "ogb"],
+      "sources": [
+        {"ref": "pressefeuer-2026-it-strike-approval"},
+        {"ref": "salzburg24-2026-03-10-it-agreement"},
+        {"ref": "orf-2026-03-10-it-agreement"},
+        {"ref": "heute-2026-05-21-chemical-warning-strikes"},
+        {"ref": "orf-2026-06-12-chemical-agreement"},
+        {"ref": "wko-2026-06-19-spring-wage-round-review"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2026-graz-municipal-election",
+      "title": {
+        "fr": "Nouvelle victoire du KPÖ à Graz",
+        "en": "KPÖ wins again in Graz",
+        "de": "Erneuter KPÖ-Sieg in Graz",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2026-06-28"},
+      "summary": {
+        "fr": "Le Parti communiste d'Elke Kahr obtient 35,7 % (+6,8 points) aux municipales de Graz, loin devant l'ÖVP (25,3 %) ; le SPÖ tombe à 5,6 %, son pire score dans la ville.",
+        "en": "Elke Kahr's Communist Party wins 35.7% (+6.8 points) in the Graz municipal election, far ahead of the ÖVP (25.3%); the SPÖ falls to 5.6%, its worst result in the city.",
+        "de": "Die KPÖ von Elke Kahr erreicht bei der Grazer Gemeinderatswahl 35,7 % (+6,8 Punkte), weit vor der ÖVP (25,3 %); die SPÖ fällt auf 5,6 %, ihr schlechtestes Ergebnis in der Stadt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1986-far-right-and-european-integration"}],
+      "persons": ["elke-kahr"],
+      "places": ["graz"],
+      "organizations": ["kpo", "ovp", "spo", "fpo"],
+      "sources": [{"ref": "wp-en-2026-graz-local-election"}, {"ref": "orf-2026-06-29-graz-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-unis-retten-demonstration",
+      "title": {
+        "fr": "Manifestation « Alerte rouge » pour les universités",
+        "en": "'Red Alert' demonstration for the universities",
+        "de": "Demonstration „Alarmstufe Rot – #UnisRetten“",
+        "draft": ["en", "de"],
+        "orig": "de"
+      },
+      "type": "demonstration",
+      "start": {"date": "2026-10-22"},
+      "summary": {
+        "fr": "À l'appel de l'ÖH et du syndicat de la fonction publique, des dizaines de milliers d'étudiants et de personnels défilent à Vienne contre un budget universitaire 2028-2030 gelé à 16 milliards d'euros, qui imposerait des suppressions de postes.",
+        "en": "Called by the ÖH students' union and the public service union, tens of thousands of students and staff march in Vienna against a 2028–2030 university budget frozen at €16 billion, which would force job cuts.",
+        "de": "Auf Aufruf der ÖH und der Gewerkschaft Öffentlicher Dienst demonstrieren Zehntausende Studierende und Beschäftigte in Wien gegen ein bei 16 Milliarden Euro eingefrorenes Universitätsbudget 2028–2030, das Stellenabbau erzwingen würde.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1986-far-right-and-european-integration"}],
+      "places": ["vienna"],
+      "organizations": ["oh"],
+      "tags": ["austérité"],
+      "sources": [
+        {"ref": "vol-at-2026-10-22-university-demo"},
+        {"ref": "vienna-at-2026-10-23-demo-police"},
+        {"ref": "wsws-2026-10-28-student-protests-vienna"}
+      ],
+      "status": "draft"
     }
   ]
 }

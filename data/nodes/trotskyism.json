@@ -619,6 +619,192 @@
       "organizations": ["imt"],
       "sources": [{"ref": "wp-en-revolutionary-communist-international"}],
       "status": "draft"
+    },
+    {
+      "id": "2024-split-of-the-isa",
+      "title": {
+        "fr": "Éclatement de l'Alternative socialiste internationale",
+        "en": "Break-up of International Socialist Alternative",
+        "de": "Zerfall der Internationalen Sozialistischen Alternative",
+        "draft": ["en", "de"]
+      },
+      "type": "split",
+      "start": {"date": "2024-07"},
+      "summary": {
+        "fr": "L'ISA, issue de la scission du CWI en 2019, se divise : le Socialist Party irlandais s'en désaffilie en juillet 2024 et forme avec d'autres sections le Projet pour une Internationale marxiste révolutionnaire.",
+        "en": "ISA, born of the 2019 CWI split, breaks apart: the Irish Socialist Party disaffiliates in July 2024 and forms the Project for a Revolutionary Marxist International with other sections.",
+        "de": "Die aus der CWI-Spaltung von 2019 hervorgegangene ISA zerfällt: Die irische Socialist Party tritt im Juli 2024 aus und bildet mit anderen Sektionen das Projekt für eine Revolutionär-Marxistische Internationale.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1940-fourth-international-after-trotsky"}],
+      "organizations": ["isa", "cwi"],
+      "sources": [
+        {"ref": "wp-en-socialist-party-ireland"},
+        {"ref": "slp-2025-leaving-the-prmi"},
+        {"ref": "hm-world-trotskyism-in-2025"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2024-founding-of-the-pcr-france",
+      "title": {
+        "fr": "Congrès fondateur du Parti communiste révolutionnaire (France)",
+        "en": "Founding congress of the Revolutionary Communist Party (France)",
+        "de": "Gründungskongress der Revolutionären Kommunistischen Partei (Frankreich)",
+        "draft": ["en", "de"]
+      },
+      "type": "founding",
+      "start": {"date": "2024-11-30"},
+      "end": {"date": "2024-12-01"},
+      "summary": {
+        "fr": "À Ivry-sur-Seine, plus de 160 militants de la section française de l'Internationale communiste révolutionnaire fondent le Parti communiste révolutionnaire, décidé lors d'une conférence nationale en mai.",
+        "en": "In Ivry-sur-Seine, over 160 activists of the French section of the Revolutionary Communist International found the Revolutionary Communist Party, decided at a national conference in May.",
+        "de": "In Ivry-sur-Seine gründen über 160 Aktivisten der französischen Sektion der Revolutionären Kommunistischen Internationale die Revolutionäre Kommunistische Partei, beschlossen auf einer Landeskonferenz im Mai.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2024-founding-of-the-rci"}],
+      "places": ["ivry-sur-seine"],
+      "organizations": ["pcr-france", "imt"],
+      "sources": [{"ref": "marxist-com-2024-12-france-pcr-founding-congress"}, {"ref": "wp-en-ivry-sur-seine"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-18th-world-congress-of-the-fourth-international",
+      "title": {
+        "fr": "XVIIIe congrès mondial de la IVe Internationale",
+        "en": "18th World Congress of the Fourth International",
+        "de": "18. Weltkongress der Vierten Internationale",
+        "draft": ["en", "de"]
+      },
+      "type": "congress",
+      "start": {"date": "2025-02"},
+      "summary": {
+        "fr": "Réuni fin février en Belgique avec quelque 150 participants de 42 pays, le congrès adopte un « Manifeste pour une révolution écosocialiste » et une résolution de soutien à la résistance ukrainienne.",
+        "en": "Meeting in Belgium at the end of February with some 150 participants from 42 countries, the congress adopts a 'Manifesto for Ecosocialist Revolution' and a resolution supporting Ukrainian resistance.",
+        "de": "Der Ende Februar in Belgien mit rund 150 Teilnehmern aus 42 Ländern tagende Kongress verabschiedet ein „Manifest für die ökosozialistische Revolution“ und eine Resolution zur Unterstützung des ukrainischen Widerstands.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1940-fourth-international-after-trotsky"}],
+      "places": ["belgium"],
+      "organizations": ["fourth-international"],
+      "sources": [{"ref": "fi-2025-03-18th-world-congress"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-death-of-peter-taaffe",
+      "title": {
+        "fr": "Mort de Peter Taaffe",
+        "en": "Death of Peter Taaffe",
+        "de": "Tod von Peter Taaffe",
+        "draft": ["en", "de"]
+      },
+      "type": "death",
+      "start": {"date": "2025-04-23"},
+      "summary": {
+        "fr": "Peter Taaffe, dirigeant historique de la tendance Militant et du CWI, secrétaire général du Socialist Party d'Angleterre et du pays de Galles de 1997 à 2020, meurt à 83 ans.",
+        "en": "Peter Taaffe, a historic leader of the Militant tendency and the CWI and general secretary of the Socialist Party of England and Wales from 1997 to 2020, dies aged 83.",
+        "de": "Peter Taaffe, historischer Führer der Militant-Strömung und des CWI und von 1997 bis 2020 Generalsekretär der Socialist Party in England und Wales, stirbt mit 83 Jahren.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1940-fourth-international-after-trotsky"}],
+      "persons": ["peter-taaffe"],
+      "organizations": ["cwi", "militant-tendency"],
+      "sources": [{"ref": "wp-en-peter-taaffe"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-rci-world-congress",
+      "title": {
+        "fr": "Congrès mondial de l'Internationale communiste révolutionnaire",
+        "en": "World Congress of the Revolutionary Communist International",
+        "de": "Weltkongress der Revolutionären Kommunistischen Internationale",
+        "draft": ["en", "de"]
+      },
+      "type": "congress",
+      "start": {"date": "2025-08"},
+      "summary": {
+        "fr": "Début août en Italie, le premier congrès mondial de l'ICR depuis sa fondation réunit plus de 350 délégués ; l'organisation revendique alors environ 7 100 membres.",
+        "en": "In early August in Italy, the RCI's first world congress since its founding brings together over 350 delegates; the organisation then claims about 7,100 members.",
+        "de": "Anfang August tagt in Italien der erste Weltkongress der RKI seit ihrer Gründung mit über 350 Delegierten; die Organisation gibt damals rund 7.100 Mitglieder an.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2024-founding-of-the-rci"}],
+      "persons": ["alan-woods"],
+      "organizations": ["imt"],
+      "sources": [{"ref": "marxist-com-2025-12-rci-in-2025"}, {"ref": "hm-world-trotskyism-in-2025"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-lit-ci-congress-and-splits",
+      "title": {
+        "fr": "XVIe congrès de la LIT-QI et scissions",
+        "en": "16th Congress of the LIT-CI and splits",
+        "de": "16. Kongress der LIT-CI und Abspaltungen",
+        "draft": ["en", "de"]
+      },
+      "type": "split",
+      "start": {"date": "2025-09"},
+      "summary": {
+        "fr": "Le congrès de la Ligue internationale des travailleurs, principal courant moréniste, provoque deux scissions : le CORI-QI et le Comité pour la reconstruction de la LIT ; le PSTU brésilien se divise aussi.",
+        "en": "The congress of the International Workers' League, the main Morenoist current, triggers two splits: CORI-QI and the Committee for the Reconstruction of the LIT; Brazil's PSTU also divides.",
+        "de": "Der Kongress der Internationalen Arbeiterliga, der wichtigsten morenistischen Strömung, führt zu zwei Abspaltungen: CORI-QI und dem Komitee für den Wiederaufbau der LIT; auch die brasilianische PSTU spaltet sich.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1940-fourth-international-after-trotsky"}],
+      "organizations": ["lit-ci"],
+      "sources": [{"ref": "wp-en-lit-ci"}, {"ref": "hm-world-trotskyism-in-2025"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-oci-split-from-the-rci",
+      "title": {
+        "fr": "Rupture de l'OCI brésilienne avec l'ICR",
+        "en": "Brazilian OCI breaks with the RCI",
+        "de": "Bruch der brasilianischen OCI mit der RKI",
+        "draft": ["en", "de"]
+      },
+      "type": "split",
+      "start": {"date": "2025-09-14"},
+      "summary": {
+        "fr": "La majorité de la direction de la section brésilienne, autour de Serge Goulart, rompt avec l'Internationale communiste révolutionnaire ; la minorité refonde une section, l'ICR Brésil, à São Paulo du 20 au 23 novembre.",
+        "en": "The majority of the Brazilian section's leadership, around Serge Goulart, breaks with the Revolutionary Communist International; the minority refounds a section, RCI Brazil, in São Paulo on 20–23 November.",
+        "de": "Die Mehrheit der Führung der brasilianischen Sektion um Serge Goulart bricht mit der Revolutionären Kommunistischen Internationale; die Minderheit gründet vom 20. bis 23. November in São Paulo eine neue Sektion, RKI Brasilien.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2024-founding-of-the-rci"}],
+      "places": ["sao-paulo"],
+      "organizations": ["oci-brazil", "imt"],
+      "sources": [
+        {"ref": "oci-2025-09-statement-on-the-split"},
+        {"ref": "marxist-com-2025-11-rci-brazil-is-born"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-argentine-legislative-election-fit-u",
+      "title": {
+        "fr": "Le FIT-U aux législatives argentines de 2025",
+        "en": "The FIT-U in the 2025 Argentine legislative election",
+        "de": "Die FIT-U bei der argentinischen Parlamentswahl 2025",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2025-10-26"},
+      "summary": {
+        "fr": "Face à la poussée du parti de Milei, le Front de gauche et des travailleurs – Unité fait élire trois députés, dont Myriam Bregman (plus de 9 % à Buenos Aires) et Nicolás del Caño, et conserve quatre sièges.",
+        "en": "Against the surge of Milei's party, the Workers' Left Front – Unity elects three deputies, including Myriam Bregman (over 9% in Buenos Aires city) and Nicolás del Caño, and keeps four seats.",
+        "de": "Gegen den Vormarsch von Mileis Partei bringt die Front der Linken und Arbeiter – Einheit drei Abgeordnete durch, darunter Myriam Bregman (über 9 % in der Stadt Buenos Aires) und Nicolás del Caño, und behält vier Sitze.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1940-fourth-international-after-trotsky"}],
+      "persons": ["myriam-bregman", "nicolas-del-cano"],
+      "places": ["buenos-aires"],
+      "organizations": ["fit-u"],
+      "sources": [
+        {"ref": "tiempoar-2025-10-26-fit-u-election"},
+        {"ref": "montevideo-2025-10-27-argentina-legislative-results"}
+      ],
+      "status": "draft"
     }
   ]
 }

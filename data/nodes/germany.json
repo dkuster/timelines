@@ -3551,6 +3551,309 @@
       "organizations": ["rwe", "german-greens"],
       "sources": [{"ref": "wp-en-lutzerath"}],
       "status": "draft"
+    },
+    {
+      "id": "2025-protests-against-cdu-afd-cooperation",
+      "title": {
+        "fr": "Manifestations contre la coopération CDU-AfD",
+        "en": "Protests against CDU-AfD cooperation",
+        "de": "Proteste gegen die Zusammenarbeit von Union und AfD",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Brandmauer-Proteste"],
+      "type": "demonstration",
+      "start": {"date": "2025-02-01"},
+      "end": {"date": "2025-02-08"},
+      "summary": {
+        "fr": "Fin janvier, Merz fait voter une motion anti-immigration avec les voix de l'AfD, brisant le « pare-feu ». Plus de 220 000 personnes défilent le 1er février, 160 000 à Berlin le 2 selon la police, 250 000 à Munich le 8.",
+        "en": "In late January Merz passes an anti-immigration motion with AfD votes, breaching the 'firewall'. Over 220,000 people march on 1 February, 160,000 in Berlin on the 2nd according to police, and 250,000 in Munich on the 8th.",
+        "de": "Ende Januar bringt Merz einen Antrag gegen Zuwanderung mit AfD-Stimmen durch und durchbricht die „Brandmauer“. Am 1. Februar demonstrieren über 220 000 Menschen, am 2. laut Polizei 160 000 in Berlin, am 8. 250 000 in München.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-reunified-germany"}],
+      "persons": ["friedrich-merz"],
+      "places": ["berlin", "munich"],
+      "organizations": ["cdu", "afd"],
+      "sources": [
+        {"ref": "aljazeera-2025-02-02-firewall-protests"},
+        {"ref": "yahoo-2025-02-munich-march-against-afd"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-debt-brake-reform-and-rearmament",
+      "title": {
+        "fr": "Réforme du frein à l'endettement et réarmement",
+        "en": "Debt brake reform and rearmament",
+        "de": "Reform der Schuldenbremse und Aufrüstung",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Schuldenbremse"],
+      "type": "law",
+      "start": {"date": "2025-03-18"},
+      "end": {"date": "2025-03-21"},
+      "summary": {
+        "fr": "Le Bundestag sortant, puis le Bundesrat, modifient la Loi fondamentale : les dépenses militaires au-delà de 1 % du PIB échappent au frein à l'endettement et un fonds spécial de 500 milliards d'euros est créé pour les infrastructures.",
+        "en": "The outgoing Bundestag, then the Bundesrat, amend the Basic Law: military spending above 1% of GDP is exempted from the debt brake and a €500 billion special fund is set up for infrastructure.",
+        "de": "Der scheidende Bundestag und danach der Bundesrat ändern das Grundgesetz: Verteidigungsausgaben über 1 % des BIP werden von der Schuldenbremse ausgenommen, und ein Sondervermögen von 500 Milliarden Euro für Infrastruktur wird geschaffen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-reunified-germany"}],
+      "persons": ["friedrich-merz"],
+      "organizations": ["cdu", "spd", "german-greens"],
+      "sources": [{"ref": "euronews-2025-03-21-bundesrat-defence-spending"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-public-sector-warning-strikes",
+      "title": {
+        "orig": "de",
+        "fr": "Grèves d'avertissement dans la fonction publique",
+        "en": "Public sector warning strikes",
+        "de": "Warnstreiks im öffentlichen Dienst",
+        "draft": ["en"]
+      },
+      "type": "strike",
+      "start": {"date": "2025-01"},
+      "end": {"date": "2025-04-06"},
+      "summary": {
+        "fr": "Ver.di et le dbb multiplient les grèves d'avertissement, aéroports compris, pour 2,5 millions d'agents de l'État fédéral et des communes. Après arbitrage, l'accord du 6 avril donne 3 % puis 2,8 %, loin des 8 % revendiqués.",
+        "en": "Ver.di and the dbb stage repeated warning strikes, including at airports, for 2.5 million federal and municipal employees. After arbitration, the 6 April deal grants 3% then 2.8%, far below the 8% demanded.",
+        "de": "Ver.di und dbb rufen wiederholt zu Warnstreiks auf, auch an Flughäfen, für 2,5 Millionen Beschäftigte von Bund und Kommunen. Nach der Schlichtung bringt die Einigung vom 6. April 3 % und dann 2,8 %, weit unter den geforderten 8 %.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-reunified-germany"}],
+      "organizations": ["verdi"],
+      "sources": [{"ref": "zdf-2025-04-06-public-sector-pay-deal"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-afd-classified-as-extremist",
+      "title": {
+        "fr": "L'AfD classée extrémiste de droite",
+        "en": "AfD classified as right-wing extremist",
+        "de": "Einstufung der AfD als gesichert rechtsextremistisch",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "2025-05-02"},
+      "summary": {
+        "fr": "L'Office fédéral de protection de la Constitution classe l'AfD comme organisation d'extrême droite avérée, en raison de sa conception ethnique du peuple. Saisi par l'AfD, le tribunal administratif de Cologne suspend ce classement le 26 février 2026.",
+        "en": "The Federal Office for the Protection of the Constitution classifies the AfD as a confirmed right-wing extremist organisation because of its ethnic conception of the people. On the AfD's application, the Cologne administrative court suspends the classification on 26 February 2026.",
+        "de": "Das Bundesamt für Verfassungsschutz stuft die AfD wegen ihres ethnisch-abstammungsmäßigen Volksverständnisses als gesichert rechtsextremistisch ein. Auf Antrag der AfD setzt das Verwaltungsgericht Köln die Einstufung am 26. Februar 2026 vorläufig aus.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-reunified-germany"}],
+      "places": ["cologne"],
+      "organizations": ["afd", "bfv"],
+      "sources": [{"ref": "lto-2026-02-26-vg-koeln-afd"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-merz-government",
+      "title": {
+        "orig": "de",
+        "fr": "Gouvernement Merz",
+        "en": "Merz government",
+        "de": "Kabinett Merz",
+        "draft": ["en"]
+      },
+      "type": "government",
+      "start": {"date": "2025-05-06"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Coalition CDU/CSU-SPD : Merz n'est élu chancelier qu'au second tour, une première depuis 1949. Le SPD Klingbeil est vice-chancelier et ministre des Finances. Après les défaites régionales de 2026, la coalition se déchire et Bärbel Bas quitte le ministère du Travail.",
+        "en": "CDU/CSU-SPD coalition: Merz is elected chancellor only in the second ballot, a first since 1949. The SPD's Klingbeil is vice-chancellor and finance minister. After the 2026 state election defeats the coalition is torn by infighting and Bärbel Bas leaves the labour ministry.",
+        "de": "Koalition aus CDU/CSU und SPD: Merz wird erst im zweiten Wahlgang zum Kanzler gewählt, erstmals seit 1949. Klingbeil (SPD) wird Vizekanzler und Finanzminister. Nach den Niederlagen bei den Landtagswahlen 2026 zerstreitet sich die Koalition, Bärbel Bas verlässt das Arbeitsministerium.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-reunified-germany"}],
+      "persons": ["friedrich-merz", "lars-klingbeil", "barbel-bas"],
+      "places": ["berlin"],
+      "organizations": ["cdu", "csu", "spd"],
+      "sources": [
+        {"ref": "wp-en-merz-cabinet"},
+        {"ref": "hurriyet-2026-10-12-bas-resignation"},
+        {"ref": "irishtimes-2026-10-10-german-coalition"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-berlin-all-eyes-on-gaza-demonstration",
+      "title": {
+        "fr": "Manifestation « All Eyes on Gaza » à Berlin",
+        "en": "'All Eyes on Gaza' demonstration in Berlin",
+        "de": "Demonstration „All Eyes on Gaza“ in Berlin",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2025-09-27"},
+      "summary": {
+        "fr": "Plus grande manifestation pour la Palestine en Allemagne : 60 000 personnes selon la police, plus de 100 000 selon les organisateurs, exigent l'arrêt des livraisons d'armes à Israël, malgré une répression qui va jusqu'aux arrêtés d'expulsion de militants.",
+        "en": "The largest pro-Palestine demonstration in Germany: 60,000 people according to police, over 100,000 according to organisers, demand an end to arms deliveries to Israel, despite repression that extends to deportation orders against activists.",
+        "de": "Die bisher größte Palästina-Demonstration in Deutschland: Laut Polizei 60 000, laut Veranstaltern über 100 000 Menschen fordern einen Stopp der Waffenlieferungen an Israel, trotz einer Repression bis hin zu Ausweisungsverfügungen gegen Aktivisten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-reunified-germany"}, {"id": "middle-east-palestine"}, {"id": "2023-gaza-war"}],
+      "places": ["berlin"],
+      "organizations": ["die-linke"],
+      "tags": ["palestine"],
+      "sources": [
+        {"ref": "zdf-2025-09-27-gaza-demonstration-berlin"},
+        {"ref": "aljazeera-2025-04-14-germany-deportation-activists"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-military-service-law-and-school-strikes",
+      "title": {
+        "orig": "de",
+        "fr": "Loi sur le service militaire et grèves scolaires",
+        "en": "Military service law and school strikes",
+        "de": "Wehrdienstmodernisierungsgesetz und Schulstreiks",
+        "draft": ["en"]
+      },
+      "type": "law",
+      "start": {"date": "2025-12-05"},
+      "summary": {
+        "fr": "Le Bundestag rétablit le conseil de révision obligatoire pour les hommes nés à partir de 2008 ; le service reste volontaire, mais une conscription peut être décidée par une nouvelle loi. Le même jour, des dizaines de milliers d'élèves font grève dans près de 90 villes.",
+        "en": "The Bundestag reinstates compulsory medical screening for men born from 2008; service remains voluntary, but conscription can be ordered by a further law. The same day tens of thousands of pupils strike in some 90 cities.",
+        "de": "Der Bundestag führt die Musterungspflicht für Männer ab Jahrgang 2008 wieder ein; der Dienst bleibt freiwillig, eine Bedarfswehrpflicht kann aber per Gesetz angeordnet werden. Am selben Tag streiken Zehntausende Schülerinnen und Schüler in rund 90 Städten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-reunified-germany"}],
+      "persons": ["boris-pistorius"],
+      "places": ["berlin"],
+      "organizations": ["cdu", "spd"],
+      "sources": [
+        {"ref": "evangelisch-2025-12-05-wehrdienst"},
+        {"ref": "bpb-2025-12-protests-wehrdienstgesetz"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-industrial-job-losses",
+      "title": {
+        "fr": "Saignée de l'emploi industriel",
+        "en": "Industrial job losses",
+        "de": "Arbeitsplatzabbau in der Industrie",
+        "draft": ["en", "de"]
+      },
+      "type": "crisis",
+      "start": {"date": "2025"},
+      "summary": {
+        "fr": "L'industrie supprime environ 124 000 emplois en 2025, deux fois plus qu'en 2024, dont 50 000 dans l'automobile, frappée par l'effondrement des commandes, les faillites de sous-traitants et les délocalisations ; l'automobile a perdu 111 000 emplois depuis 2019.",
+        "en": "Industry cuts some 124,000 jobs in 2025, twice as many as in 2024, including 50,000 in the car industry, hit by collapsing orders, supplier bankruptcies and relocations; the car industry has lost 111,000 jobs since 2019.",
+        "de": "Die Industrie baut 2025 rund 124 000 Stellen ab, doppelt so viele wie 2024, davon 50 000 in der Autoindustrie, getroffen von Auftragseinbrüchen, Zulieferer-Insolvenzen und Verlagerungen; seit 2019 hat sie 111 000 Arbeitsplätze verloren.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-reunified-germany"}],
+      "organizations": ["ig-metall"],
+      "sources": [{"ref": "yahoo-2026-02-17-ey-industry-job-cuts"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-basic-income-support-reform",
+      "title": {
+        "orig": "de",
+        "fr": "Remplacement du Bürgergeld par la Grundsicherung",
+        "en": "Replacement of Bürgergeld by basic income support",
+        "de": "Neue Grundsicherung statt Bürgergeld",
+        "draft": ["en"]
+      },
+      "aliases": ["Grundsicherungsgeld", "Réforme du Bürgergeld"],
+      "type": "law",
+      "start": {"date": "2026-03-05"},
+      "summary": {
+        "fr": "Votée par 320 voix contre 268, la réforme durcit l'aide aux chômeurs de longue durée : priorité au placement, sanctions de 30 %, suppression totale possible, travail exigé des parents dès les 14 mois de l'enfant. En vigueur dès le 1er juillet.",
+        "en": "Passed by 320 votes to 268, the reform tightens benefits for the long-term unemployed: priority to job placement, 30% sanctions, possible total withdrawal, and work required of parents once a child is 14 months old. In force from 1 July.",
+        "de": "Mit 320 zu 268 Stimmen beschlossen, verschärft die Reform die Leistungen für Langzeitarbeitslose: Vorrang der Vermittlung, Kürzungen um 30 %, möglicher vollständiger Wegfall, Arbeitspflicht für Eltern ab dem 14. Lebensmonat des Kindes. In Kraft ab 1. Juli.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-reunified-germany"}, {"id": "2003-agenda-2010"}],
+      "persons": ["barbel-bas"],
+      "organizations": ["cdu", "csu", "spd", "die-linke"],
+      "sources": [
+        {"ref": "bundestag-2026-03-05-grundsicherung"},
+        {"ref": "bundesregierung-neue-grundsicherung"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2026-saxony-anhalt-state-election",
+      "title": {
+        "orig": "de",
+        "fr": "Victoire de l'AfD en Saxe-Anhalt",
+        "en": "AfD victory in Saxony-Anhalt",
+        "de": "Landtagswahl in Sachsen-Anhalt 2026",
+        "draft": ["en"]
+      },
+      "type": "election",
+      "start": {"date": "2026-09-06"},
+      "summary": {
+        "fr": "L'AfD obtient 43,8 % et 39 sièges sur 83, sans majorité absolue ; la CDU s'effondre à 17,2 %. Le 6 octobre, un député AfD est élu président du Landtag, une première ; Ulrich Siegmund cherche les voix d'élus d'autres partis pour devenir ministre-président.",
+        "en": "The AfD wins 43.8% and 39 of 83 seats, short of an absolute majority; the CDU collapses to 17.2%. On 6 October an AfD deputy is elected president of the Landtag, a first; Ulrich Siegmund seeks votes from other parties' deputies to become minister-president.",
+        "de": "Die AfD erreicht 43,8 % und 39 von 83 Sitzen, verfehlt aber die absolute Mehrheit; die CDU stürzt auf 17,2 % ab. Am 6. Oktober wird erstmals ein AfD-Abgeordneter Landtagspräsident; Ulrich Siegmund wirbt um Stimmen aus anderen Fraktionen für die Wahl zum Ministerpräsidenten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-reunified-germany"}],
+      "persons": ["ulrich-siegmund"],
+      "places": ["magdeburg"],
+      "organizations": ["afd", "cdu", "bsw"],
+      "sources": [{"ref": "osw-2026-09-07-afd-saxony-anhalt"}, {"ref": "zdf-2026-10-06-saxony-anhalt-landtag"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-berlin-and-mecklenburg-vorpommern-elections",
+      "title": {
+        "fr": "Élections de Berlin et du Mecklembourg-Poméranie",
+        "en": "Berlin and Mecklenburg-Vorpommern elections",
+        "de": "Wahlen in Berlin und Mecklenburg-Vorpommern",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2026-09-20"},
+      "summary": {
+        "fr": "À Berlin, Die Linke devient pour la première fois le premier parti (25,7 %). Au Mecklembourg, l'AfD arrive en tête (38,2 %) devant le SPD et la CDU, à 4,9 %, perd tous ses sièges, une première pour elle dans un Land. Merz parle de catastrophe.",
+        "en": "In Berlin, Die Linke becomes the largest party for the first time (25.7%). In Mecklenburg-Vorpommern the AfD comes first (38.2%) ahead of the SPD, and the CDU, on 4.9%, loses all its seats, a first for it in any state. Merz calls it a catastrophe.",
+        "de": "In Berlin wird die Linke erstmals stärkste Kraft (25,7 %). In Mecklenburg-Vorpommern liegt die AfD (38,2 %) vor der SPD, die CDU scheitert mit 4,9 % an der Fünfprozenthürde, erstmals in einem Bundesland. Merz spricht von einer Katastrophe.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-reunified-germany"}],
+      "persons": ["friedrich-merz"],
+      "places": ["berlin", "schwerin"],
+      "organizations": ["die-linke", "afd", "cdu", "spd"],
+      "sources": [
+        {"ref": "euronews-2026-09-21-berlin-mecklenburg-elections"},
+        {"ref": "bluewin-2026-09-21-cdu-ousted-left-wins-berlin"},
+        {"ref": "euobserver-2026-09-21-merz-survival"},
+        {"ref": "wp-en-schwerin"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2026-dgb-action-day-for-the-welfare-state",
+      "title": {
+        "orig": "de",
+        "fr": "Journée d'action du DGB pour l'État social",
+        "en": "DGB action day for the welfare state",
+        "de": "DGB-Aktionstag für den Sozialstaat",
+        "draft": ["en"]
+      },
+      "aliases": ["Hart verdient!"],
+      "type": "demonstration",
+      "start": {"date": "2026-09-26"},
+      "summary": {
+        "fr": "Sous le mot d'ordre « Durement gagné ! », environ 175 000 personnes selon le DGB manifestent dans quinze villes contre la remise en cause de la journée de huit heures, le recul de l'âge de la retraite et les coupes dans la santé et la dépendance.",
+        "en": "Under the slogan 'Hard-earned!', some 175,000 people according to the DGB demonstrate in fifteen cities against attacks on the eight-hour day, a higher retirement age and cuts in health and long-term care.",
+        "de": "Unter dem Motto „Hart verdient!“ demonstrieren laut DGB rund 175 000 Menschen in fünfzehn Städten gegen die Aufweichung des Achtstundentags, ein höheres Rentenalter und Kürzungen bei Gesundheit und Pflege.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-reunified-germany"}],
+      "places": ["nuremberg", "stuttgart", "frankfurt", "berlin"],
+      "organizations": ["dgb", "ig-metall", "verdi"],
+      "sources": [{"ref": "igmetall-2026-09-26-action-day"}, {"ref": "infranken-2026-09-26-mass-protests"}],
+      "status": "draft"
     }
   ]
 }
