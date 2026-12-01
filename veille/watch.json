@@ -21,7 +21,7 @@
     {"id": "china", "group": 3, "last_checked": "2025-11"},
     {"id": "asia", "group": 3, "last_checked": "2025-08"},
     {"id": "united-states", "group": 3, "last_checked": "2026-04"},
-    {"id": "trotskyism", "group": 3, "last_checked": "2024-05"},
+    {"id": "trotskyism", "group": 3, "last_checked": "2026-10", "checked_on": "2026-12-01"},
     {"id": "bolshevism", "active": false, "note": "période close (fin 1927)"},
     {"id": "stalinism", "active": false, "note": "période close (1991)"}
   ]

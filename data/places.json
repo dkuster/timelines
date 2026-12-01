@@ -9839,6 +9839,27 @@
       "country": "CH",
       "coords": {"lat": 46.42, "lon": 7.82},
       "status": "draft"
+    },
+    {
+      "id": "ivry-sur-seine",
+      "name": {
+        "fr": "Ivry-sur-Seine",
+        "en": "Ivry-sur-Seine",
+        "de": "Ivry-sur-Seine",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "country": "FR",
+      "coords": {"lat": 48.81, "lon": 2.37},
+      "status": "draft"
+    },
+    {
+      "id": "belgium",
+      "name": {"fr": "Belgique", "en": "Belgium", "de": "Belgien", "draft": ["en", "de"]},
+      "kind": "country",
+      "country": "BE",
+      "coords": {"lat": 50.85, "lon": 4.35},
+      "status": "draft"
     }
   ]
 }

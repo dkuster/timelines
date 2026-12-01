@@ -15573,6 +15573,43 @@
         "draft": ["en", "de"]
       },
       "status": "draft"
+    },
+    {
+      "id": "peter-taaffe",
+      "name": {
+        "orig": "en",
+        "fr": "Peter Taaffe",
+        "en": "Peter Taaffe",
+        "de": "Peter Taaffe",
+        "draft": ["de"]
+      },
+      "born": {"date": "1942-04-07"},
+      "died": {"date": "2025-04-23"},
+      "status": "draft"
+    },
+    {
+      "id": "myriam-bregman",
+      "name": {
+        "orig": "es",
+        "es": "Myriam Bregman",
+        "fr": "Myriam Bregman",
+        "en": "Myriam Bregman",
+        "de": "Myriam Bregman",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nicolas-del-cano",
+      "name": {
+        "orig": "es",
+        "es": "Nicolás del Caño",
+        "fr": "Nicolás del Caño",
+        "en": "Nicolás del Caño",
+        "de": "Nicolás del Caño",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
     }
   ]
 }

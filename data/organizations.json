@@ -9309,6 +9309,76 @@
       "aliases": ["UE", "EU"],
       "type": "other",
       "status": "draft"
+    },
+    {
+      "id": "isa",
+      "name": {
+        "orig": "en",
+        "en": "International Socialist Alternative",
+        "fr": "Alternative socialiste internationale",
+        "de": "Internationale Sozialistische Alternative",
+        "draft": ["fr", "de"]
+      },
+      "aliases": ["ISA"],
+      "type": "international",
+      "founded": {"date": "2020"},
+      "status": "draft"
+    },
+    {
+      "id": "pcr-france",
+      "name": {
+        "fr": "Parti communiste révolutionnaire",
+        "en": "Revolutionary Communist Party (France)",
+        "de": "Revolutionäre Kommunistische Partei (Frankreich)",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["PCR"],
+      "type": "party",
+      "founded": {"date": "2024-11-30"},
+      "parent": "imt",
+      "status": "draft"
+    },
+    {
+      "id": "lit-ci",
+      "name": {
+        "orig": "es",
+        "es": "Liga Internacional de los Trabajadores – Cuarta Internacional",
+        "fr": "Ligue internationale des travailleurs – Quatrième Internationale",
+        "en": "International Workers' League – Fourth International",
+        "de": "Internationale Arbeiterliga – Vierte Internationale",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["LIT-CI", "LIT-QI", "IWL-FI"],
+      "type": "international",
+      "status": "draft"
+    },
+    {
+      "id": "oci-brazil",
+      "name": {
+        "orig": "pt",
+        "pt": "Organização Comunista Internacionalista",
+        "fr": "Organisation communiste internationaliste (Brésil)",
+        "en": "Internationalist Communist Organisation (Brazil)",
+        "de": "Internationalistische Kommunistische Organisation (Brasilien)",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["OCI", "Esquerda Marxista"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "fit-u",
+      "name": {
+        "orig": "es",
+        "es": "Frente de Izquierda y de Trabajadores – Unidad",
+        "fr": "Front de gauche et des travailleurs – Unité",
+        "en": "Workers' Left Front – Unity",
+        "de": "Front der Linken und Arbeiter – Einheit",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["FIT-U", "FIT"],
+      "type": "other",
+      "status": "draft"
     }
   ]
 }
