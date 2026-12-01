@@ -13435,6 +13435,213 @@
       "language": "de",
       "url": "https://www.wsws.org/de/articles/2026/10/28/ocpz-o28.html",
       "status": "draft"
+    },
+    {
+      "id": "aljazeera-2025-02-02-firewall-protests",
+      "type": "website",
+      "title": "Germans protest at conservative cooperation with far right on migration",
+      "publisher": "Al Jazeera",
+      "language": "en",
+      "url": "https://www.aljazeera.com/news/2025/2/2/protesters-rally-against-german-leaders-support-from-far-right-afd-party",
+      "status": "draft"
+    },
+    {
+      "id": "yahoo-2025-02-munich-march-against-afd",
+      "type": "website",
+      "title": "Quarter of a million march through Munich against AfD",
+      "publisher": "Yahoo News",
+      "language": "en",
+      "url": "https://www.yahoo.com/news/quarter-million-march-munich-against-113751902.html",
+      "status": "draft"
+    },
+    {
+      "id": "euronews-2025-03-21-bundesrat-defence-spending",
+      "type": "website",
+      "title": "Germany's upper house clears historic defence spending bill",
+      "publisher": "Euronews",
+      "language": "en",
+      "url": "https://www.euronews.com/2025/03/21/germanys-upper-house-clears-historic-defence-spending-bill",
+      "status": "draft"
+    },
+    {
+      "id": "zdf-2025-04-06-public-sector-pay-deal",
+      "type": "website",
+      "title": "Öffentlicher Dienst: Das sieht der Tarifabschluss vor",
+      "publisher": "ZDFheute",
+      "language": "de",
+      "url": "https://www.zdfheute.de/politik/deutschland/tarif-einigung-oeffentlicher-dienst-100.html",
+      "status": "draft"
+    },
+    {
+      "id": "lto-2026-02-26-vg-koeln-afd",
+      "type": "website",
+      "title": "VG Köln stoppt Hochstufung: AfD erstmal nicht \"gesichert rechtsextrem\"",
+      "publisher": "Legal Tribune Online",
+      "language": "de",
+      "url": "https://www.lto.de/recht/nachrichten/n/13l110925-vg-koeln-stoppt-hochstufung-afd-als-gesichert-rechtsextrem",
+      "status": "draft"
+    },
+    {
+      "id": "wp-en-merz-cabinet",
+      "type": "website",
+      "title": "Merz cabinet",
+      "publisher": "Wikipedia",
+      "language": "en",
+      "url": "https://en.wikipedia.org/wiki/Merz_cabinet",
+      "status": "draft"
+    },
+    {
+      "id": "hurriyet-2026-10-12-bas-resignation",
+      "type": "website",
+      "title": "Minister's resignation rocks Germany's coalition",
+      "publisher": "Hürriyet Daily News",
+      "language": "en",
+      "url": "https://www.hurriyetdailynews.com/ministers-resignation-rocks-germanys-coalition-228022",
+      "status": "draft"
+    },
+    {
+      "id": "irishtimes-2026-10-10-german-coalition",
+      "type": "website",
+      "title": "Mutual recrimination brings German coalition close to collapse",
+      "publisher": "The Irish Times",
+      "language": "en",
+      "url": "https://www.irishtimes.com/world/2026/10/10/mutual-recrimination-brings-german-coalition-close-to-collapse/",
+      "status": "draft"
+    },
+    {
+      "id": "zdf-2025-09-27-gaza-demonstration-berlin",
+      "type": "website",
+      "title": "Gaza-Demonstration in Berlin: Etwa 60.000 Teilnehmer laut Polizei",
+      "publisher": "ZDFheute",
+      "language": "de",
+      "url": "https://www.zdfheute.de/politik/ausland/gaza-krieg-protest-berlin-israel-nahost-100.html",
+      "status": "draft"
+    },
+    {
+      "id": "aljazeera-2025-04-14-germany-deportation-activists",
+      "type": "website",
+      "title": "Germany wants to deport four pro-Palestine activists: What you should know",
+      "publisher": "Al Jazeera",
+      "language": "en",
+      "url": "https://www.aljazeera.com/news/2025/4/14/germany-orders-deportation-of-pro-palestine-activists-what-you-should-know",
+      "status": "draft"
+    },
+    {
+      "id": "evangelisch-2025-12-05-wehrdienst",
+      "type": "website",
+      "title": "Neuer Wehrdienst bleibt freiwillig",
+      "publisher": "evangelisch.de",
+      "language": "de",
+      "url": "https://www.evangelisch.de/inhalte/250315/05-12-2025/bundestag-beschliesst-fuer-2026-neuer-wehrdienst-bleibt-freiwillig",
+      "status": "draft"
+    },
+    {
+      "id": "bpb-2025-12-protests-wehrdienstgesetz",
+      "type": "website",
+      "title": "Proteste gegen das Wehrdienstgesetz",
+      "publisher": "Bundeszentrale für politische Bildung",
+      "language": "de",
+      "url": "https://www.bpb.de/kurz-knapp/taegliche-dosis-politik/573701/proteste-gegen-das-wehrdienstgesetz/",
+      "status": "draft"
+    },
+    {
+      "id": "yahoo-2026-02-17-ey-industry-job-cuts",
+      "type": "website",
+      "title": "Analysis: German industry cut 124,000 jobs in 2025",
+      "publisher": "Yahoo Finance",
+      "language": "en",
+      "url": "https://finance.yahoo.com/news/analysis-german-industry-cut-124-105835807.html",
+      "status": "draft"
+    },
+    {
+      "id": "bundestag-2026-03-05-grundsicherung",
+      "type": "website",
+      "title": "Bundestag: Bürgergeld wird zur neuen Grundsicherung (Textarchiv 2026, KW 10)",
+      "publisher": "Deutscher Bundestag",
+      "language": "de",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw10-de-grundsicherung-1150460",
+      "status": "draft"
+    },
+    {
+      "id": "bundesregierung-neue-grundsicherung",
+      "type": "website",
+      "title": "Bürgergeld wird zur neuen Grundsicherung",
+      "publisher": "Bundesregierung",
+      "language": "de",
+      "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/bundesrat-neue-grundsicherung-2399562",
+      "status": "draft"
+    },
+    {
+      "id": "osw-2026-09-07-afd-saxony-anhalt",
+      "type": "website",
+      "title": "Germany: AfD scores landslide victory in Saxony-Anhalt",
+      "publisher": "Centre for Eastern Studies (OSW)",
+      "language": "en",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-09-07/germany-afd-scores-landslide-victory-saxony-anhalt",
+      "status": "draft"
+    },
+    {
+      "id": "zdf-2026-10-06-saxony-anhalt-landtag",
+      "type": "website",
+      "title": "AfD-Landtagspräsident: So lief die Sitzung in Sachsen-Anhalt",
+      "publisher": "ZDFheute",
+      "language": "de",
+      "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-landtag-magdeburg-konstituierende-sitzung-100.html",
+      "status": "draft"
+    },
+    {
+      "id": "euronews-2026-09-21-berlin-mecklenburg-elections",
+      "type": "website",
+      "title": "Germany: The Left triumphs in Berlin as AfD surges in Mecklenburg-Western Pomerania",
+      "publisher": "Euronews",
+      "language": "en",
+      "url": "https://www.euronews.com/my-europe/2026/09/21/germany-the-left-triumphs-in-berlin-as-afd-surges-in-mecklenburg-western-pomerania",
+      "status": "draft"
+    },
+    {
+      "id": "bluewin-2026-09-21-cdu-ousted-left-wins-berlin",
+      "type": "website",
+      "title": "CDU ousted from state parliament in the northeast, the Left wins in Berlin",
+      "publisher": "blue News",
+      "language": "en",
+      "url": "https://www.bluewin.ch/en/news/cdu-ousted-from-state-parliament-in-the-northeast-the-left-wins-in-berlin-li.3607203",
+      "status": "draft"
+    },
+    {
+      "id": "euobserver-2026-09-21-merz-survival",
+      "type": "website",
+      "title": "Merz fighting for political survival as AfD takes another state and the Left wins Berlin",
+      "publisher": "EUobserver",
+      "language": "en",
+      "url": "https://euobserver.com/238608/merz-fighting-for-political-survival-as-afd-takes-another-state-and-the-left-wins-berlin/",
+      "status": "draft"
+    },
+    {
+      "id": "wp-en-schwerin",
+      "type": "website",
+      "title": "Schwerin",
+      "publisher": "Wikipedia",
+      "language": "en",
+      "url": "https://en.wikipedia.org/wiki/Schwerin",
+      "status": "draft"
+    },
+    {
+      "id": "igmetall-2026-09-26-action-day",
+      "type": "website",
+      "title": "Zehntausende demonstrieren für soziale Politik",
+      "publisher": "IG Metall",
+      "language": "de",
+      "url": "https://www.igmetall.de/politik-und-gesellschaft/sozialpolitik/26-september-bundesweiter-aktionstag-fuer-soziale-politik",
+      "status": "draft"
+    },
+    {
+      "id": "infranken-2026-09-26-mass-protests",
+      "type": "website",
+      "title": "Massenproteste gegen Sozialabbau",
+      "publisher": "inFranken.de",
+      "language": "de",
+      "url": "https://www.infranken.de/deutschland/zehntausende-demonstrieren-fuer-den-sozialstaat-art-6398768",
+      "status": "draft"
     }
   ]
 }

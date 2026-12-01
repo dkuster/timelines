@@ -6,7 +6,7 @@
   "timelines": [
     {"id": "world", "group": 0, "last_checked": "2025-10"},
     {"id": "france", "group": 1, "last_checked": "2026-08"},
-    {"id": "germany", "group": 1, "last_checked": "2025-01"},
+    {"id": "germany", "group": 1, "last_checked": "2026-10", "checked_on": "2026-12-01"},
     {"id": "switzerland", "group": 1, "last_checked": "2026-10", "checked_on": "2026-12-01"},
     {"id": "austria", "group": 1, "last_checked": "2026-10", "checked_on": "2026-12-01"},
     {"id": "africa", "group": 1, "last_checked": "2026-10", "checked_on": "2026-12-01"},

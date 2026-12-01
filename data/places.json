@@ -9868,6 +9868,22 @@
       "country": "AT",
       "coords": {"lat": 47.25, "lon": 15.17},
       "status": "draft"
+    },
+    {
+      "id": "magdeburg",
+      "name": {"fr": "Magdebourg", "en": "Magdeburg", "de": "Magdeburg", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "DE",
+      "coords": {"lat": 52.13, "lon": 11.63},
+      "status": "draft"
+    },
+    {
+      "id": "schwerin",
+      "name": {"fr": "Schwerin", "en": "Schwerin", "de": "Schwerin", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "DE",
+      "coords": {"lat": 53.63, "lon": 11.42},
+      "status": "draft"
     }
   ]
 }

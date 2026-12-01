@@ -15655,6 +15655,30 @@
       "id": "mario-kunasek",
       "name": {"orig": "de", "de": "Mario Kunasek", "fr": "Mario Kunasek", "en": "Mario Kunasek"},
       "status": "draft"
+    },
+    {
+      "id": "lars-klingbeil",
+      "name": {"orig": "de", "fr": "Klingbeil", "en": "Klingbeil", "de": "Klingbeil"},
+      "full_name": {"orig": "de", "fr": "Lars Klingbeil", "en": "Lars Klingbeil", "de": "Lars Klingbeil"},
+      "status": "draft"
+    },
+    {
+      "id": "barbel-bas",
+      "name": {"orig": "de", "fr": "Bas", "en": "Bas", "de": "Bas"},
+      "full_name": {"orig": "de", "fr": "Bärbel Bas", "en": "Bärbel Bas", "de": "Bärbel Bas"},
+      "status": "draft"
+    },
+    {
+      "id": "boris-pistorius",
+      "name": {"orig": "de", "fr": "Pistorius", "en": "Pistorius", "de": "Pistorius"},
+      "full_name": {"orig": "de", "fr": "Boris Pistorius", "en": "Boris Pistorius", "de": "Boris Pistorius"},
+      "status": "draft"
+    },
+    {
+      "id": "ulrich-siegmund",
+      "name": {"orig": "de", "fr": "Siegmund", "en": "Siegmund", "de": "Siegmund"},
+      "full_name": {"orig": "de", "fr": "Ulrich Siegmund", "en": "Ulrich Siegmund", "de": "Ulrich Siegmund"},
+      "status": "draft"
     }
   ]
 }

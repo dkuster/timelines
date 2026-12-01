@@ -9433,6 +9433,84 @@
       "aliases": ["ÖH"],
       "type": "union",
       "status": "draft"
+    },
+    {
+      "id": "cdu",
+      "name": {
+        "orig": "de",
+        "fr": "Union chrétienne-démocrate d'Allemagne",
+        "en": "Christian Democratic Union of Germany",
+        "de": "Christlich Demokratische Union Deutschlands",
+        "draft": ["en"]
+      },
+      "aliases": ["CDU"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "csu",
+      "name": {
+        "orig": "de",
+        "fr": "Union chrétienne-sociale en Bavière",
+        "en": "Christian Social Union in Bavaria",
+        "de": "Christlich-Soziale Union in Bayern",
+        "draft": ["en"]
+      },
+      "aliases": ["CSU"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "dgb",
+      "name": {
+        "orig": "de",
+        "fr": "Confédération allemande des syndicats",
+        "en": "German Trade Union Confederation",
+        "de": "Deutscher Gewerkschaftsbund",
+        "draft": ["en"]
+      },
+      "aliases": ["DGB"],
+      "type": "union",
+      "status": "draft"
+    },
+    {
+      "id": "verdi",
+      "name": {
+        "orig": "de",
+        "fr": "Syndicat unifié des services",
+        "en": "United Services Trade Union",
+        "de": "Vereinte Dienstleistungsgewerkschaft",
+        "draft": ["en"]
+      },
+      "aliases": ["ver.di", "Verdi"],
+      "type": "union",
+      "status": "draft"
+    },
+    {
+      "id": "bfv",
+      "name": {
+        "orig": "de",
+        "fr": "Office fédéral de protection de la Constitution",
+        "en": "Federal Office for the Protection of the Constitution",
+        "de": "Bundesamt für Verfassungsschutz",
+        "draft": ["en"]
+      },
+      "aliases": ["BfV", "Verfassungsschutz"],
+      "type": "state",
+      "status": "draft"
+    },
+    {
+      "id": "bsw",
+      "name": {
+        "orig": "de",
+        "fr": "Alliance Sahra Wagenknecht",
+        "en": "Sahra Wagenknecht Alliance",
+        "de": "Bündnis Sahra Wagenknecht",
+        "draft": ["en"]
+      },
+      "aliases": ["BSW"],
+      "type": "party",
+      "status": "draft"
     }
   ]
 }
