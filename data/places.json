@@ -9860,6 +9860,14 @@
       "country": "BE",
       "coords": {"lat": 50.85, "lon": 4.35},
       "status": "draft"
+    },
+    {
+      "id": "styria",
+      "name": {"orig": "de", "de": "Steiermark", "fr": "Styrie", "en": "Styria", "draft": ["en"]},
+      "kind": "region",
+      "country": "AT",
+      "coords": {"lat": 47.25, "lon": 15.17},
+      "status": "draft"
     }
   ]
 }

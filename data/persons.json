@@ -15610,6 +15610,51 @@
         "draft": ["en", "de"]
       },
       "status": "draft"
+    },
+    {
+      "id": "herbert-kickl",
+      "name": {"orig": "de", "de": "Herbert Kickl", "fr": "Herbert Kickl", "en": "Herbert Kickl"},
+      "status": "draft"
+    },
+    {
+      "id": "christian-stocker",
+      "name": {
+        "orig": "de",
+        "de": "Christian Stocker",
+        "fr": "Christian Stocker",
+        "en": "Christian Stocker"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "karl-nehammer",
+      "name": {"orig": "de", "de": "Karl Nehammer", "fr": "Karl Nehammer", "en": "Karl Nehammer"},
+      "status": "draft"
+    },
+    {
+      "id": "andreas-babler",
+      "name": {"orig": "de", "de": "Andreas Babler", "fr": "Andreas Babler", "en": "Andreas Babler"},
+      "status": "draft"
+    },
+    {
+      "id": "markus-marterbauer",
+      "name": {
+        "orig": "de",
+        "de": "Markus Marterbauer",
+        "fr": "Markus Marterbauer",
+        "en": "Markus Marterbauer"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "michael-ludwig",
+      "name": {"orig": "de", "de": "Michael Ludwig", "fr": "Michael Ludwig", "en": "Michael Ludwig"},
+      "status": "draft"
+    },
+    {
+      "id": "mario-kunasek",
+      "name": {"orig": "de", "de": "Mario Kunasek", "fr": "Mario Kunasek", "en": "Mario Kunasek"},
+      "status": "draft"
     }
   ]
 }

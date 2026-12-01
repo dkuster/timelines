@@ -13200,6 +13200,241 @@
       "language": "es",
       "url": "https://www.montevideo.com.uy/Noticias/Resultados-elecciones-legislativas-Argentina-2025-como-quedo-conformado-el-Parlamento-uc941150",
       "status": "draft"
+    },
+    {
+      "id": "wp-en-2024-styrian-state-election",
+      "type": "website",
+      "title": "2024 Styrian state election",
+      "publisher": "Wikipedia (en)",
+      "language": "en",
+      "url": "https://en.wikipedia.org/wiki/2024_Styrian_state_election",
+      "status": "draft"
+    },
+    {
+      "id": "wp-en-styria",
+      "type": "website",
+      "title": "Styria",
+      "publisher": "Wikipedia (en)",
+      "language": "en",
+      "url": "https://en.wikipedia.org/wiki/Styria",
+      "status": "draft"
+    },
+    {
+      "id": "wp-en-2025-in-austria",
+      "type": "website",
+      "title": "2025 in Austria",
+      "publisher": "Wikipedia (en)",
+      "language": "en",
+      "url": "https://en.wikipedia.org/wiki/2025_in_Austria",
+      "status": "draft"
+    },
+    {
+      "id": "ap-2025-02-12-kickl-talks-collapse",
+      "type": "website",
+      "title": "Austrian far-right leader's efforts to form a new government collapse",
+      "year": 2025,
+      "publisher": "Associated Press (News4JAX)",
+      "language": "en",
+      "url": "https://www.news4jax.com/news/world/2025/02/12/austrian-far-right-leaders-efforts-to-form-a-new-government-collapse/",
+      "status": "draft"
+    },
+    {
+      "id": "vienna-at-2025-01-09-demo-against-fpo-government",
+      "type": "website",
+      "title": "Demo gegen FPÖ-Regierung lockte in Wien Tausende Teilnehmer an",
+      "year": 2025,
+      "publisher": "Vienna.at (APA)",
+      "language": "de",
+      "url": "https://www.vienna.at/demo-gegen-fpo-regierung-lockte-in-wien-tausende-teilnehmer-an/9151012",
+      "status": "draft"
+    },
+    {
+      "id": "aljazeera-2025-03-03-stocker-sworn-in",
+      "type": "website",
+      "title": "Christian Stocker becomes Austrian chancellor as three-party gov't sworn in",
+      "year": 2025,
+      "publisher": "Al Jazeera",
+      "language": "en",
+      "url": "https://www.aljazeera.com/news/2025/3/3/christian-stocker-becomes-austria-chancellor-as-three-party-govt-sworn-in",
+      "status": "draft"
+    },
+    {
+      "id": "wp-en-2025-viennese-state-election",
+      "type": "website",
+      "title": "2025 Viennese state election",
+      "publisher": "Wikipedia (en)",
+      "language": "en",
+      "url": "https://en.wikipedia.org/wiki/2025_Viennese_state_election",
+      "status": "draft"
+    },
+    {
+      "id": "bmf-2025-06-18-double-budget-adopted",
+      "type": "website",
+      "title": "Marterbauer/Eibinger-Miedl: Nationalrat beschließt Doppelbudget 2025/26 und Bundesfinanzrahmen bis 2029",
+      "year": 2025,
+      "publisher": "Bundesministerium für Finanzen",
+      "language": "de",
+      "url": "https://www.bmf.gv.at/presse/pressemeldungen/2025/juni/doppelbudget.html",
+      "status": "draft"
+    },
+    {
+      "id": "vienna-at-2025-05-14-savings-package",
+      "type": "website",
+      "title": "New Savings Package: An Overview of All Measures",
+      "year": 2025,
+      "publisher": "Vienna.at (APA)",
+      "language": "en",
+      "url": "https://www.vienna.at/new-savings-package-an-overview-of-all-measures-10/9402083",
+      "status": "draft"
+    },
+    {
+      "id": "parlament-2025-07-09-messenger-surveillance",
+      "type": "website",
+      "title": "Nationalrat beschließt Messenger-Überwachung",
+      "year": 2025,
+      "publisher": "Parlament Österreich",
+      "language": "de",
+      "url": "https://www.parlament.gv.at/aktuelles/news/Nationalrat-beschliesst-Messenger-Ueberwachung/",
+      "status": "draft"
+    },
+    {
+      "id": "orf-2025-09-12-pension-adjustment-2026",
+      "type": "website",
+      "title": "Senioren erbost: Viel Lob, einige Kritik an Pensionserhöhung",
+      "year": 2025,
+      "publisher": "ORF",
+      "language": "de",
+      "url": "https://orf.at/stories/3405247/",
+      "status": "draft"
+    },
+    {
+      "id": "orf-2025-09-22-metalworkers-agreement",
+      "type": "website",
+      "title": "Metaller-KV: Einigung bereits in erster Runde",
+      "year": 2025,
+      "publisher": "ORF",
+      "language": "de",
+      "url": "https://orf.at/stories/3406223/",
+      "status": "draft"
+    },
+    {
+      "id": "orf-2025-10-07-civil-servants-pay-deal",
+      "type": "website",
+      "title": "Beamte: Einigung auf Dreijahresabschluss",
+      "year": 2025,
+      "publisher": "ORF",
+      "language": "de",
+      "url": "https://orf.at/stories/3407705/",
+      "status": "draft"
+    },
+    {
+      "id": "pressefeuer-2026-it-strike-approval",
+      "type": "website",
+      "title": "ÖGB erteilt Streikfreigabe nach ergebnislosen Verhandlungen",
+      "year": 2026,
+      "publisher": "Pressefeuer",
+      "language": "de",
+      "url": "https://pressefeuer.at/news/erstmals-warnstreiks-in-der-it-branche-angekuendigt-19253",
+      "status": "draft"
+    },
+    {
+      "id": "salzburg24-2026-03-10-it-agreement",
+      "type": "website",
+      "title": "Nach Streiks auch in Salzburg: IT-Branche hat neuen Kollektivvertrag",
+      "year": 2026,
+      "publisher": "Salzburg24",
+      "language": "de",
+      "url": "https://www.salzburg24.at/news/oesterreich/nach-streiks-auch-in-salzburg-it-branche-hat-neuen-kollektivvertrag-art-319267",
+      "status": "draft"
+    },
+    {
+      "id": "orf-2026-03-10-it-agreement",
+      "type": "website",
+      "title": "Einigung auf neuen IT-KV erzielt",
+      "year": 2026,
+      "publisher": "ORF",
+      "language": "de",
+      "url": "https://orf.at/stories/3423437/",
+      "status": "draft"
+    },
+    {
+      "id": "heute-2026-05-21-chemical-warning-strikes",
+      "type": "website",
+      "title": "Keine Einigung – jetzt sind erste Warnstreiks fix",
+      "year": 2026,
+      "publisher": "Heute",
+      "language": "de",
+      "url": "https://www.heute.at/s/keine-einigung-jetzt-sind-erste-warnstreiks-fix-120198721",
+      "status": "draft"
+    },
+    {
+      "id": "orf-2026-06-12-chemical-agreement",
+      "type": "website",
+      "title": "Nach acht Runden Einigung auf Chemie-KV",
+      "year": 2026,
+      "publisher": "ORF",
+      "language": "de",
+      "url": "https://orf.at/stories/3433097/",
+      "status": "draft"
+    },
+    {
+      "id": "wko-2026-06-19-spring-wage-round-review",
+      "type": "website",
+      "title": "Überblick Frühjahrslohnrunde 2026",
+      "year": 2026,
+      "publisher": "Wirtschaftskammer Österreich",
+      "language": "de",
+      "url": "https://www.wko.at/industrie/rueckblick-auf-die-fruehjahreslohn--und-gehaltsrunde-2026",
+      "status": "draft"
+    },
+    {
+      "id": "wp-en-2026-graz-local-election",
+      "type": "website",
+      "title": "2026 Graz local election",
+      "publisher": "Wikipedia (en)",
+      "language": "en",
+      "url": "https://en.wikipedia.org/wiki/2026_Graz_local_election",
+      "status": "draft"
+    },
+    {
+      "id": "orf-2026-06-29-graz-election",
+      "type": "website",
+      "title": "KPÖ-Erfolg bei Wahl: Graz und die „Parteienverdrossenheit“",
+      "year": 2026,
+      "publisher": "ORF",
+      "language": "de",
+      "url": "https://orf.at/stories/3434713/",
+      "status": "draft"
+    },
+    {
+      "id": "vol-at-2026-10-22-university-demo",
+      "type": "website",
+      "title": "Thousands demonstrate in Vienna for more money for universities",
+      "year": 2026,
+      "publisher": "Vol.at (APA)",
+      "language": "en",
+      "url": "https://www.vol.at/thousands-demonstrate-in-vienna-for-more-money-for-universities/10575287",
+      "status": "draft"
+    },
+    {
+      "id": "vienna-at-2026-10-23-demo-police",
+      "type": "website",
+      "title": "Tens of Thousands at Demo in Vienna: Police Officer Injured During Operation",
+      "year": 2026,
+      "publisher": "Vienna.at (APA)",
+      "language": "en",
+      "url": "https://www.vienna.at/tens-of-thousands-at-demo-in-vienna-police-officer-injured-during-operation/10576277",
+      "status": "draft"
+    },
+    {
+      "id": "wsws-2026-10-28-student-protests-vienna",
+      "type": "website",
+      "title": "„Ohne Uni keine Zukunft“: Studentenproteste in Wien",
+      "year": 2026,
+      "publisher": "World Socialist Web Site",
+      "language": "de",
+      "url": "https://www.wsws.org/de/articles/2026/10/28/ocpz-o28.html",
+      "status": "draft"
     }
   ]
 }

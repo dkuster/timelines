@@ -8,7 +8,7 @@
     {"id": "france", "group": 1, "last_checked": "2026-08"},
     {"id": "germany", "group": 1, "last_checked": "2025-01"},
     {"id": "switzerland", "group": 1, "last_checked": "2026-10", "checked_on": "2026-12-01"},
-    {"id": "austria", "group": 1, "last_checked": "2024-08"},
+    {"id": "austria", "group": 1, "last_checked": "2026-10", "checked_on": "2026-12-01"},
     {"id": "africa", "group": 1, "last_checked": "2026-10", "checked_on": "2026-12-01"},
     {"id": "marxism", "group": 1, "last_checked": "2026-08", "note": "veille des seuls évènements récents ; la lacune après 1928 se comble hors veille"},
     {"id": "united-kingdom", "group": 2, "last_checked": "2026-06"},

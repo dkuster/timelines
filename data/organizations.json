@@ -9379,6 +9379,60 @@
       "aliases": ["FIT-U", "FIT"],
       "type": "other",
       "status": "draft"
+    },
+    {
+      "id": "neos",
+      "name": {
+        "orig": "de",
+        "de": "NEOS – Das Neue Österreich und Liberales Forum",
+        "fr": "NEOS",
+        "en": "NEOS – The New Austria and Liberal Forum",
+        "draft": ["en"]
+      },
+      "aliases": ["NEOS"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "pro-ge",
+      "name": {
+        "orig": "de",
+        "de": "Gewerkschaft PRO-GE",
+        "fr": "Syndicat PRO-GE (production)",
+        "en": "PRO-GE union (production workers)",
+        "draft": ["en"]
+      },
+      "aliases": ["PRO-GE"],
+      "type": "union",
+      "parent": "ogb",
+      "status": "draft"
+    },
+    {
+      "id": "gpa",
+      "name": {
+        "orig": "de",
+        "de": "Gewerkschaft GPA",
+        "fr": "Syndicat GPA (employés du privé)",
+        "en": "GPA union (private-sector employees)",
+        "draft": ["en"]
+      },
+      "aliases": ["GPA", "GPA-djp"],
+      "type": "union",
+      "parent": "ogb",
+      "status": "draft"
+    },
+    {
+      "id": "oh",
+      "name": {
+        "orig": "de",
+        "de": "Österreichische Hochschüler_innenschaft",
+        "fr": "Union des étudiants autrichiens",
+        "en": "Austrian National Union of Students",
+        "draft": ["en"]
+      },
+      "aliases": ["ÖH"],
+      "type": "union",
+      "status": "draft"
     }
   ]
 }

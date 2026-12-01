@@ -4479,6 +4479,33 @@
       "status": "draft",
       "provenance": {"by": "claude", "date": "2026-12-01"},
       "justification": "Deux initiatives xénophobes visant à plafonner la population étrangère ou totale par la restriction de l'immigration, rejetées toutes deux par environ 55 % des votants."
+    },
+    {
+      "id": "2025-alarm-for-the-republic-demonstration-reaction-to-2025-failed-fpo-ovp-coalition-talks",
+      "from": "node:2025-alarm-for-the-republic-demonstration",
+      "to": "node:2025-failed-fpo-ovp-coalition-talks",
+      "type": "reaction_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "La manifestation répond directement au mandat de former le gouvernement confié à Kickl trois jours plus tôt."
+    },
+    {
+      "id": "2026-unis-retten-demonstration-comparable-to-2009-uni-brennt",
+      "from": "node:2026-unis-retten-demonstration",
+      "to": "node:2009-uni-brennt",
+      "type": "comparable_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Deux mobilisations étudiantes de masse à Vienne contre le sous-financement des universités, avec occupations de locaux."
+    },
+    {
+      "id": "2026-graz-municipal-election-continues-2021-elke-kahr-mayor-of-graz",
+      "from": "node:2026-graz-municipal-election",
+      "to": "node:2021-elke-kahr-mayor-of-graz",
+      "type": "continues",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Le scrutin de 2026 confirme et élargit la conquête de la mairie de Graz par le KPÖ en 2021."
     }
   ]
 }
