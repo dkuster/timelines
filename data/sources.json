@@ -12885,6 +12885,204 @@
       "language": "en",
       "url": "https://www.aljazeera.com/news/2026/2/28/argentina-senate-approves-contentious-milei-backed-labour-reforms",
       "status": "draft"
+    },
+    {
+      "id": "bluewin-2024-09-pension-fund-reform-rejected",
+      "type": "website",
+      "title": "Pension fund reform overwhelmingly rejected by voters",
+      "publisher": "blue News",
+      "language": "en",
+      "url": "https://www.bluewin.ch/en/news/international/pension-fund-reform-overwhelmingly-rejected-by-voters-li.2376341",
+      "status": "draft"
+    },
+    {
+      "id": "iamexpat-2024-11-motorway-tenancy-rejected",
+      "type": "website",
+      "title": "Switzerland rejects highway expansion and changes to tenancy law",
+      "publisher": "IamExpat",
+      "language": "en",
+      "url": "https://www.iamexpat.ch/expat-info/swiss-news/switzerland-rejects-highway-expansion-and-changes-tenancy-law",
+      "status": "draft"
+    },
+    {
+      "id": "swissinfo-2024-11-seven-lessons",
+      "type": "website",
+      "title": "Seven lessons from the November 2024 Swiss votes",
+      "publisher": "SWI swissinfo.ch",
+      "language": "en",
+      "url": "https://www.swissinfo.ch/eng/swiss-politics/seven-lessons-from-the-november-2024-swiss-votes/88309966",
+      "status": "draft"
+    },
+    {
+      "id": "wikiwand-2025-blatten-glacier-collapse",
+      "type": "website",
+      "title": "2025 Blatten glacier collapse",
+      "publisher": "Wikiwand (Wikipedia)",
+      "language": "en",
+      "url": "https://www.wikiwand.com/en/articles/2025_Blatten_glacier_collapse",
+      "status": "draft"
+    },
+    {
+      "id": "wp-en-blatten-lotschen",
+      "type": "website",
+      "title": "Blatten (Lötschen)",
+      "publisher": "Wikipedia",
+      "language": "en",
+      "url": "https://en.wikipedia.org/wiki/Blatten_(Lötschen)",
+      "status": "draft"
+    },
+    {
+      "id": "wp-en-2025-in-switzerland",
+      "type": "website",
+      "title": "2025 in Switzerland",
+      "publisher": "Wikipedia",
+      "language": "en",
+      "url": "https://en.wikipedia.org/wiki/2025_in_Switzerland",
+      "status": "draft"
+    },
+    {
+      "id": "wp-en-2026-in-switzerland",
+      "type": "website",
+      "title": "2026 in Switzerland",
+      "publisher": "Wikipedia",
+      "language": "en",
+      "url": "https://en.wikipedia.org/wiki/2026_in_Switzerland",
+      "status": "draft"
+    },
+    {
+      "id": "bluewin-2025-us-swiss-tariff-history",
+      "type": "website",
+      "title": "The history of the customs agreement between Switzerland and the U.S.",
+      "publisher": "blue News",
+      "language": "en",
+      "url": "https://www.bluewin.ch/en/news/international/the-history-of-the-customs-agreement-between-switzerland-and-the-u.s.-li.2962929",
+      "status": "draft"
+    },
+    {
+      "id": "aljazeera-2025-11-14-us-swiss-tariffs",
+      "type": "website",
+      "title": "US to slash tariffs on Switzerland to 15% from crippling 39%",
+      "publisher": "Al Jazeera",
+      "language": "en",
+      "url": "https://www.aljazeera.com/economy/2025/11/14/us-to-slash-tariffs-on-switzerland-to-15-from-crippling-39",
+      "status": "draft"
+    },
+    {
+      "id": "swissinfo-2025-bern-gaza-demo-amnesty",
+      "type": "website",
+      "title": "Amnesty International criticises police violence at Bern Gaza demo",
+      "publisher": "SWI swissinfo.ch",
+      "language": "en",
+      "url": "https://www.swissinfo.ch/eng/various/amnesty-international-criticises-police-violence-at-bern-gaza-demo/90644401",
+      "status": "draft"
+    },
+    {
+      "id": "bluewin-fr-2025-11-18-vaud-strike",
+      "type": "website",
+      "title": "Vaud : début de la journée de grève contre les coupes budgétaires",
+      "publisher": "blue News",
+      "language": "fr",
+      "url": "https://www.bluewin.ch/fr/infos/suisse/vaud-d-but-de-la-journ-e-de-gr-ve-contre-les-coupes-budg-taires-li.2969290",
+      "status": "draft"
+    },
+    {
+      "id": "blick-2025-12-09-vaud-20000-demo",
+      "type": "website",
+      "title": "Environ 20'000 fonctionnaires vaudois dans la rue",
+      "publisher": "Blick",
+      "language": "fr",
+      "url": "https://www.blick.ch/fr/suisse/romande/contre-les-coupes-budgetaires-environ-20000-fonctionnaires-vaudois-dans-la-rue-id21502498.html",
+      "status": "draft"
+    },
+    {
+      "id": "blick-2025-12-12-vaud-crisis-contribution",
+      "type": "website",
+      "title": "Fini la contribution de crise",
+      "publisher": "Blick",
+      "language": "fr",
+      "url": "https://www.blick.ch/fr/suisse/romande/greve-vaud-le-conseil-detat-retire-la-contribution-de-crise-id21513247.html",
+      "status": "draft"
+    },
+    {
+      "id": "swissinfo-2026-01-vaud-dialogue",
+      "type": "website",
+      "title": "Le Conseil d'Etat vaudois et les syndicats ont repris le dialogue",
+      "publisher": "SWI swissinfo.ch",
+      "language": "fr",
+      "url": "https://www.swissinfo.ch/fre/le-conseil-d%27etat-vaudois-et-les-syndicats-ont-repris-le-dialogue/90858412",
+      "status": "draft"
+    },
+    {
+      "id": "allnews-2025-11-lausanne-masons",
+      "type": "website",
+      "title": "Quelque 7000 maçons sont descendus dans les rues de Lausanne",
+      "publisher": "Allnews",
+      "language": "fr",
+      "url": "https://allnews.ch/node/146190",
+      "status": "draft"
+    },
+    {
+      "id": "allnews-2025-12-construction-agreement",
+      "type": "website",
+      "title": "Construction: entrepreneurs et syndicats ont trouvé un accord",
+      "publisher": "Allnews",
+      "language": "fr",
+      "url": "https://allnews.ch/node/147809",
+      "status": "draft"
+    },
+    {
+      "id": "swissinfo-2025-11-30-vote-results",
+      "type": "website",
+      "title": "Résultats de la votation du 30 novembre 2025 en Suisse",
+      "publisher": "SWI swissinfo.ch",
+      "language": "fr",
+      "url": "https://www.swissinfo.ch/fre/votations/resultats-de-la-votation-du-30-novembre-2025-en-suisse/90258884",
+      "status": "draft"
+    },
+    {
+      "id": "bakermckenzie-2025-12-inheritance-tax",
+      "type": "website",
+      "title": "Switzerland: Swiss voters reject federal inheritance tax initiative",
+      "publisher": "Baker McKenzie",
+      "language": "en",
+      "url": "https://www.bakermckenzie.com/en/insight/publications/alerts/2025/12/switzerland-swiss-voters-reject-federal-inheritance-tax-initiative",
+      "status": "draft"
+    },
+    {
+      "id": "swissinfo-2025-12-inheritance-tax-debate",
+      "type": "website",
+      "title": "Die Initiative zur Erbschaftssteuer hat die Schweiz durchaus bewegt",
+      "publisher": "SWI swissinfo.ch",
+      "language": "de",
+      "url": "https://www.swissinfo.ch/ger/schweizer-politik/die-initiative-zur-erbschaftssteuer-hat-die-schweiz-durchaus-bewegt/90558333",
+      "status": "draft"
+    },
+    {
+      "id": "eda-package-switzerland-eu",
+      "type": "website",
+      "title": "Package Switzerland-EU (Bilaterals III)",
+      "publisher": "Federal Department of Foreign Affairs (FDFA)",
+      "language": "en",
+      "url": "https://www.europa.eda.admin.ch/en/package-switzerland-eu",
+      "status": "draft"
+    },
+    {
+      "id": "swissinfo-2026-06-14-population-cap-results",
+      "type": "website",
+      "title": "Résultats votation du 14 juin : pas de Suisse à 10 millions",
+      "publisher": "SWI swissinfo.ch",
+      "language": "fr",
+      "url": "https://www.swissinfo.ch/fre/politique-suisse/resultats-votation-du-14-juin-pas-de-suisse-a-10-millions/91552392",
+      "status": "draft"
+    },
+    {
+      "id": "aljazeera-2026-09-27-neutrality",
+      "type": "website",
+      "title": "Swiss voters reject tighter neutrality rules in referendum",
+      "publisher": "Al Jazeera",
+      "language": "en",
+      "url": "https://aljazeera.com/news/2026/9/27/swiss-voters-set-to-reject-tighter-neutrality-rules-in-referendum",
+      "status": "draft"
     }
   ]
 }

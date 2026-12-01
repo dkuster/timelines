@@ -4470,6 +4470,15 @@
       "status": "draft",
       "provenance": {"by": "claude", "date": "2026-12-01"},
       "justification": "Le référendum, rejeté un mois après la grève réprimée, sanctionne le gouvernement qui l'a brisée."
+    },
+    {
+      "id": "2026-population-cap-initiative-rejected-comparable-to-1970-schwarzenbach-initiative",
+      "from": "node:2026-population-cap-initiative-rejected",
+      "to": "node:1970-schwarzenbach-initiative",
+      "type": "comparable_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Deux initiatives xénophobes visant à plafonner la population étrangère ou totale par la restriction de l'immigration, rejetées toutes deux par environ 55 % des votants."
     }
   ]
 }

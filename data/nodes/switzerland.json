@@ -1806,6 +1806,269 @@
       "organizations": ["klimaseniorinnen", "european-court-of-human-rights"],
       "sources": [{"ref": "wp-en-klimaseniorinnen-v-switzerland"}],
       "status": "draft"
+    },
+    {
+      "id": "2024-occupational-pension-reform-rejected",
+      "title": {
+        "fr": "Rejet de la réforme LPP",
+        "en": "Occupational pension (BVG) reform rejected",
+        "de": "Ablehnung der BVG-Reform",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Réforme BVG", "BVG-Reform"],
+      "type": "vote",
+      "start": {"date": "2024-09-22"},
+      "summary": {
+        "fr": "Combattue par l'Union syndicale suisse, la réforme du deuxième pilier, qui abaissait le taux de conversion minimal de 6,8 % à 6 %, est rejetée par 67 % des votants et par tous les cantons, six mois après la 13e rente AVS.",
+        "en": "Opposed by the Swiss Trade Union Federation, the second-pillar reform, which cut the minimum conversion rate from 6.8% to 6%, is rejected by 67% of voters and by every canton, six months after the 13th AHV/AVS pension.",
+        "de": "Die vom Schweizerischen Gewerkschaftsbund bekämpfte Reform der zweiten Säule, die den Mindestumwandlungssatz von 6,8 % auf 6 % senken sollte, wird mit 67 % und in allen Kantonen abgelehnt, sechs Monate nach der 13. AHV-Rente.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-since-end-of-cold-war"}],
+      "organizations": ["swiss-trade-union-federation"],
+      "sources": [{"ref": "bluewin-2024-09-pension-fund-reform-rejected"}],
+      "status": "draft"
+    },
+    {
+      "id": "2024-motorway-and-tenancy-law-votes",
+      "title": {
+        "fr": "Rejet de l'extension des autoroutes et du droit du bail révisé",
+        "en": "Motorway expansion and tenancy law changes rejected",
+        "de": "Nein zum Autobahnausbau und zu den Mietrechtsvorlagen",
+        "draft": ["en", "de"]
+      },
+      "type": "vote",
+      "start": {"date": "2024-11-24"},
+      "summary": {
+        "fr": "Le peuple rejette l'extension des autoroutes (52,7 % de non) et deux révisions du droit du bail renforçant les bailleurs (sous-location, congé pour besoin propre), attaquées en référendum par l'Asloca et la gauche ; il accepte la réforme EFAS du financement de la santé (53,3 %).",
+        "en": "Voters reject the motorway expansion (52.7% no) and two tenancy law revisions strengthening landlords (subletting, termination for own use), challenged by referendum by the tenants' association and the left; they approve the EFAS healthcare financing reform (53.3%).",
+        "de": "Das Stimmvolk lehnt den Autobahnausbau (52,7 % Nein) und zwei vermieterfreundliche Mietrechtsrevisionen (Untermiete, Eigenbedarf) ab, gegen die der Mieterverband und die Linke das Referendum ergriffen hatten; die EFAS-Reform der Gesundheitsfinanzierung wird angenommen (53,3 %).",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-since-end-of-cold-war"}],
+      "organizations": ["asloca", "sps"],
+      "sources": [
+        {"ref": "iamexpat-2024-11-motorway-tenancy-rejected"},
+        {"ref": "swissinfo-2024-11-seven-lessons"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-blatten-glacier-collapse",
+      "title": {
+        "fr": "Effondrement du glacier du Birch à Blatten",
+        "en": "Birch Glacier collapse at Blatten",
+        "de": "Abbruch des Birchgletschers in Blatten",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Blatten"],
+      "type": "disaster",
+      "start": {"date": "2025-05-28"},
+      "summary": {
+        "fr": "Chargé par des éboulements du Petit Nesthorn, le glacier du Birch s'effondre et ensevelit environ 90 % du village valaisan de Blatten, évacué neuf jours plus tôt (environ 300 habitants) ; un berger meurt. La part du réchauffement dans la catastrophe est débattue.",
+        "en": "Loaded by rockfalls from the Kleines Nesthorn, the Birch Glacier collapses and buries about 90% of the Valais village of Blatten, evacuated nine days earlier (about 300 residents); a shepherd dies. The role of global warming in the disaster is debated.",
+        "de": "Durch Felsstürze vom Kleinen Nesthorn belastet, bricht der Birchgletscher ab und verschüttet rund 90 % des Walliser Dorfes Blatten, das neun Tage zuvor evakuiert worden war (rund 300 Einwohner); ein Schäfer kommt ums Leben. Die Rolle der Erderwärmung ist umstritten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-since-end-of-cold-war"}, {"id": "world-ecology"}],
+      "places": ["blatten"],
+      "sources": [
+        {"ref": "wikiwand-2025-blatten-glacier-collapse"},
+        {"ref": "wp-en-blatten-lotschen"},
+        {"ref": "wp-en-2025-in-switzerland"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-us-tariffs-on-switzerland",
+      "title": {
+        "fr": "Droits de douane américains de 39 % sur la Suisse",
+        "en": "39% US tariffs on Switzerland",
+        "de": "39-Prozent-US-Zölle gegen die Schweiz",
+        "draft": ["en", "de"]
+      },
+      "type": "crisis",
+      "start": {"date": "2025-08-07"},
+      "end": {"date": "2025-11-14"},
+      "summary": {
+        "fr": "Washington frappe les exportations suisses de 39 % au nom du déficit commercial ; les ventes aux États-Unis reculent de 14 % au troisième trimestre. Le 14 novembre, un accord ramène le taux à 15 % contre la promesse d'entreprises suisses d'investir 200 milliards de dollars aux États-Unis d'ici 2028.",
+        "en": "Washington hits Swiss exports with a 39% tariff, citing the trade deficit; sales to the US fall 14% in the third quarter. On 14 November a deal cuts the rate to 15% in exchange for Swiss companies pledging to invest $200 billion in the US by 2028.",
+        "de": "Washington belegt Schweizer Exporte mit 39 % Zoll und verweist auf das Handelsdefizit; die Ausfuhren in die USA sinken im dritten Quartal um 14 %. Am 14. November senkt eine Einigung den Satz auf 15 %, gegen die Zusage Schweizer Firmen, bis 2028 200 Milliarden Dollar in den USA zu investieren.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-since-end-of-cold-war"}, {"id": "2025-tariff-war"}],
+      "persons": ["donald-trump"],
+      "sources": [
+        {"ref": "bluewin-2025-us-swiss-tariff-history"},
+        {"ref": "aljazeera-2025-11-14-us-swiss-tariffs"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-bern-gaza-demonstration",
+      "title": {
+        "fr": "Manifestation pour Gaza à Berne",
+        "en": "Gaza demonstration in Bern",
+        "de": "Gaza-Demonstration in Bern",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2025-10-11"},
+      "summary": {
+        "fr": "Une manifestation non autorisée pour la Palestine tourne à l'affrontement : la police encercle les cortèges et emploie gaz lacrymogènes, balles en caoutchouc et canons à eau. Plus de 500 personnes contrôlées, au moins 326 soignées, 18 policiers blessés ; Amnesty dénonce une intervention excessive.",
+        "en": "An unauthorised demonstration for Palestine turns into clashes: police kettle the marchers and use tear gas, rubber bullets and water cannon. Over 500 people are checked, at least 326 treated, 18 officers injured; Amnesty condemns an excessive intervention.",
+        "de": "Eine unbewilligte Palästina-Demonstration endet in Ausschreitungen: Die Polizei kesselt die Teilnehmenden ein und setzt Tränengas, Gummischrot und Wasserwerfer ein. Über 500 Personen kontrolliert, mindestens 326 versorgt, 18 Polizisten verletzt; Amnesty kritisiert einen unverhältnismäßigen Einsatz.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-since-end-of-cold-war"}, {"id": "middle-east-palestine"}],
+      "places": ["bern"],
+      "sources": [{"ref": "swissinfo-2025-bern-gaza-demo-amnesty"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-vaud-public-sector-strike",
+      "title": {
+        "fr": "Grève de la fonction publique vaudoise",
+        "en": "Vaud public sector strike",
+        "de": "Streik des Waadtländer Staatspersonals",
+        "draft": ["en", "de"]
+      },
+      "type": "strike",
+      "start": {"date": "2025-10-02"},
+      "end": {"date": "2025-12"},
+      "summary": {
+        "fr": "Contre un budget 2026 prévoyant 305 millions d'économies et une baisse de 0,7 % des salaires, le personnel de l'État de Vaud (écoles, CHUV, université) fait jusqu'à treize journées de grève ; le 9 décembre, environ 20 000 personnes défilent à Lausanne et le gouvernement retire la baisse salariale.",
+        "en": "Against a 2026 budget with 305 million francs of cuts and a 0.7% pay reduction, Vaud state employees (schools, CHUV hospital, university) strike for up to thirteen days; on 9 December about 20,000 people march in Lausanne and the government withdraws the pay cut.",
+        "de": "Gegen ein Budget 2026 mit 305 Millionen Franken Einsparungen und einer Lohnkürzung um 0,7 % streikt das Waadtländer Staatspersonal (Schulen, CHUV, Universität) bis zu dreizehn Tage; am 9. Dezember demonstrieren rund 20 000 Menschen in Lausanne, die Regierung zieht die Lohnkürzung zurück.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-since-end-of-cold-war"}],
+      "places": ["lausanne"],
+      "organizations": ["ssp-vpod"],
+      "sources": [
+        {"ref": "bluewin-fr-2025-11-18-vaud-strike"},
+        {"ref": "blick-2025-12-09-vaud-20000-demo"},
+        {"ref": "blick-2025-12-12-vaud-crisis-contribution"},
+        {"ref": "swissinfo-2026-01-vaud-dialogue"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-construction-workers-strikes",
+      "title": {
+        "fr": "Grèves des maçons",
+        "en": "Construction workers' strikes",
+        "de": "Bauarbeiterstreiks",
+        "draft": ["en", "de"]
+      },
+      "type": "strike",
+      "start": {"date": "2025-11-03"},
+      "end": {"date": "2025-12-12"},
+      "summary": {
+        "fr": "Pour renouveler la convention nationale de la construction, Unia et Syna lancent des journées de grève : 7 000 maçons défilent à Lausanne le 4 novembre. Le 12 décembre, une convention de six ans est conclue, avec hausses de salaire et meilleure prise en compte du temps de déplacement.",
+        "en": "To renew the national construction agreement, Unia and Syna call strike days: 7,000 builders march in Lausanne on 4 November. On 12 December a six-year agreement is reached, with pay rises and travel time partly counted as overtime.",
+        "de": "Für die Erneuerung des Landesmantelvertrags im Bauhauptgewerbe rufen Unia und Syna zu Streiktagen auf: 7000 Bauarbeiter demonstrieren am 4. November in Lausanne. Am 12. Dezember wird ein sechsjähriger Vertrag mit Lohnerhöhungen und teilweiser Anrechnung der Reisezeit als Überstunden vereinbart.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-since-end-of-cold-war"}],
+      "places": ["lausanne"],
+      "organizations": ["unia-trade-union", "syna", "swiss-trade-union-federation"],
+      "sources": [
+        {"ref": "allnews-2025-11-lausanne-masons"},
+        {"ref": "allnews-2025-12-construction-agreement"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-inheritance-tax-initiative-rejected",
+      "title": {
+        "fr": "Rejet de l'initiative de la JS sur les successions",
+        "en": "Young Socialists' inheritance tax initiative rejected",
+        "de": "Ablehnung der JUSO-Erbschaftssteuerinitiative",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Initiative pour l'avenir", "Initiative für eine Zukunft"],
+      "type": "vote",
+      "start": {"date": "2025-11-30"},
+      "summary": {
+        "fr": "L'initiative de la Jeunesse socialiste, qui voulait taxer à 50 % les successions et donations dépassant 50 millions de francs pour financer la politique climatique, est rejetée par 78 % des votants, avec une participation de 43 % ; le service citoyen obligatoire est rejeté le même jour à 84 %.",
+        "en": "The Young Socialists' initiative to tax inheritances and gifts above 50 million francs at 50% to fund climate policy is rejected by 78% of voters on a 43% turnout; compulsory civic service is rejected the same day by 84%.",
+        "de": "Die Initiative der JUSO, Erbschaften und Schenkungen über 50 Millionen Franken mit 50 % zu besteuern, um die Klimapolitik zu finanzieren, wird bei 43 % Stimmbeteiligung mit 78 % abgelehnt; die Service-citoyen-Initiative scheitert am selben Tag mit 84 %.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-since-end-of-cold-war"}],
+      "organizations": ["swiss-young-socialists"],
+      "sources": [
+        {"ref": "swissinfo-2025-11-30-vote-results"},
+        {"ref": "bakermckenzie-2025-12-inheritance-tax"},
+        {"ref": "swissinfo-2025-12-inheritance-tax-debate"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2026-switzerland-eu-package-signed",
+      "title": {
+        "fr": "Signature du paquet Suisse-UE (Bilatérales III)",
+        "en": "Switzerland–EU package (Bilaterals III) signed",
+        "de": "Unterzeichnung des Pakets Schweiz–EU (Bilaterale III)",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Bilatérales III", "Bilaterale III"],
+      "type": "treaty",
+      "start": {"date": "2026-03-02"},
+      "summary": {
+        "fr": "Négociés depuis mars 2024 et conclus en substance fin 2024, les accords du paquet Suisse-UE, assortis de mesures internes de protection des salaires, sont signés par la Suisse et la Commission européenne ; le Conseil fédéral adopte en mars le message au Parlement.",
+        "en": "Negotiated since March 2024 and substantively concluded at the end of 2024, the Switzerland–EU package agreements, accompanied by domestic wage protection measures, are signed by Switzerland and the European Commission; in March the Federal Council adopts its dispatch to parliament.",
+        "de": "Die seit März 2024 verhandelten und Ende 2024 materiell abgeschlossenen Abkommen des Pakets Schweiz–EU, begleitet von inländischen Lohnschutzmaßnahmen, werden von der Schweiz und der EU-Kommission unterzeichnet; im März verabschiedet der Bundesrat die Botschaft ans Parlament.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-since-end-of-cold-war"}],
+      "organizations": ["european-union"],
+      "sources": [{"ref": "eda-package-switzerland-eu"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-population-cap-initiative-rejected",
+      "title": {
+        "fr": "Rejet de l'initiative « Pas de Suisse à 10 millions »",
+        "en": "'No to a 10-million Switzerland' initiative rejected",
+        "de": "Ablehnung der Initiative «Keine 10-Millionen-Schweiz»",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Initiative pour la durabilité", "Nachhaltigkeitsinitiative"],
+      "type": "vote",
+      "start": {"date": "2026-06-14"},
+      "summary": {
+        "fr": "L'initiative de l'UDC visant à plafonner la population à 10 millions d'habitants d'ici 2050 en limitant l'immigration, au besoin en dénonçant la libre circulation avec l'UE, est rejetée par 54,8 % des votants, avec une participation de 58 % ; tous les cantons romands la refusent.",
+        "en": "The SVP initiative to cap the population at 10 million by 2050 by restricting immigration, if necessary by terminating free movement with the EU, is rejected by 54.8% of voters on a 58% turnout; every French-speaking canton votes no.",
+        "de": "Die SVP-Initiative, die Bevölkerung bis 2050 durch Begrenzung der Zuwanderung, notfalls durch Kündigung der Personenfreizügigkeit mit der EU, auf 10 Millionen zu beschränken, wird bei 58 % Stimmbeteiligung mit 54,8 % abgelehnt; alle Westschweizer Kantone sagen Nein.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-since-end-of-cold-war"}],
+      "organizations": ["svp"],
+      "sources": [{"ref": "swissinfo-2026-06-14-population-cap-results"}, {"ref": "wp-en-2026-in-switzerland"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-neutrality-initiative-rejected",
+      "title": {
+        "fr": "Rejet de l'initiative sur la neutralité",
+        "en": "Neutrality initiative rejected",
+        "de": "Ablehnung der Neutralitätsinitiative",
+        "draft": ["en", "de"]
+      },
+      "type": "vote",
+      "start": {"date": "2026-09-27"},
+      "summary": {
+        "fr": "Lancée par Pro Suisse avec le soutien de l'UDC contre l'alignement sur les sanctions européennes visant la Russie et le rapprochement avec l'OTAN, l'initiative pour une neutralité « perpétuelle et armée », interdisant toute alliance militaire, est rejetée par environ 70 % des votants.",
+        "en": "Launched by Pro Switzerland with SVP backing against alignment with EU sanctions on Russia and closer ties with NATO, the initiative for a 'perpetual and armed' neutrality barring any military alliance is rejected by about 70% of voters.",
+        "de": "Die von Pro Schweiz lancierte und von der SVP unterstützte Initiative für eine «immerwährende und bewaffnete» Neutralität ohne Militärbündnisse, gerichtet gegen die Übernahme der EU-Sanktionen gegen Russland und die Annäherung an die NATO, wird mit rund 70 % abgelehnt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1990-since-end-of-cold-war"}],
+      "organizations": ["svp"],
+      "sources": [{"ref": "aljazeera-2026-09-27-neutrality"}, {"ref": "wp-en-2026-in-switzerland"}],
+      "status": "draft"
     }
   ]
 }

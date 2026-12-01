@@ -9237,6 +9237,78 @@
       "aliases": ["MAS"],
       "type": "party",
       "status": "draft"
+    },
+    {
+      "id": "svp",
+      "name": {
+        "fr": "Union démocratique du centre",
+        "en": "Swiss People's Party",
+        "de": "Schweizerische Volkspartei",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["UDC", "SVP"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "swiss-young-socialists",
+      "name": {
+        "fr": "Jeunesse socialiste suisse",
+        "en": "Young Socialists Switzerland",
+        "de": "JUSO Schweiz",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["JS", "JUSO"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "unia-trade-union",
+      "name": {"fr": "Unia", "en": "Unia", "de": "Unia", "draft": ["en", "de"]},
+      "type": "union",
+      "status": "draft"
+    },
+    {
+      "id": "syna",
+      "name": {"fr": "Syna", "en": "Syna", "de": "Syna", "draft": ["en", "de"]},
+      "type": "union",
+      "status": "draft"
+    },
+    {
+      "id": "ssp-vpod",
+      "name": {
+        "fr": "Syndicat des services publics",
+        "en": "Swiss Public Service Union",
+        "de": "Schweizerischer Verband des Personals öffentlicher Dienste",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["SSP", "VPOD"],
+      "type": "union",
+      "status": "draft"
+    },
+    {
+      "id": "asloca",
+      "name": {
+        "fr": "Association suisse des locataires",
+        "en": "Swiss Tenants' Association",
+        "de": "Schweizerischer Mieterinnen- und Mieterverband",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["ASLOCA", "MV"],
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "european-union",
+      "name": {
+        "fr": "Union européenne",
+        "en": "European Union",
+        "de": "Europäische Union",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["UE", "EU"],
+      "type": "other",
+      "status": "draft"
     }
   ]
 }

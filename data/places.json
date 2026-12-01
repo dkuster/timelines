@@ -9826,6 +9826,19 @@
       "country": "ML",
       "coords": {"lat": 18.44, "lon": 1.41},
       "status": "draft"
+    },
+    {
+      "id": "blatten",
+      "name": {
+        "fr": "Blatten (Lötschen)",
+        "en": "Blatten (Lötschen)",
+        "de": "Blatten (Lötschen)",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "country": "CH",
+      "coords": {"lat": 46.42, "lon": 7.82},
+      "status": "draft"
     }
   ]
 }
