@@ -4111,7 +4111,11 @@
         "de": "Israel bombardiert iranische Atom- und Militäranlagen und tötet Militärführer; der Iran antwortet mit Raketen, die USA greifen Fordo, Natans und Isfahan an und erzwingen dann eine Waffenruhe.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "middle-east-states-and-wars"}, {"id": "middle-east-imperialism"}],
+      "parents": [
+        {"id": "middle-east-states-and-wars"},
+        {"id": "middle-east-imperialism"},
+        {"id": "2025-us-israeli-confrontation-with-iran"}
+      ],
       "persons": ["benjamin-netanyahu", "donald-trump", "ali-khamenei"],
       "places": ["iran", "israel"],
       "status": "draft"
@@ -4925,6 +4929,90 @@
         {"ref": "toi-knesset-71-13-annexation-motion"},
         {"ref": "steptoe-west-bank-de-facto-annexation"},
         {"ref": "chathamhouse-2026-04-west-bank-annexation"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2025-us-israeli-confrontation-with-iran",
+      "title": {
+        "fr": "Confrontation États-Unis–Israël–Iran",
+        "en": "US–Israeli confrontation with Iran",
+        "de": "Konfrontation der USA und Israels mit dem Iran",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "2025-06-13"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Depuis la guerre des Douze Jours, Israël et les États-Unis affrontent l'Iran par phases : guerres ouvertes, trêves fragiles, frappes sporadiques, blocus naval et lutte pour le contrôle du détroit d'Ormuz, sans accord de paix.",
+        "en": "Since the Twelve-Day War, Israel and the United States have confronted Iran in phases: open wars, fragile truces, sporadic strikes, a naval blockade and a struggle for control of the Strait of Hormuz, with no peace agreement.",
+        "de": "Seit dem Zwölftagekrieg stehen Israel und die USA dem Iran in Phasen gegenüber: offene Kriege, brüchige Waffenruhen, vereinzelte Angriffe, eine Seeblockade und ein Ringen um die Kontrolle der Straße von Hormus, ohne Friedensabkommen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "middle-east-states-and-wars"},
+        {"id": "middle-east-imperialism"},
+        {"id": "world-wars"}
+      ],
+      "places": ["iran", "strait-of-hormuz"],
+      "sources": [
+        {"ref": "aljazeera-2026-08-17-iran-mou-expires"},
+        {"ref": "aljazeera-2026-09-27-hormuz-tensions"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2026-collapse-of-the-islamabad-memorandum",
+      "title": {
+        "fr": "Reprise des frappes et effondrement du mémorandum d'Islamabad",
+        "en": "Renewed strikes and collapse of the Islamabad memorandum",
+        "de": "Wiederaufnahme der Angriffe und Scheitern des Islamabad-Memorandums",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "2026-06-27"},
+      "end": {"date": "2026-08"},
+      "summary": {
+        "fr": "Dix jours après le mémorandum du 17 juin, les États-Unis reprennent leurs frappes sur l'Iran, qui riposte contre des bases américaines du Golfe ; Trump déclare l'accord caduc, l'Iran suspend ses engagements et le mémorandum expire en août sans négociation.",
+        "en": "Ten days after the 17 June memorandum, the United States resumes strikes on Iran, which retaliates against US bases in the Gulf; Trump declares the deal over, Iran suspends its commitments and the memorandum expires in August without negotiations.",
+        "de": "Zehn Tage nach dem Memorandum vom 17. Juni nehmen die USA ihre Angriffe auf den Iran wieder auf, der US-Stützpunkte am Golf angreift; Trump erklärt das Abkommen für beendet, der Iran setzt seine Verpflichtungen aus und das Memorandum läuft im August ohne Verhandlungen aus.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2025-us-israeli-confrontation-with-iran"}],
+      "persons": ["donald-trump"],
+      "places": ["iran", "strait-of-hormuz", "pakistan"],
+      "sources": [
+        {"ref": "aljazeera-2026-08-17-iran-mou-expires"},
+        {"ref": "aljazeera-2026-07-09-renewed-us-iran-conflict"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2026-hormuz-war-of-attrition",
+      "title": {
+        "fr": "Guerre d'usure dans le détroit d'Ormuz",
+        "en": "War of attrition in the Strait of Hormuz",
+        "de": "Zermürbungskrieg in der Straße von Hormus",
+        "draft": ["en", "de"]
+      },
+      "type": "crisis",
+      "start": {"date": "2026-08"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Après l'expiration du mémorandum, le blocus naval américain des ports iraniens et le contrôle iranien du passage d'Ormuz entretiennent des attaques de navires et des frappes ponctuelles ; fin septembre, Trump rejette l'offre iranienne de réouverture.",
+        "en": "After the memorandum expires, the US naval blockade of Iranian ports and Iranian control of passage through Hormuz sustain attacks on ships and sporadic strikes; in late September Trump rejects Iran's offer to reopen the strait.",
+        "de": "Nach dem Auslaufen des Memorandums halten die US-Seeblockade iranischer Häfen und die iranische Kontrolle der Durchfahrt durch Hormus Angriffe auf Schiffe und vereinzelte Schläge in Gang; Ende September lehnt Trump das iranische Angebot zur Wiederöffnung ab.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "2025-us-israeli-confrontation-with-iran"},
+        {"id": "middle-east-economy-and-disasters"}
+      ],
+      "persons": ["donald-trump"],
+      "places": ["strait-of-hormuz"],
+      "sources": [
+        {"ref": "aljazeera-2026-09-27-hormuz-tensions"},
+        {"ref": "aljazeera-2026-08-17-iran-mou-expires"}
       ],
       "status": "draft"
     }

@@ -14011,6 +14011,33 @@
       "language": "en",
       "url": "https://en.wikipedia.org/wiki/Mocha,_Yemen",
       "status": "draft"
+    },
+    {
+      "id": "aljazeera-2026-08-17-iran-mou-expires",
+      "type": "website",
+      "title": "US-Iran Memorandum of Understanding expires: How and why it fell apart",
+      "publisher": "Al Jazeera",
+      "language": "en",
+      "url": "https://www.aljazeera.com/news/2026/8/17/us-iran-memorandum-of-understanding-expires-how-and-why-it-fell-apart",
+      "status": "draft"
+    },
+    {
+      "id": "aljazeera-2026-07-09-renewed-us-iran-conflict",
+      "type": "website",
+      "title": "Mediator Pakistan says renewed US-Iran conflict is 'in no one's interest'",
+      "publisher": "Al Jazeera",
+      "language": "en",
+      "url": "https://www.aljazeera.com/news/2026/7/9/mediator-pakistan-says-renewed-us-iran-conflict-is-in-no-ones-interest",
+      "status": "draft"
+    },
+    {
+      "id": "aljazeera-2026-09-27-hormuz-tensions",
+      "type": "website",
+      "title": "Strait of Hormuz tensions linger as Iran and US move further from a deal",
+      "publisher": "Al Jazeera",
+      "language": "en",
+      "url": "https://www.aljazeera.com/economy/2026/9/27/strait-of-hormuz-tensions-linger-as-iran-and-us-move-further-from-a-deal",
+      "status": "draft"
     }
   ]
 }
