@@ -7905,6 +7905,271 @@
       "persons": ["greta-thunberg"],
       "organizations": ["fridays-for-future"],
       "status": "draft"
+    },
+    {
+      "id": "2026-us-withdrawal-from-international-organizations",
+      "title": {
+        "fr": "Retrait américain de 66 organisations internationales",
+        "en": "US withdrawal from 66 international organizations",
+        "de": "Austritt der USA aus 66 internationalen Organisationen",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "2026-01-07"},
+      "summary": {
+        "fr": "Trump ordonne le retrait des États-Unis de 66 organisations et traités, dont la convention-cadre de l'ONU sur le climat ; le 22 janvier, la sortie de l'OMS devient effective. Washington se retire d'une grande partie du système multilatéral.",
+        "en": "Trump orders the United States out of 66 organizations and treaties, including the UN climate framework convention; on 22 January the exit from the WHO takes effect. Washington withdraws from much of the multilateral system.",
+        "de": "Trump ordnet den Austritt der USA aus 66 Organisationen und Verträgen an, darunter die UN-Klimarahmenkonvention; am 22. Januar wird der Austritt aus der WHO wirksam. Washington zieht sich aus weiten Teilen des multilateralen Systems zurück.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "world-states"}, {"id": "world-ecology"}],
+      "persons": ["donald-trump"],
+      "places": ["washington-dc"],
+      "organizations": ["who"],
+      "sources": [{"ref": "pbs-2026-01-07-us-leaves-66-organizations"}, {"ref": "wp-en-2026"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-greenland-crisis",
+      "title": {
+        "fr": "Crise du Groenland",
+        "en": "Greenland crisis",
+        "de": "Grönlandkrise",
+        "draft": ["en", "de"]
+      },
+      "type": "crisis",
+      "start": {"date": "2026-01-14"},
+      "end": {"date": "2026-01-21"},
+      "summary": {
+        "fr": "Trump exige l'achat du Groenland et menace de droits de douane huit pays européens de l'OTAN ; le Danemark envoie des troupes sur l'île. À Davos, le 21 janvier, Trump renonce aux droits de douane et à la force et annonce le cadre d'un futur accord sur l'Arctique.",
+        "en": "Trump demands the purchase of Greenland and threatens eight European NATO countries with tariffs; Denmark sends troops to the island. At Davos on 21 January Trump drops the tariffs and the use of force and announces the framework of a future Arctic deal.",
+        "de": "Trump verlangt den Kauf Grönlands und droht acht europäischen NATO-Staaten mit Zöllen; Dänemark schickt Truppen auf die Insel. In Davos verzichtet Trump am 21. Januar auf die Zölle und auf Gewalt und kündigt den Rahmen eines künftigen Arktis-Abkommens an.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "world-states"}],
+      "persons": ["donald-trump"],
+      "places": ["greenland"],
+      "sources": [{"ref": "npr-2026-01-21-trump-davos-greenland"}, {"ref": "wp-en-2026"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-first-three-year-period-above-1-5-c",
+      "title": {
+        "fr": "Trois années de suite au-dessus de +1,5 °C",
+        "en": "First three-year period above 1.5 °C",
+        "de": "Erster Dreijahreszeitraum über 1,5 °C",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "2026-01-14"},
+      "summary": {
+        "fr": "Selon Copernicus, 2025 est la troisième année la plus chaude mesurée (+1,47 °C) et la moyenne 2023-2025 dépasse pour la première fois +1,5 °C sur trois ans ; au rythme actuel, le seuil de long terme de l'accord de Paris serait atteint d'ici la fin de la décennie.",
+        "en": "According to Copernicus, 2025 is the third-warmest year on record (+1.47 °C) and the 2023–2025 average exceeds 1.5 °C over three years for the first time; at the current pace the Paris Agreement's long-term threshold would be reached by the end of the decade.",
+        "de": "Laut Copernicus ist 2025 das drittwärmste gemessene Jahr (+1,47 °C), und der Durchschnitt 2023–2025 liegt erstmals über drei Jahre über 1,5 °C; beim jetzigen Tempo würde die langfristige Schwelle des Pariser Abkommens bis Ende des Jahrzehnts erreicht.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "world-ecology"}, {"id": "world-science"}],
+      "sources": [{"ref": "copernicus-2026-01-2025-third-hottest-year"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-expiry-of-new-start",
+      "title": {
+        "fr": "Expiration du traité New START",
+        "en": "Expiry of New START",
+        "de": "Auslaufen des New-START-Vertrags",
+        "draft": ["en", "de"]
+      },
+      "type": "treaty",
+      "start": {"date": "2026-02-05"},
+      "summary": {
+        "fr": "Le dernier traité de limitation des armes nucléaires entre les États-Unis et la Russie expire sans successeur ; Moscou se déclare délié de ses obligations faute de réponse américaine à son offre de respecter les plafonds un an de plus.",
+        "en": "The last nuclear arms limitation treaty between the United States and Russia expires with no successor; Moscow declares itself released from its obligations after Washington fails to answer its offer to keep the limits for another year.",
+        "de": "Der letzte Vertrag zur Begrenzung der Atomwaffen zwischen den USA und Russland läuft ohne Nachfolger aus; Moskau erklärt sich an seine Pflichten nicht mehr gebunden, da Washington auf sein Angebot, die Obergrenzen ein weiteres Jahr einzuhalten, nicht antwortet.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "world-states"}],
+      "persons": ["putin", "donald-trump"],
+      "places": ["washington-dc", "moscow"],
+      "sources": [{"ref": "wp-en-new-start"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-artemis-ii",
+      "title": {"fr": "Mission Artemis II", "en": "Artemis II", "de": "Artemis II", "draft": ["en", "de"]},
+      "type": "other",
+      "start": {"date": "2026-04-01"},
+      "end": {"date": "2026-04-10"},
+      "summary": {
+        "fr": "Quatre astronautes, trois Américains et un Canadien, font le tour de la Lune : premier vol habité au-delà de l'orbite basse depuis Apollo 17 en 1972 et nouveau record de distance à la Terre (406 771 km).",
+        "en": "Four astronauts, three Americans and a Canadian, fly around the Moon: the first crewed flight beyond low Earth orbit since Apollo 17 in 1972 and a new record distance from Earth (406,771 km).",
+        "de": "Vier Astronauten, drei Amerikaner und ein Kanadier, umrunden den Mond: der erste bemannte Flug jenseits der niedrigen Erdumlaufbahn seit Apollo 17 im Jahr 1972 und ein neuer Entfernungsrekord zur Erde (406 771 km).",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "world-science"}],
+      "places": ["kennedy-space-center-lc-39b"],
+      "sources": [{"ref": "wp-en-artemis-ii"}, {"ref": "wp-en-launch-complex-39b"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-santa-marta-conference",
+      "title": {
+        "fr": "Conférence de Santa Marta sur la sortie des énergies fossiles",
+        "en": "Santa Marta Conference on Transitioning Away from Fossil Fuels",
+        "de": "Konferenz von Santa Marta zum Ausstieg aus fossilen Energien",
+        "draft": ["en", "de"]
+      },
+      "type": "conference",
+      "start": {"date": "2026-04-24"},
+      "end": {"date": "2026-04-29"},
+      "summary": {
+        "fr": "Après l'échec de la COP30 sur ce point, la Colombie et les Pays-Bas réunissent 57 pays, sans les États-Unis, la Chine ni la Russie, pour préparer des feuilles de route volontaires de sortie des fossiles ; aucun engagement contraignant n'est pris.",
+        "en": "After COP30 failed on this point, Colombia and the Netherlands bring together 57 countries, without the United States, China or Russia, to prepare voluntary roadmaps away from fossil fuels; no binding commitment is made.",
+        "de": "Nach dem Scheitern der COP30 in dieser Frage versammeln Kolumbien und die Niederlande 57 Staaten, ohne die USA, China und Russland, um freiwillige Fahrpläne für den Ausstieg aus fossilen Energien vorzubereiten; verbindliche Zusagen gibt es nicht.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "world-ecology"}],
+      "places": ["santa-marta"],
+      "sources": [{"ref": "carbonbrief-2026-santa-marta-outcomes"}, {"ref": "wp-en-santa-marta"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-uae-leaves-opec",
+      "title": {
+        "fr": "Les Émirats arabes unis quittent l'OPEP",
+        "en": "UAE leaves OPEC",
+        "de": "Die VAE verlassen die OPEC",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "2026-05-01"},
+      "summary": {
+        "fr": "Membres depuis 1967 (Abou Dabi), les Émirats quittent l'OPEP et l'OPEP+ pour produire sans quotas, sur fond de rivalité avec l'Arabie saoudite ; un coup dur pour le cartel, en pleine flambée pétrolière due à la guerre contre l'Iran.",
+        "en": "Members since 1967 (Abu Dhabi), the Emirates leave OPEC and OPEC+ to produce without quotas, amid rivalry with Saudi Arabia; a heavy blow to the cartel in the middle of the oil price surge caused by the war on Iran.",
+        "de": "Seit 1967 Mitglied (Abu Dhabi), verlassen die Emirate OPEC und OPEC+, um ohne Quoten zu fördern, vor dem Hintergrund der Rivalität mit Saudi-Arabien; ein schwerer Schlag für das Kartell mitten im kriegsbedingten Ölpreisanstieg.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "world-economy"}, {"id": "middle-east-economy-and-disasters"}],
+      "places": ["abu-dhabi"],
+      "organizations": ["opec"],
+      "sources": [{"ref": "pbs-2026-04-28-uae-leaves-opec"}, {"ref": "wp-en-2026"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-bundibugyo-ebola-epidemic",
+      "title": {
+        "fr": "Épidémie d'Ebola Bundibugyo",
+        "en": "2026 Bundibugyo Ebola epidemic",
+        "de": "Bundibugyo-Ebola-Epidemie 2026",
+        "draft": ["en", "de"]
+      },
+      "type": "epidemic",
+      "start": {"date": "2026-05-15"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Une épidémie due au virus Bundibugyo, sans vaccin homologué, s'étend de l'Ituri à sept provinces de RD Congo et touche l'Ouganda ; l'OMS déclare une urgence internationale le 17 mai. À la mi-octobre : plus de 9 100 cas confirmés et 4 410 morts.",
+        "en": "An epidemic of the Bundibugyo virus, for which there is no licensed vaccine, spreads from Ituri to seven provinces of DR Congo and reaches Uganda; the WHO declares an international emergency on 17 May. By mid-October: over 9,100 confirmed cases and 4,410 deaths.",
+        "de": "Eine Epidemie des Bundibugyo-Virus, gegen das es keinen zugelassenen Impfstoff gibt, breitet sich von Ituri auf sieben Provinzen der DR Kongo aus und erreicht Uganda; die WHO ruft am 17. Mai eine internationale Notlage aus. Mitte Oktober: über 9 100 bestätigte Fälle und 4 410 Tote.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "world-disasters"}, {"id": "africa-economy-and-disasters"}],
+      "places": ["congo"],
+      "organizations": ["who"],
+      "sources": [{"ref": "ecdc-2026-10-14-bundibugyo-ebola"}, {"ref": "wp-en-2026"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-fifa-world-cup",
+      "title": {
+        "fr": "Coupe du monde 2026",
+        "en": "2026 FIFA World Cup",
+        "de": "Fußball-Weltmeisterschaft 2026",
+        "draft": ["en", "de"]
+      },
+      "type": "competition",
+      "start": {"date": "2026-06-11"},
+      "end": {"date": "2026-07-19"},
+      "summary": {
+        "fr": "Première Coupe du monde à 48 équipes, organisée par les États-Unis, le Canada et le Mexique ; l'Espagne bat l'Argentine en finale. La FIFA avait décerné à Trump son premier « prix de la paix », critiqué par les défenseurs des droits humains.",
+        "en": "The first World Cup with 48 teams, hosted by the United States, Canada and Mexico; Spain beats Argentina in the final. FIFA had given Trump its first \"Peace Prize\", criticised by human rights defenders.",
+        "de": "Die erste Weltmeisterschaft mit 48 Mannschaften, ausgerichtet von den USA, Kanada und Mexiko; Spanien schlägt Argentinien im Finale. Die FIFA hatte Trump ihren ersten „Friedenspreis“ verliehen, was Menschenrechtsverteidiger kritisierten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "world-culture"}],
+      "persons": ["donald-trump"],
+      "places": ["new-york", "mexico"],
+      "tags": ["sport"],
+      "sources": [{"ref": "wp-en-2026-fifa-world-cup"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-venezuela-earthquakes",
+      "title": {
+        "fr": "Séismes du Venezuela",
+        "en": "2026 Venezuela earthquakes",
+        "de": "Erdbeben in Venezuela 2026",
+        "draft": ["en", "de"]
+      },
+      "type": "disaster",
+      "start": {"date": "2026-06-24"},
+      "summary": {
+        "fr": "Deux séismes de magnitude 7,2 et 7,5 frappent le nord du Venezuela à trente secondes d'intervalle ; Caracas et l'État de La Guaira sont dévastés. Bilan officiel : au moins 6 509 morts ; des estimations indépendantes le jugent bien plus lourd.",
+        "en": "Two earthquakes of magnitude 7.2 and 7.5 strike northern Venezuela thirty seconds apart; Caracas and La Guaira state are devastated. Official toll: at least 6,509 dead; independent estimates put it much higher.",
+        "de": "Zwei Erdbeben der Stärke 7,2 und 7,5 erschüttern im Abstand von dreißig Sekunden den Norden Venezuelas; Caracas und der Bundesstaat La Guaira werden verwüstet. Offizielle Bilanz: mindestens 6 509 Tote; unabhängige Schätzungen liegen deutlich höher.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "world-disasters"}, {"id": "latin-america-economy-and-disasters"}],
+      "places": ["caracas"],
+      "sources": [{"ref": "wp-en-2026-venezuela-earthquakes"}, {"ref": "cp24-2026-08-25-venezuela-quake-toll"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-nepal-tibet-glacial-flood",
+      "title": {
+        "fr": "Crue glaciaire du Népal et du Tibet",
+        "en": "2026 Nepal–Tibet glacial flood",
+        "de": "Gletscherflut in Nepal und Tibet 2026",
+        "draft": ["en", "de"]
+      },
+      "type": "disaster",
+      "start": {"date": "2026-08-26"},
+      "summary": {
+        "fr": "L'effondrement d'un glacier au Tibet barre puis libère la rivière Lhende : la crue ravage le district népalais de Rasuwa et la région de Gyirong. Des centaines de morts et plus de 1 500 disparus, dont des travailleurs de l'hydroélectricité et des trekkeurs.",
+        "en": "A glacier collapse in Tibet dams and then releases the Lhende river: the flood devastates Nepal's Rasuwa district and the Gyirong area. Hundreds dead and over 1,500 missing, including hydropower workers and trekkers.",
+        "de": "Ein Gletscherabbruch in Tibet staut den Fluss Lhende und gibt ihn dann frei: die Flut verwüstet den nepalesischen Distrikt Rasuwa und die Region Gyirong. Hunderte Tote und über 1 500 Vermisste, darunter Wasserkraftarbeiter und Trekker.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "world-disasters"}, {"id": "world-ecology"}, {"id": "asia-economy-and-disasters"}],
+      "places": ["rasuwa-district"],
+      "sources": [{"ref": "aljazeera-2026-08-27-nepal-tibet-floods"}, {"ref": "wp-en-2026"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-houthi-capture-of-mocha",
+      "title": {
+        "fr": "Prise de Moka par les Houthis",
+        "en": "Houthi capture of Mocha",
+        "de": "Einnahme von Mokka durch die Huthi",
+        "draft": ["en", "de"]
+      },
+      "type": "battle",
+      "start": {"date": "2026-09-10"},
+      "summary": {
+        "fr": "Les Houthis rompent la trêve au Yémen et s'emparent du port de Moka, près du détroit de Bab el-Mandeb ; avec la crise d'Ormuz, l'Iran et ses alliés pèsent désormais sur deux des principaux goulets du commerce maritime mondial.",
+        "en": "The Houthis break the truce in Yemen and seize the port of Mocha, near the Bab el-Mandeb strait; together with the Hormuz crisis, Iran and its allies now weigh on two of the main chokepoints of world maritime trade.",
+        "de": "Die Huthi brechen die Waffenruhe im Jemen und erobern den Hafen Mokka nahe der Meerenge Bab al-Mandab; zusammen mit der Hormus-Krise haben Iran und seine Verbündeten nun Einfluss auf zwei der wichtigsten Engpässe des Welthandels auf See.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "world-wars"}, {"id": "2014-yemeni-civil-war"}],
+      "places": ["mocha"],
+      "organizations": ["houthis"],
+      "sources": [
+        {"ref": "chathamhouse-2026-09-houthis-capture-mocha"},
+        {"ref": "npr-2026-09-11-houthis-red-sea-port"},
+        {"ref": "wp-en-2026"},
+        {"ref": "wp-en-mocha-yemen"}
+      ],
+      "status": "draft"
     }
   ]
 }

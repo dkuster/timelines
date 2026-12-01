@@ -4533,6 +4533,36 @@
       "status": "draft",
       "provenance": {"by": "claude", "date": "2026-12-01"},
       "justification": "Le scrutin de février 2026 clôt la transition ouverte par la chute de Sheikh Hasina."
+    },
+    {
+      "id": "2026-santa-marta-conference-reaction-to-2025-cop30-belem",
+      "from": "node:2026-santa-marta-conference",
+      "to": "node:2025-cop30-belem",
+      "type": "reaction_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "La conférence est convoquée par la Colombie et les Pays-Bas parce que la COP30 n'a pas inscrit de feuille de route de sortie des fossiles dans son texte final.",
+      "sources": [{"ref": "carbonbrief-2026-santa-marta-outcomes"}]
+    },
+    {
+      "id": "2026-first-three-year-period-above-1-5-c-continues-2024-first-year-above-1-5-c",
+      "from": "node:2026-first-three-year-period-above-1-5-c",
+      "to": "node:2024-first-year-above-1-5-c",
+      "type": "continues",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Le franchissement de +1,5 °C sur trois ans prolonge celui de 2024, première année isolée au-dessus du seuil.",
+      "sources": [{"ref": "copernicus-2026-01-2025-third-hottest-year"}]
+    },
+    {
+      "id": "2026-us-withdrawal-from-international-organizations-continues-2017-us-withdrawal-from-the-paris-agreement",
+      "from": "node:2026-us-withdrawal-from-international-organizations",
+      "to": "node:2017-us-withdrawal-from-the-paris-agreement",
+      "type": "continues",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-01"},
+      "justification": "Après l'accord de Paris (2017, puis 2025), Washington quitte la convention-cadre sur le climat elle-même.",
+      "sources": [{"ref": "pbs-2026-01-07-us-leaves-66-organizations"}]
     }
   ]
 }

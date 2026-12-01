@@ -9899,6 +9899,71 @@
       "country": "KH",
       "coords": {"lat": 14.39, "lon": 104.68},
       "status": "draft"
+    },
+    {
+      "id": "greenland",
+      "name": {
+        "orig": "kl",
+        "kl": "Kalaallit Nunaat",
+        "fr": "Groenland",
+        "en": "Greenland",
+        "de": "Grönland",
+        "draft": ["en", "de"]
+      },
+      "kind": "region",
+      "country": "GL",
+      "coords": {"lat": 64.18, "lon": -51.72},
+      "status": "draft"
+    },
+    {
+      "id": "kennedy-space-center-lc-39b",
+      "name": {
+        "fr": "Pas de tir 39B du centre spatial Kennedy",
+        "en": "Kennedy Space Center Launch Complex 39B",
+        "de": "Startkomplex 39B des Kennedy Space Center",
+        "draft": ["en", "de"]
+      },
+      "kind": "site",
+      "country": "US",
+      "coords": {"lat": 28.63, "lon": -80.62},
+      "status": "draft"
+    },
+    {
+      "id": "santa-marta",
+      "name": {"fr": "Santa Marta", "en": "Santa Marta", "de": "Santa Marta", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "CO",
+      "coords": {"lat": 11.24, "lon": -74.21},
+      "status": "draft"
+    },
+    {
+      "id": "abu-dhabi",
+      "name": {"fr": "Abou Dabi", "en": "Abu Dhabi", "de": "Abu Dhabi", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "AE",
+      "coords": {"lat": 24.45, "lon": 54.38},
+      "status": "draft"
+    },
+    {
+      "id": "rasuwa-district",
+      "name": {
+        "fr": "District de Rasuwa",
+        "en": "Rasuwa District",
+        "de": "Distrikt Rasuwa",
+        "draft": ["en", "de"]
+      },
+      "kind": "region",
+      "country": "NP",
+      "coords": {"lat": 28.16, "lon": 85.34},
+      "status": "draft"
+    },
+    {
+      "id": "mocha",
+      "name": {"fr": "Moka", "en": "Mocha", "de": "Mokka", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "YE",
+      "coords": {"lat": 13.32, "lon": 43.25},
+      "status": "draft"
     }
   ]
 }
