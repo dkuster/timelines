@@ -1056,6 +1056,86 @@ function setPlayIcon(){
   $("bPlay").setAttribute("aria-label", tr(S.playing ? "m.rail.stop" : "m.rail.play"));
 }
 
+// ---------------------------------------------------------------- mode tournage
+// Prépare l'écran pour l'enregistreur d'écran du téléphone : on choisit ce qui reste visible (boutons, en-tête),
+// un crédit et l'affichage des touchers. Sans les boutons, deux coins réagissent à un appui long :
+// en haut à droite, défilement ▶/■ ; en haut à gauche (2 s), sortie. Échap quitte aussi.
+const FILM = {on:false, rail:true, hdr:true, touch:true, fs:true, auto:false, credit:"bottom", text:""};
+let filmAutoT = 0;
+function filmLoad(){ try { Object.assign(FILM, JSON.parse(localStorage.getItem("tldb-m-film") || "{}")); } catch(_){} FILM.on = false; }
+function filmSave(){ try { const k = {...FILM}; delete k.on; localStorage.setItem("tldb-m-film", JSON.stringify(k)); } catch(_){} }
+function filmDefaultCredit(){
+  const h = location.protocol.startsWith("http") ? (location.host + location.pathname.replace(/[^/]*$/, "")).replace(/\/$/, "") : "";
+  return h || "Timeline";
+}
+function canFullscreen(){ return !!(document.fullscreenEnabled && document.documentElement.requestFullscreen); }
+function applyFilm(){
+  const b = document.body.classList;
+  b.toggle("film", FILM.on);
+  b.toggle("film-norail", FILM.on && !FILM.rail);
+  b.toggle("film-nohdr", FILM.on && !FILM.hdr);
+  const c = $("credit");
+  c.style.display = FILM.on && FILM.credit !== "off" ? "" : "none";
+  c.classList.toggle("top", FILM.credit === "top");
+  c.textContent = FILM.text.trim() || filmDefaultCredit();
+  resize();
+}
+function filmStart(){
+  FILM.on = true; filmSave();
+  if (FILM.fs && canFullscreen() && !document.fullscreenElement){
+    try { document.documentElement.requestFullscreen({navigationUI:"hide"}).catch(() => {}); } catch(_){}
+  }
+  applyFilm();
+  toast(tr(FILM.rail ? "m.film.toast.rail" : "m.film.toast.norail"), 4000);
+  clearTimeout(filmAutoT);
+  if (FILM.auto) filmAutoT = setTimeout(() => { if (FILM.on && !OV.length) startPlay(); }, 3000);
+}
+function filmStop(){
+  if (!FILM.on) return;
+  FILM.on = false; clearTimeout(filmAutoT); clearTouches();
+  if (document.fullscreenElement){ try { document.exitFullscreen().catch(() => {}); } catch(_){} }
+  applyFilm();
+}
+function renderFilmRows(){
+  const sw = (act, on, lab) => `<div class="mrow act" data-act="${act}"><span class="nm">${esc(lab)}</span><span class="sw2 ${on ? "on" : ""}"></span></div>`;
+  $("filmrows").innerHTML =
+    sw("filmrail", FILM.rail, tr("m.film.rail")) +
+    sw("filmhdr", FILM.hdr, tr("m.film.hdr")) +
+    sw("filmtouch", FILM.touch, tr("m.film.touch")) +
+    (canFullscreen() ? sw("filmfs", FILM.fs, tr("m.film.fs")) : "") +
+    sw("filmauto", FILM.auto, tr("m.film.auto")) +
+    `<div class="mrow"><span class="nm">${esc(tr("m.film.credit"))}</span>${seg("filmcredit", [["off", tr("m.film.credit.off")], ["top", tr("m.film.credit.top")], ["bottom", tr("m.film.credit.bottom")]], FILM.credit)}</div>` +
+    (FILM.credit !== "off" ? `<div class="mrow"><input id="filmtxt" class="finput" type="text" maxlength="80" placeholder="${esc(filmDefaultCredit())}" value="${esc(FILM.text)}" autocomplete="off" enterkeyhint="done"></div>` : "") +
+    `<div class="fnote">${esc(tr(FILM.rail ? "m.film.note.rail" : "m.film.note.norail"))}</div>`;
+}
+// touchers visibles : un disque suit chaque doigt (ou la souris bouton enfoncé)
+const TOUCH = new Map();
+function touchShow(e){
+  if (!FILM.on || !FILM.touch || e.target.closest?.(".fcorner")) return;
+  if (e.pointerType === "mouse" && !(e.buttons & 1)) return;
+  let d = TOUCH.get(e.pointerId);
+  if (!d){ d = document.createElement("div"); d.className = "tp"; document.body.appendChild(d); TOUCH.set(e.pointerId, d); }
+  d.style.transform = `translate(${e.clientX}px,${e.clientY}px)`;
+}
+function touchHide(e){
+  const d = TOUCH.get(e.pointerId); if (!d) return;
+  TOUCH.delete(e.pointerId); d.classList.add("up"); setTimeout(() => d.remove(), 300);
+}
+function clearTouches(){ for (const d of TOUCH.values()) d.remove(); TOUCH.clear(); }
+window.addEventListener("pointerdown", touchShow, true);
+window.addEventListener("pointermove", e => { if (TOUCH.has(e.pointerId)) touchShow(e); }, true);
+for (const k of ["pointerup", "pointercancel"]) window.addEventListener(k, touchHide, true);
+// coins de commande quand les boutons sont masqués (appui long)
+function cornerHold(el, ms, fn){
+  let t = 0;
+  el.addEventListener("pointerdown", e => { e.preventDefault(); clearTimeout(t); t = setTimeout(() => { try { navigator.vibrate?.(15); } catch(_){} fn(); }, ms); });
+  const c = () => clearTimeout(t);
+  for (const k of ["pointerup", "pointercancel", "pointerleave"]) el.addEventListener(k, c);
+  el.addEventListener("contextmenu", e => e.preventDefault());
+}
+cornerHold($("fcTL"), 2000, filmStop);
+cornerHold($("fcTR"), 700, () => { S.playing ? stopPlay() : startPlay(); });
+
 // ---------------------------------------------------------------- reset
 function baseOrder(){
   const c = S.c.slice(); if (!c.includes(S.m)) return c;
@@ -1107,6 +1187,7 @@ function renderOv(){
   $("lb").classList.toggle("show", !!lbo);
   if (lbo) renderLightbox(lbo);
   $("help").classList.toggle("show", !!top("help"));
+  document.body.classList.toggle("hasov", OV.length > 0); // panneau ouvert : les coins du mode tournage s'effacent
 }
 
 // ---------------------------------------------------------------- feuilles
@@ -1139,6 +1220,11 @@ function buildSheet(kind){
   } else if (kind === "menu"){
     box.innerHTML = `<div class="sh-h"><b>${esc(tr("m.menu.title"))}</b></div><div class="sh-b" id="menurows"></div>`;
     renderMenu();
+  } else if (kind === "film"){
+    box.innerHTML = `<div class="sh-h"><b>${esc(tr("m.film.title"))}</b><span class="hint">${esc(tr("m.film.hint"))}</span></div>
+      <div class="sh-b" id="filmrows"></div>
+      <div class="sh-f"><button class="btn ghost" data-act="back">${esc(tr("m.film.cancel"))}</button><button class="btn primary" data-act="filmgo">${esc(tr("m.film.start"))}</button></div>`;
+    renderFilmRows();
   } else if (kind === "speed"){
     const names = [0, 1, 2].map(i => tr("m.speed." + i)), hint = [0, 1, 2].map(i => tr("m.speed." + i + ".hint"));
     box.innerHTML = `<div class="sh-h"><b>${esc(tr("m.speed.title"))}</b><span class="hint">${esc(tr("m.speed.hint"))}</span></div>
@@ -1172,6 +1258,7 @@ function renderMenu(){
   const g = DB.generated ? new Date(DB.generated) : null;
   const nEv = [...NODES.values()].length;
   $("menurows").innerHTML =
+    (FILM.on ? `<div class="mrow act" data-act="filmquit"><span class="nm">${esc(tr("m.menu.film.quit"))}</span>■</div>` : "") +
     `<div class="mrow act" data-act="reset"><span class="nm">${esc(tr("m.menu.reset"))}</span><small style="color:var(--muted)">${esc(tr("m.menu.reset.hint"))}</small></div>` +
     `<div class="mrow act" data-act="periods"><span class="nm">${esc(tr("m.menu.periods"))}</span><span class="sw2 ${S.periods ? "on" : ""}"></span></div>` +
     `<div class="mrow"><span class="nm">${esc(tr("m.menu.text"))}</span>${seg("dens", [["t",tr("m.menu.titles")],["m",tr("m.menu.mini")]], S.dens)}</div>` +
@@ -1179,6 +1266,7 @@ function renderMenu(){
     `<div class="mrow"><span class="nm">${esc(tr("m.menu.theme"))}</span>${seg("theme", [["system",tr("m.theme.auto")],["light",tr("m.theme.light")],["dark",tr("m.theme.dark")]], S.theme)}</div>` +
     `<div class="mrow act" data-act="share"><span class="nm">${esc(tr("m.menu.share"))}</span>↗</div>` +
     `<div class="mrow act" data-act="help"><span class="nm">${esc(tr("m.menu.help"))}</span>?</div>` +
+    (FILM.on ? "" : `<div class="mrow act" data-act="film"><span class="nm">${esc(tr("m.menu.film"))}</span><small style="color:var(--muted)">${esc(tr("m.menu.film.hint"))}</small></div>`) +
     (SWREG ? `<div class="mrow act" data-act="update"><span class="nm">${esc(tr(swWaiting ? "m.menu.install" : "m.menu.update"))}</span>${swWaiting ? "●" : "↻"}</div>` : "") +
     `<div class="about">${tr("m.about", {date:esc(g ? g.toLocaleDateString(I18N.locale(), {day:"numeric", month:"long", year:"numeric"}) : "?"), nodes:nEv, persons:(DB.persons||[]).length, links:(DB.links||[]).length})}<br><a href="index.html">${esc(tr("m.home"))}</a> · <a href="desktop.html" target="_blank" rel="noopener">${esc(tr("m.desktop"))}</a></div>`;
 }
@@ -1241,8 +1329,15 @@ $("sheet").addEventListener("click", e => {
   if (act === "share") return share();
   if (act === "update") return checkUpdate(true);
   if (act === "help"){ replaceTop({type:"help"}); return; }
+  if (act === "film") return openSheet("film");
+  if (act === "filmquit"){ filmStop(); back(); return; }
+  if (act === "filmgo"){ filmStart(); back(); return; }
+  if (act === "filmcredit"){ FILM.credit = a.dataset.v; filmSave(); renderFilmRows(); return; }
+  const fk = {filmrail:"rail", filmhdr:"hdr", filmtouch:"touch", filmfs:"fs", filmauto:"auto"}[act];
+  if (fk){ FILM[fk] = !FILM[fk]; filmSave(); renderFilmRows(); return; }
   if (act === "speed"){ S.speed = +a.dataset.i; saveLocal(); back(); setTimeout(startPlay, 60); return; }
 });
+$("sheet").addEventListener("input", e => { if (e.target.id === "filmtxt"){ FILM.text = e.target.value; filmSave(); } });
 function updateBadge(){ const b = $("fbadge"), k = S.hiddenFam.size; b.textContent = k; b.classList.toggle("show", k > 0); $("bFilter").classList.toggle("on", k > 0); }
 function applyPeriods(){ $("band").classList.toggle("off", !S.periods); document.body.classList.toggle("noband", !S.periods); BKEY = ""; resize(); }
 function applyTheme(){
@@ -1270,6 +1365,7 @@ $("bMenu").onclick = () => openSheet("menu");
 $("bZin").onclick = () => zoomStep(-1);
 $("bZout").onclick = () => zoomStep(1);
 document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && FILM.on && !OV.length){ filmStop(); return; }
   if (OV.length || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
   if (e.key === "+" || e.key === "="){ e.preventDefault(); zoomStep(-1); }
   else if (e.key === "-" || e.key === "_"){ e.preventDefault(); zoomStep(1); }
@@ -1644,6 +1740,7 @@ function boot(){
   let prefs = {}; try { prefs = JSON.parse(localStorage.getItem("tldb-m-prefs") || "{}"); } catch(_){}
   S.theme = ["light","dark"].includes(prefs.theme) ? prefs.theme : "system";
   S.speed = [0,1,2].includes(prefs.speed) ? prefs.speed : 0;
+  filmLoad();
   if (S.theme !== "system") document.documentElement.dataset.theme = S.theme;
   readColors();
   let res = location.hash.length > 1 ? applyParams(location.hash.slice(1)) : null, fromLocal = false;

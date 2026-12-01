@@ -260,6 +260,25 @@ img.broken{min-height:80px;opacity:.35;background:var(--paper2) !important}
 #loader{position:fixed;inset:0;background:var(--paper);display:flex;align-items:center;justify-content:center;z-index:100;padding:24px;text-align:center;color:var(--muted)}
 #loader h2{font:600 20px var(--serif);color:var(--ink);margin:0 0 8px}
 #loader code{background:var(--paper2);padding:1px 5px;border-radius:3px}
+/* mode tournage */
+body.film-norail #cvwrap{right:0}
+body.film-norail #rail,body.film-norail #jback{display:none!important}
+body.film-nohdr #hdr{display:none}
+body.film-nohdr #band{top:var(--st)}
+body.film-nohdr #area{top:calc(var(--st) + var(--band))}
+body.film-nohdr.noband #area{top:var(--st)}
+body.film #upd{display:none!important}
+#credit{position:absolute;left:calc((100% - var(--railw)) / 2);bottom:calc(12px + var(--sb));transform:translateX(-50%);z-index:6;pointer-events:none;max-width:80%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--card);opacity:.88;color:var(--muted);border:1px solid var(--rule);border-radius:999px;padding:5px 13px;font:600 12.5px/1.2 var(--sans);box-shadow:var(--shadow)}
+#credit.top{bottom:auto;top:10px}
+body.film-norail #credit{left:50%}
+.fcorner{display:none;position:fixed;top:var(--st);width:64px;height:64px;z-index:150;touch-action:none;-webkit-touch-callout:none}
+#fcTL{left:var(--sl)} #fcTR{right:var(--sr)}
+body.film-norail .fcorner{display:block}
+body.hasov .fcorner{display:none!important}
+.tp{position:fixed;left:-22px;top:-22px;width:44px;height:44px;border-radius:50%;background:rgba(128,128,128,.32);border:2px solid rgba(255,255,255,.85);box-shadow:0 0 0 1px rgba(0,0,0,.25);pointer-events:none;z-index:300;transition:opacity .25s}
+.tp.up{opacity:0}
+.finput{flex:1;min-width:0;height:42px;border:1px solid var(--rule);border-radius:10px;background:var(--paper);color:var(--ink);padding:0 12px;font-size:16px;-webkit-user-select:text;user-select:text}
+.fnote{font-size:12.5px;line-height:1.4;color:var(--muted);padding:10px 8px 4px}
 </style>
 </head>
 <body>
@@ -275,6 +294,7 @@ img.broken{min-height:80px;opacity:.35;background:var(--paper2) !important}
       <div id="loupe"><div class="lcell" id="lmid"></div><div class="lcell lside" id="lsA"></div><div class="lcell lside" id="lsB"></div></div>
       <canvas id="fx"></canvas>
     </div>
+    <div id="credit" style="display:none"></div>
     <button id="jback" type="button" data-i18n-aria="m.jump.back" aria-label="Revenir"></button>
     <nav id="rail">
       <button id="bSel" data-i18n-aria="m.rail.sel" aria-label="Timelines"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="4" width="5" height="16" rx="1.2"/><rect x="9.5" y="4" width="5" height="16" rx="1.2"/><rect x="16.5" y="4" width="5" height="16" rx="1.2"/></svg></button>
@@ -326,6 +346,7 @@ img.broken{min-height:80px;opacity:.35;background:var(--paper2) !important}
   </dl>
   <button class="btn primary" data-act="helpok" data-i18n="m.help.ok">Compris</button>
 </div></section>
+<div class="fcorner" id="fcTL"></div><div class="fcorner" id="fcTR"></div>
 <div id="toast"></div>
 <div id="upd" role="status"><span></span><button class="go"></button><button class="x">×</button></div>
 <div id="loader"><div><h2 data-i18n="m.loading">Chargement…</h2><div id="loadmsg" data-i18n="m.loading.sub">Lecture de la base de timelines</div></div></div>

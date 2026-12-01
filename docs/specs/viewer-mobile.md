@@ -21,7 +21,7 @@ Le viewer mobile est une application HTML pour consulter une ou plusieurs timeli
 
 **v1.1** : mode automatique des secondaires (§ 16), liens vers des évènements hors de la loupe ou de l'écran (§ 17).
 
-**v2** : mode ambiance, export image et vidéo, filtre par importance (quand le classifieur existera), parcours guidés.
+**v2** : mode ambiance, export image et vidéo (en partie remplacé par le mode tournage, § 9.7), filtre par importance (quand le classifieur existera), parcours guidés.
 
 **Hors périmètre** : l'édition des données (la base reste modifiée par fichiers JSON et `tldb.py`).
 
@@ -206,6 +206,19 @@ Panneau listant les 8 familles avec leur forme et un interrupteur, plus « tout 
 ### 9.6 Partager cette vue
 
 Ouvre le partage natif (Web Share), sinon copie le lien. Le lien rouvre exactement la même vue (§ 10).
+
+### 9.7 Mode tournage
+
+Ajouté le 1er décembre 2026. Plutôt qu'un export vidéo intégré, l'application prépare l'écran pour l'enregistreur d'écran du téléphone ; le montage (coupes, titres, son) se fait ensuite dans un logiciel de montage. Menu ··· › Mode tournage ouvre un panneau de réglages, gardés d'une fois sur l'autre (`localStorage`, clé `tldb-m-film`) :
+
+- **Boutons de commande** : affichés (pour montrer les fonctions de l'application) ou masqués (la frise prend toute la largeur ; le bouton de retour des sauts est masqué aussi).
+- **En-tête** (timeline et dates) : affiché ou masqué. La bande des périodes garde son propre réglage du menu.
+- **Montrer les touchers** : un disque gris suit chaque doigt, pour rendre les gestes lisibles à l'écran.
+- **Plein écran** : quand le navigateur le permet (Android ; pas Safari sur iPhone, où l'application installée sur l'écran d'accueil est déjà sans barre d'adresse).
+- **Défilement automatique après 3 s**.
+- **Crédit** : aucun, en haut ou en bas, sur une pastille discrète ; texte libre, par défaut l'adresse du site.
+
+Pendant le tournage, l'invite de mise à jour est masquée. On quitte par le menu (« Quitter le mode tournage ») ou Échap. Si les boutons sont masqués, deux zones invisibles de 64 px réagissent à un appui long : en haut à droite (0,7 s), lancer ou arrêter le défilement automatique ; en haut à gauche (2 s), quitter. Ces zones s'effacent quand un panneau est ouvert ; un tap court y est sans effet.
 
 ## 10. État de la vue
 
