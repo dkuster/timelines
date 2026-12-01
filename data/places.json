@@ -9714,6 +9714,118 @@
       "country": "PS",
       "coords": {"lat": 31.9, "lon": 35.2},
       "status": "draft"
+    },
+    {
+      "id": "antananarivo",
+      "name": {"fr": "Antananarivo", "en": "Antananarivo", "de": "Antananarivo", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "MG",
+      "coords": {"lat": -18.91, "lon": 47.54},
+      "status": "draft"
+    },
+    {
+      "id": "rabat",
+      "name": {"fr": "Rabat", "en": "Rabat", "de": "Rabat", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "MA",
+      "coords": {"lat": 34.02, "lon": -6.84},
+      "status": "draft"
+    },
+    {
+      "id": "lome",
+      "name": {"fr": "Lomé", "en": "Lomé", "de": "Lomé", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "TG",
+      "coords": {"lat": 6.13, "lon": 1.22},
+      "status": "draft"
+    },
+    {
+      "id": "maputo",
+      "name": {"fr": "Maputo", "en": "Maputo", "de": "Maputo", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "MZ",
+      "coords": {"lat": -25.97, "lon": 32.57},
+      "status": "draft"
+    },
+    {
+      "id": "dar-es-salaam",
+      "name": {"fr": "Dar es Salaam", "en": "Dar es Salaam", "de": "Daressalam", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "TZ",
+      "coords": {"lat": -6.79, "lon": 39.21},
+      "status": "draft"
+    },
+    {
+      "id": "bissau",
+      "name": {"fr": "Bissau", "en": "Bissau", "de": "Bissau", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "GW",
+      "coords": {"lat": 11.86, "lon": -15.6},
+      "status": "draft"
+    },
+    {
+      "id": "cotonou",
+      "name": {"fr": "Cotonou", "en": "Cotonou", "de": "Cotonou", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "BJ",
+      "coords": {"lat": 6.37, "lon": 2.39},
+      "status": "draft"
+    },
+    {
+      "id": "kampala",
+      "name": {"fr": "Kampala", "en": "Kampala", "de": "Kampala", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "UG",
+      "coords": {"lat": 0.35, "lon": 32.58},
+      "status": "draft"
+    },
+    {
+      "id": "abuja",
+      "name": {"fr": "Abuja", "en": "Abuja", "de": "Abuja", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "NG",
+      "coords": {"lat": 9.06, "lon": 7.49},
+      "status": "draft"
+    },
+    {
+      "id": "ndjamena",
+      "name": {"fr": "N'Djaména", "en": "N'Djamena", "de": "N'Djamena", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "TD",
+      "coords": {"lat": 12.11, "lon": 15.04},
+      "status": "draft"
+    },
+    {
+      "id": "abidjan",
+      "name": {"fr": "Abidjan", "en": "Abidjan", "de": "Abidjan", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "CI",
+      "coords": {"lat": 5.36, "lon": -4.01},
+      "status": "draft"
+    },
+    {
+      "id": "goma",
+      "name": {"fr": "Goma", "en": "Goma", "de": "Goma", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "CD",
+      "coords": {"lat": -1.68, "lon": 29.23},
+      "status": "draft"
+    },
+    {
+      "id": "el-fasher",
+      "name": {"fr": "El Fasher", "en": "El Fasher", "de": "al-Faschir", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "SD",
+      "coords": {"lat": 13.63, "lon": 25.35},
+      "status": "draft"
+    },
+    {
+      "id": "kidal",
+      "name": {"fr": "Kidal", "en": "Kidal", "de": "Kidal", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "ML",
+      "coords": {"lat": 18.44, "lon": 1.41},
+      "status": "draft"
     }
   ]
 }

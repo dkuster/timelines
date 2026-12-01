@@ -8990,6 +8990,172 @@
       "type": "international",
       "founded": {"date": "1945-03-22"},
       "status": "draft"
+    },
+    {
+      "id": "aes",
+      "name": {
+        "fr": "Alliance des États du Sahel",
+        "en": "Alliance of Sahel States",
+        "de": "Allianz der Sahelstaaten",
+        "draft": ["en", "de"]
+      },
+      "type": "international",
+      "status": "draft"
+    },
+    {
+      "id": "ecowas",
+      "name": {
+        "fr": "Communauté économique des États de l'Afrique de l'Ouest (CEDEAO)",
+        "en": "Economic Community of West African States (ECOWAS)",
+        "de": "Westafrikanische Wirtschaftsgemeinschaft (ECOWAS)",
+        "draft": ["en", "de"]
+      },
+      "type": "international",
+      "status": "draft"
+    },
+    {
+      "id": "pastef",
+      "name": {
+        "fr": "Pastef (Patriotes africains du Sénégal pour le travail, l'éthique et la fraternité)",
+        "en": "Pastef",
+        "de": "Pastef",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "democratic-alliance",
+      "name": {
+        "fr": "Alliance démocratique",
+        "en": "Democratic Alliance",
+        "de": "Democratic Alliance",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "mk-party",
+      "name": {
+        "fr": "Parti uMkhonto weSizwe (MK)",
+        "en": "uMkhonto weSizwe Party (MK)",
+        "de": "uMkhonto-weSizwe-Partei (MK)",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "podemos-mozambique",
+      "name": {
+        "fr": "Podemos (Mozambique)",
+        "en": "Podemos (Mozambique)",
+        "de": "Podemos (Mosambik)",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "m23",
+      "name": {
+        "fr": "Mouvement du 23 mars (M23)",
+        "en": "March 23 Movement (M23)",
+        "de": "Bewegung 23. März (M23)",
+        "draft": ["en", "de"]
+      },
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "jnim",
+      "name": {
+        "fr": "Groupe de soutien à l'islam et aux musulmans (JNIM)",
+        "en": "Jama'at Nusrat al-Islam wal-Muslimin (JNIM)",
+        "de": "Gruppe zur Unterstützung des Islam und der Muslime (JNIM)",
+        "draft": ["en", "de"]
+      },
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "azawad-liberation-front",
+      "name": {
+        "fr": "Front de libération de l'Azawad (FLA)",
+        "en": "Azawad Liberation Front (FLA)",
+        "de": "Befreiungsfront des Azawad (FLA)",
+        "draft": ["en", "de"]
+      },
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "africa-corps",
+      "name": {
+        "fr": "Africa Corps (Russie)",
+        "en": "Africa Corps (Russia)",
+        "de": "Afrikakorps (Russland)",
+        "draft": ["en", "de"]
+      },
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "rapid-support-forces",
+      "name": {
+        "fr": "Forces de soutien rapide (FSR)",
+        "en": "Rapid Support Forces (RSF)",
+        "de": "Rapid Support Forces (RSF)",
+        "draft": ["en", "de"]
+      },
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "capsat",
+      "name": {
+        "fr": "CAPSAT (Corps d'administration des personnels et des services de l'armée de terre)",
+        "en": "CAPSAT",
+        "de": "CAPSAT",
+        "draft": ["en", "de"]
+      },
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "genz-212",
+      "name": {"fr": "GenZ 212", "en": "GenZ 212", "de": "GenZ 212", "draft": ["en", "de"]},
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "ccm",
+      "name": {
+        "fr": "Chama Cha Mapinduzi (CCM)",
+        "en": "Chama Cha Mapinduzi (CCM)",
+        "de": "Chama Cha Mapinduzi (CCM)",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "chadema",
+      "name": {"fr": "Chadema", "en": "Chadema", "de": "Chadema", "draft": ["en", "de"]},
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "national-unity-platform",
+      "name": {
+        "fr": "Plateforme d'unité nationale (NUP)",
+        "en": "National Unity Platform (NUP)",
+        "de": "National Unity Platform (NUP)",
+        "draft": ["en", "de"]
+      },
+      "type": "party",
+      "status": "draft"
     }
   ]
 }

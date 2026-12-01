@@ -15283,6 +15283,141 @@
         "draft": ["en", "de"]
       },
       "status": "draft"
+    },
+    {
+      "id": "william-ruto",
+      "name": {"fr": "William Ruto", "en": "William Ruto", "de": "William Ruto", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "bassirou-diomaye-faye",
+      "name": {
+        "fr": "Bassirou Diomaye Faye",
+        "en": "Bassirou Diomaye Faye",
+        "de": "Bassirou Diomaye Faye",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "ousmane-sonko",
+      "name": {"fr": "Ousmane Sonko", "en": "Ousmane Sonko", "de": "Ousmane Sonko", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "macky-sall",
+      "name": {"fr": "Macky Sall", "en": "Macky Sall", "de": "Macky Sall", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "cyril-ramaphosa",
+      "name": {
+        "fr": "Cyril Ramaphosa",
+        "en": "Cyril Ramaphosa",
+        "de": "Cyril Ramaphosa",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "jacob-zuma",
+      "name": {"fr": "Jacob Zuma", "en": "Jacob Zuma", "de": "Jacob Zuma", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "bola-tinubu",
+      "name": {"fr": "Bola Tinubu", "en": "Bola Tinubu", "de": "Bola Tinubu", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "venancio-mondlane",
+      "name": {
+        "fr": "Venâncio Mondlane",
+        "en": "Venâncio Mondlane",
+        "de": "Venâncio Mondlane",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "faure-gnassingbe",
+      "name": {
+        "fr": "Faure Gnassingbé",
+        "en": "Faure Gnassingbé",
+        "de": "Faure Gnassingbé",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "andry-rajoelina",
+      "name": {
+        "fr": "Andry Rajoelina",
+        "en": "Andry Rajoelina",
+        "de": "Andry Rajoelina",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "michael-randrianirina",
+      "name": {
+        "fr": "Michael Randrianirina",
+        "en": "Michael Randrianirina",
+        "de": "Michael Randrianirina",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "samia-suluhu-hassan",
+      "name": {
+        "fr": "Samia Suluhu Hassan",
+        "en": "Samia Suluhu Hassan",
+        "de": "Samia Suluhu Hassan",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "tundu-lissu",
+      "name": {"fr": "Tundu Lissu", "en": "Tundu Lissu", "de": "Tundu Lissu", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "umaro-sissoco-embalo",
+      "name": {
+        "fr": "Umaro Sissoco Embaló",
+        "en": "Umaro Sissoco Embaló",
+        "de": "Umaro Sissoco Embaló",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "patrice-talon",
+      "name": {"fr": "Patrice Talon", "en": "Patrice Talon", "de": "Patrice Talon", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "yoweri-museveni",
+      "name": {
+        "fr": "Yoweri Museveni",
+        "en": "Yoweri Museveni",
+        "de": "Yoweri Museveni",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "bobi-wine",
+      "name": {"fr": "Bobi Wine", "en": "Bobi Wine", "de": "Bobi Wine", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "sadio-camara",
+      "name": {"fr": "Sadio Camara", "en": "Sadio Camara", "de": "Sadio Camara", "draft": ["en", "de"]},
+      "status": "draft"
     }
   ]
 }
