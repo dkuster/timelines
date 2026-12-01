@@ -190,7 +190,7 @@ Panneau montant depuis le bas qui liste les racines et leurs sous-timelines, en 
 
 ### 9.3 Défilement automatique
 
-Le temps avance du plus ancien au plus récent : la vue monte, les évènements défilent sous la loupe. Trois vitesses, réglées par un appui long sur ▶ : 1, 3 ou 10 ans par seconde à la plage courante. Le défilement s'arrête au dernier évènement, au toucher de l'écran et à l'ouverture d'un panneau. L'écran reste allumé pendant le défilement (Wake Lock, quand le navigateur le permet).
+Le temps avance du plus ancien au plus récent : la vue monte, les évènements de la principale passent un par un sous la loupe. Entre deux évènements, la vue accélère puis freine à l'approche ; arrivée sur un évènement, elle s'arrête le temps de le lire, durée proportionnelle au nombre de mots du titre et du résumé (0,8 s + mots × cadence de lecture, entre 1,5 et 20 s, 80 mots au plus comptés). Les évènements que le zoom regroupe sous la loupe sont présentés chacun à leur tour, dans l'ordre chronologique. Trois vitesses, réglées par un appui long sur ▶ : lecture à 180, 260 ou 380 mots par minute, et 3, 8 ou 20 ans par seconde entre les évènements pour une plage de 10 ans (proportionnel au zoom). Le défilement s'arrête après le dernier évènement, au toucher de l'écran et à l'ouverture d'un panneau. L'écran reste allumé pendant le défilement (Wake Lock, quand le navigateur le permet).
 
 ### 9.4 Filtres
 
@@ -281,7 +281,7 @@ Livrée dans `viewer/mobile.html`, avec `manifest.webmanifest`, `sw.js`, `icons/
 
 - **Reset** : la loupe est placée sur le dernier évènement de la principale, avec une plage de 10 ans centrée sur lui. La moitié haute montre donc l'avenir (zone grisée), ce qui est inévitable puisque la loupe est fixe au centre.
 - **Monde** : choisir une racine qui a des sous-timelines (Monde) affiche aussi le contenu de ses sous-timelines, chacune dans sa couleur.
-- **Vitesses du défilement automatique** : 1, 3 ou 10 ans par seconde pour une plage de 10 ans, proportionnelles au zoom.
+- **Vitesses du défilement automatique** : 1, 3 ou 10 ans par seconde pour une plage de 10 ans, proportionnelles au zoom. Remplacé le 1er décembre 2026 par un défilement d'évènement en évènement avec arrêt de lecture (§ 9.3).
 - **Notes** : non affichées (réponse au § 14) ; le repère « note » du § 4.4 est donc absent.
 - **Code commun** : pas encore extrait dans `viewer/common.js` (§ 12) ; les fonctions partagées sont recopiées depuis `desktop.html` (ex-`index.html`) ; les traductions de l'interface sont communes dans `viewer/i18n.js`.
 - **Médias locaux** : lus dans `../media/` en local et dans `media/` une fois publiés.

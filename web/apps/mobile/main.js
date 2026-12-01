@@ -21,7 +21,8 @@ const MIN_T = 1770, MIN_SPAN = 2/12, MAX_SPAN = 250;
 const ZOOM_LEVELS = [2/12, 6/12, 1, 2, 5, 10, 20, 50, 100, 250]; // paliers des boutons + et − (ans), de MIN_SPAN à MAX_SPAN
 const TOL = 40;            // tolérance de la loupe (px)
 const MERGE = 6;           // fusion des points proches (px)
-const SPEEDS = [1, 3, 10]; // ans par seconde pour une plage de 10 ans
+const GAP_SPEEDS = [3, 8, 20];   // défilement automatique : ans par seconde entre les évènements, pour une plage de 10 ans
+const READ_WPM = [180, 260, 380]; // défilement automatique : vitesse de lecture sous la loupe (mots par minute)
 const MAX_T = NOW + 0.5;
 const SANS = getComputedStyle(document.documentElement).getPropertyValue("--sans") || "system-ui,sans-serif";
 const $ = id => document.getElementById(id);
@@ -1028,25 +1029,70 @@ function rotate(dir){
 }
 
 // ---------------------------------------------------------------- défilement automatique
-let wakeLock = null;
-function playEnd(){ const l = mainLane(); return l?.last ? l.last._tp : NOW; }
+// Le défilement va d'évènement en évènement de la principale : rapide dans le vide, freinage à l'approche,
+// arrêt sous la loupe le temps de lire (proportionnel au nombre de mots). Les évènements que le zoom
+// regroupe sous la loupe sont présentés un par un, dans l'ordre chronologique.
+const READ_BASE = 800, READ_MIN = 1500, READ_MAX = 20000, READ_WORDS_CAP = 80; // ms, ms, ms, mots
+const APPROACH_V = 50, APPROACH_K = 4, ACCEL_S = 0.5; // px/s à l'arrivée, freinage (1/s), montée en vitesse (s)
+let wakeLock = null, PLAY = null; // {lane, target, phase:"move"|"read", v, until}
+function wordCount(s){ return s ? (s.match(/[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu) || []).length : 0; }
+/** durée de lecture d'un évènement sous la loupe : titre + résumé (le résumé seulement si la loupe l'affiche) */
+function readMs(n){
+  let w = wordCount(txt(n.title));
+  if (S.loupe && n.summary) w += wordCount(txt(n.summary));
+  w = Math.min(w, READ_WORDS_CAP);
+  return Math.max(READ_MIN, Math.min(READ_MAX, READ_BASE + w * 60000 / READ_WPM[S.speed]));
+}
+/** évènement suivant `after` dans l'ordre de la principale (filtres respectés), sinon le premier après la date courante */
+function playNext(lane, after){
+  const evs = lane.evs.filter(e => !hidden(e.n)).map(e => e.n);
+  if (after){ const i = evs.indexOf(after); if (i >= 0) return evs[i + 1] || null; }
+  const eps = S.span / H * 0.5; // un demi-pixel
+  return evs.find(n => n._tp > S.tc + eps) || null;
+}
 function startPlay(){
   if (S.playing) return;
-  S.playing = true; S.sec = null; S.pick = null; setPlayIcon(); userMoved(); clearJump(); AUTO.band = "";
+  const lane = mainLane(); if (!lane) return;
+  const t = S.loupe ? loupeTarget() : null;
+  const first = playNext(lane, t && t.main ? t.n : null);
+  if (!first) return;
+  S.playing = true; S.sec = null; S.pick = first.id; setPlayIcon(); userMoved(); clearJump(); AUTO.band = "";
+  PLAY = {lane:lane.id, target:first, phase:"move", v:APPROACH_V, until:0};
   try { navigator.wakeLock?.request("screen").then(l => wakeLock = l).catch(() => {}); } catch(_){}
   let last = performance.now();
   anim("play", now => {
-    if (!S.playing) return false;
-    const dt = Math.min(60, now - last); last = now;
-    S.tc += SPEEDS[S.speed] * (S.span / 10) * dt / 1000;
-    const end = playEnd();
-    if (S.tc >= end){ S.tc = end; stopPlay(); return false; }
+    if (!S.playing || !PLAY) return false;
+    const dt = Math.min(60, now - last) / 1000; last = now;
+    const lane = mainLane();
+    if (!lane){ stopPlay(); return false; }
+    if (PLAY.lane !== lane.id || !PLAY.target || hidden(PLAY.target)){ // principale ou filtres changés : on repart de la date courante
+      PLAY.lane = lane.id; PLAY.target = playNext(lane, null); PLAY.phase = "move"; PLAY.v = APPROACH_V;
+      if (!PLAY.target){ stopPlay(); return false; }
+    }
+    const n = PLAY.target;
+    if (PLAY.phase === "read"){
+      S.tc = n._tp; S.pick = n.id; S.sec = null;   // l'évènement reste sous la loupe, même si l'on zoome
+      if (now < PLAY.until) return true;
+      const next = playNext(lane, n);
+      if (!next){ stopPlay(); return false; }
+      PLAY.target = next; PLAY.phase = "move"; PLAY.v = APPROACH_V; S.pick = next.id;
+      return true;
+    }
+    // trajet : accélération jusqu'à la vitesse de croisière, freinage proportionnel à la distance restante
+    const pxPerYear = H / S.span, r = (n._tp - S.tc) * pxPerYear;
+    const vmax = GAP_SPEEDS[S.speed] * H / 10;
+    PLAY.v = Math.max(APPROACH_V, Math.min(vmax, PLAY.v + vmax * dt / ACCEL_S, APPROACH_V + r * APPROACH_K));
+    const step = PLAY.v * dt;
+    if (step >= r){
+      S.tc = n._tp; S.pick = n.id; S.sec = null;
+      PLAY.phase = "read"; PLAY.until = now + readMs(n);
+    } else S.tc += step / pxPerYear;
     return true;
   });
 }
 function stopPlay(){
   if (!S.playing) return;
-  S.playing = false; stopAnim("play"); setPlayIcon();
+  S.playing = false; PLAY = null; stopAnim("play"); setPlayIcon();
   try { wakeLock?.release(); } catch(_){} wakeLock = null;
   setTimeout(magnet, 0);
 }
