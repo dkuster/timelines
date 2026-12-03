@@ -1,0 +1,913 @@
+{
+  "$schema": "../../schema/nodes.schema.json",
+  "collection": "nodes",
+  "version": 1,
+  "items": [
+    {
+      "id": "ottoman-empire",
+      "title": {
+        "orig": "tr",
+        "tr": "Osmanlı İmparatorluğu",
+        "fr": "Empire ottoman",
+        "en": "Ottoman Empire",
+        "de": "Osmanisches Reich",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Sublime Porte", "Empire turc"],
+      "type": "era",
+      "start": {"date": "1789"},
+      "end": {"date": "1922-11-01"},
+      "summary": {
+        "fr": "L'Empire ottoman de 1789 à l'abolition du sultanat : réformes par en haut, sécessions nationales dans les Balkans, dépendance financière envers l'Europe, révolution jeune-turque, génocide des Arméniens et dépeçage de 1918-1922.",
+        "en": "The Ottoman Empire from 1789 to the abolition of the sultanate: reform from above, national secessions in the Balkans, financial dependence on Europe, the Young Turk Revolution, the Armenian genocide and the carve-up of 1918-1922.",
+        "de": "Das Osmanische Reich von 1789 bis zur Abschaffung des Sultanats: Reformen von oben, nationale Abspaltungen auf dem Balkan, finanzielle Abhängigkeit von Europa, jungtürkische Revolution, Völkermord an den Armeniern und Aufteilung 1918-1922.",
+        "draft": ["en", "de"]
+      },
+      "parents": [],
+      "status": "draft",
+      "view": {
+        "color": "#0f766e",
+        "label": {
+          "fr": "Empire ottoman",
+          "en": "Ottoman Empire",
+          "de": "Osmanisches Reich",
+          "draft": ["en", "de"]
+        },
+        "default_depth": 1
+      }
+    },
+    {
+      "id": "1789-selim-iii-to-mahmud-ii",
+      "title": {
+        "fr": "De Sélim III à Mahmoud II : réformes militaires et premières sécessions",
+        "en": "From Selim III to Mahmud II: military reform and the first secessions",
+        "de": "Von Selim III. bis Mahmud II.: Militärreformen und erste Abspaltungen",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1789"},
+      "end": {"date": "1839-11-03"},
+      "summary": {
+        "fr": "Les sultans tentent de moderniser l'armée face aux puissances européennes, au prix de révoltes des janissaires ; Serbes et Grecs se soulèvent, et Méhémet Ali fait de l'Égypte une puissance rivale.",
+        "en": "The sultans try to modernise the army in the face of the European powers, at the cost of janissary revolts; Serbs and Greeks rise up, and Muhammad Ali turns Egypt into a rival power.",
+        "de": "Die Sultane versuchen, das Heer gegenüber den europäischen Mächten zu modernisieren, um den Preis von Janitscharenaufständen; Serben und Griechen erheben sich, Muhammad Ali macht Ägypten zur rivalisierenden Macht.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "ottoman-empire", "order": 0}],
+      "persons": ["selim-iii", "mahmud-ii", "muhammad-ali"],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1876-hamidian-autocracy",
+      "title": {
+        "fr": "Constitution avortée et autocratie hamidienne",
+        "en": "Aborted constitution and Hamidian autocracy",
+        "de": "Gescheiterte Verfassung und hamidische Autokratie",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1876-12-23"},
+      "end": {"date": "1908-07-23"},
+      "summary": {
+        "fr": "Abdülhamid II suspend la constitution et gouverne seul ; l'empire perd l'essentiel des Balkans en 1878, passe sous la tutelle de ses créanciers européens et massacre les Arméniens en 1894-1896.",
+        "en": "Abdul Hamid II suspends the constitution and rules alone; the empire loses most of the Balkans in 1878, falls under the tutelage of its European creditors and massacres the Armenians in 1894-1896.",
+        "de": "Abdülhamid II. setzt die Verfassung aus und regiert allein; das Reich verliert 1878 den größten Teil des Balkans, gerät unter die Vormundschaft seiner europäischen Gläubiger und lässt 1894-1896 die Armenier massakrieren.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "ottoman-empire", "order": 2}],
+      "persons": ["abdulhamid-ii"],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1908-young-turk-era",
+      "title": {
+        "fr": "Révolution jeune-turque et seconde ère constitutionnelle",
+        "en": "Young Turk Revolution and the Second Constitutional Era",
+        "de": "Jungtürkische Revolution und Zweite Konstitutionelle Ära",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1908-07-23"},
+      "end": {"date": "1914-10-29"},
+      "summary": {
+        "fr": "La révolution de 1908 rouvre le parlement et libère une vague de grèves ; les guerres de Libye et des Balkans font perdre presque toute l'Europe ottomane, et le Comité Union et Progrès instaure sa dictature en 1913.",
+        "en": "The 1908 revolution reopens parliament and unleashes a strike wave; the Libyan and Balkan wars cost almost all of Ottoman Europe, and the Committee of Union and Progress sets up its dictatorship in 1913.",
+        "de": "Die Revolution von 1908 öffnet das Parlament wieder und löst eine Streikwelle aus; der Libyen- und die Balkankriege kosten fast das gesamte osmanische Europa, und das Komitee für Einheit und Fortschritt errichtet 1913 seine Diktatur.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "ottoman-empire", "order": 3}],
+      "places": ["istanbul", "thessaloniki"],
+      "organizations": ["committee-of-union-and-progress"],
+      "status": "draft"
+    },
+    {
+      "id": "1918-occupation-and-partition",
+      "title": {
+        "fr": "Occupation, dépeçage et fin du sultanat",
+        "en": "Occupation, partition and the end of the sultanate",
+        "de": "Besatzung, Aufteilung und Ende des Sultanats",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1918-10-30"},
+      "end": {"date": "1922-11-01"},
+      "summary": {
+        "fr": "Après l'armistice de Moudros, les Alliés occupent Istanbul et se partagent les provinces arabes ; le traité de Sèvres prévoit le dépeçage de l'Anatolie, que le mouvement national d'Ankara fait échouer avant d'abolir le sultanat.",
+        "en": "After the Armistice of Mudros the Allies occupy Istanbul and share out the Arab provinces; the Treaty of Sèvres plans the carve-up of Anatolia, which the Ankara national movement defeats before abolishing the sultanate.",
+        "de": "Nach dem Waffenstillstand von Mudros besetzen die Alliierten Istanbul und teilen die arabischen Provinzen unter sich auf; der Vertrag von Sèvres sieht die Zerstückelung Anatoliens vor, die die Nationalbewegung in Ankara vereitelt, bevor sie das Sultanat abschafft.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "ottoman-empire", "order": 5}],
+      "places": ["istanbul", "ankara"],
+      "status": "draft"
+    },
+    {
+      "id": "ottoman-empire-subject-peoples",
+      "title": {
+        "fr": "Peuples soumis et démembrement de l'empire",
+        "en": "Subject peoples and the dismemberment of the empire",
+        "de": "Unterworfene Völker und Zerfall des Reiches",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1789"},
+      "end": {"date": "1922-11-01"},
+      "summary": {
+        "fr": "Ligne transversale : soulèvements nationaux des Balkans, rivalités des puissances autour de la « question d'Orient », massacres et génocide des Arméniens, révolte arabe et partage des provinces.",
+        "en": "Cross-cutting line: national uprisings in the Balkans, great-power rivalry over the \"Eastern Question\", the massacres and genocide of the Armenians, the Arab revolt and the sharing out of the provinces.",
+        "de": "Querschnittslinie: nationale Aufstände auf dem Balkan, Rivalität der Mächte um die „Orientalische Frage“, Massaker und Völkermord an den Armeniern, arabischer Aufstand und Aufteilung der Provinzen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "ottoman-empire", "order": 20}],
+      "status": "draft",
+      "view": {
+        "color": "#7c3aed",
+        "label": {
+          "fr": "Peuples soumis",
+          "en": "Subject peoples",
+          "de": "Unterworfene Völker",
+          "draft": ["en", "de"]
+        },
+        "default_depth": 1
+      }
+    },
+    {
+      "id": "1804-first-serbian-uprising",
+      "title": {
+        "orig": "sr",
+        "sr": "Први српски устанак",
+        "fr": "Premier soulèvement serbe",
+        "en": "First Serbian Uprising",
+        "de": "Erster Serbischer Aufstand",
+        "draft": ["en", "de"]
+      },
+      "type": "insurrection",
+      "start": {"date": "1804-02-14", "original": "1804-02-02", "calendar": "julian"},
+      "end": {"date": "1813"},
+      "summary": {
+        "fr": "Réunis à Orašac, des notables serbes se soulèvent contre les janissaires de Belgrade ; la révolte devient une guerre de libération, s'appuie sur la Russie et tient Belgrade jusqu'à son écrasement en 1813.",
+        "en": "Meeting at Orašac, Serbian notables rise against the janissaries of Belgrade; the revolt becomes a war of liberation, relies on Russia and holds Belgrade until it is crushed in 1813.",
+        "de": "In Orašac versammelt, erheben sich serbische Notabeln gegen die Janitscharen von Belgrad; der Aufstand wird zum Befreiungskrieg, stützt sich auf Russland und hält Belgrad bis zu seiner Niederschlagung 1813.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "ottoman-empire-subject-peoples"}, {"id": "1789-selim-iii-to-mahmud-ii"}],
+      "places": ["orasac"],
+      "sources": [{"ref": "wp-en-orasac"}],
+      "status": "draft"
+    },
+    {
+      "id": "1827-battle-of-navarino",
+      "title": {
+        "fr": "Bataille de Navarin",
+        "en": "Battle of Navarino",
+        "de": "Schlacht von Navarino",
+        "draft": ["en", "de"]
+      },
+      "type": "battle",
+      "start": {"date": "1827-10-20"},
+      "summary": {
+        "fr": "Les flottes britannique, française et russe détruisent la flotte ottomano-égyptienne dans la baie de Navarin : l'intervention des puissances assure l'indépendance grecque.",
+        "en": "The British, French and Russian fleets destroy the Ottoman-Egyptian fleet in Navarino Bay: the powers' intervention secures Greek independence.",
+        "de": "Die britische, französische und russische Flotte vernichten die osmanisch-ägyptische Flotte in der Bucht von Navarino: Das Eingreifen der Mächte sichert die griechische Unabhängigkeit.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "ottoman-empire-subject-peoples"},
+        {"id": "1789-selim-iii-to-mahmud-ii"},
+        {"id": "1821-greek-war-of-independence"}
+      ],
+      "places": ["navarino-bay"],
+      "sources": [{"ref": "wp-en-battle-of-navarino"}],
+      "status": "draft"
+    },
+    {
+      "id": "1831-egyptian-ottoman-war",
+      "title": {
+        "fr": "Première guerre égypto-ottomane",
+        "en": "Egyptian-Ottoman War (1831-1833)",
+        "de": "Erster Ägyptisch-Osmanischer Krieg",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "1831-10-10"},
+      "end": {"date": "1833-04-08"},
+      "summary": {
+        "fr": "Méhémet Ali envoie son fils Ibrahim conquérir la Syrie ; vainqueur à Konya, il menace Istanbul, et le sultan doit appeler la Russie à l'aide puis céder la Syrie au pacha d'Égypte.",
+        "en": "Muhammad Ali sends his son Ibrahim to conquer Syria; victorious at Konya, he threatens Istanbul, and the sultan has to call on Russia for help and then cede Syria to the pasha of Egypt.",
+        "de": "Muhammad Ali schickt seinen Sohn Ibrahim zur Eroberung Syriens; nach seinem Sieg bei Konya bedroht er Istanbul, und der Sultan muss Russland zu Hilfe rufen und Syrien dem Pascha von Ägypten abtreten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "ottoman-empire-subject-peoples"},
+        {"id": "1789-selim-iii-to-mahmud-ii"},
+        {"id": "middle-east-states-and-wars"}
+      ],
+      "persons": ["muhammad-ali", "mahmud-ii"],
+      "places": ["konya"],
+      "sources": [{"ref": "wp-en-egyptian-ottoman-war-1831"}],
+      "status": "draft"
+    },
+    {
+      "id": "1875-ottoman-default",
+      "title": {
+        "orig": "tr",
+        "tr": "Ramazan Kararnamesi",
+        "fr": "Faillite de l'État ottoman",
+        "en": "Ottoman sovereign default",
+        "de": "Staatsbankrott des Osmanischen Reiches",
+        "draft": ["en", "de"]
+      },
+      "type": "monetary",
+      "start": {"date": "1875-10"},
+      "summary": {
+        "fr": "Incapable de servir une dette accumulée depuis la guerre de Crimée, la Porte suspend une partie de ses remboursements : la faillite ouvre la voie à la mise sous tutelle financière de l'empire en 1881.",
+        "en": "Unable to service debt piled up since the Crimean War, the Porte suspends part of its repayments: the default paves the way for the empire being placed under financial tutelage in 1881.",
+        "de": "Unfähig, die seit dem Krimkrieg angehäuften Schulden zu bedienen, setzt die Pforte einen Teil ihrer Zahlungen aus: Der Bankrott ebnet den Weg zur Finanzvormundschaft über das Reich 1881.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1839-tanzimat"}, {"id": "middle-east-economy-and-disasters"}],
+      "places": ["istanbul"],
+      "sources": [{"ref": "wp-en-ottoman-public-debt"}],
+      "status": "draft"
+    },
+    {
+      "id": "1876-april-uprising",
+      "title": {
+        "orig": "bg",
+        "bg": "Априлско въстание",
+        "fr": "Insurrection d'Avril",
+        "en": "April Uprising",
+        "de": "Aprilaufstand",
+        "draft": ["en", "de"]
+      },
+      "type": "insurrection",
+      "start": {"date": "1876-05-02", "original": "1876-04-20", "calendar": "julian"},
+      "end": {"date": "1876-06", "qualifier": "circa"},
+      "summary": {
+        "fr": "Partie de Koprivchtitsa, l'insurrection bulgare est noyée dans le sang par les troupes irrégulières ottomanes ; les massacres, comme celui de Batak, soulèvent l'opinion européenne et servent de prétexte à la guerre russe de 1877.",
+        "en": "Starting in Koprivshtitsa, the Bulgarian uprising is drowned in blood by Ottoman irregulars; the massacres, such as at Batak, rouse European opinion and serve as a pretext for Russia's 1877 war.",
+        "de": "Der in Koprivshtitsa begonnene bulgarische Aufstand wird von osmanischen Freischärlern im Blut erstickt; die Massaker, etwa in Batak, empören die europäische Öffentlichkeit und dienen Russland 1877 als Kriegsvorwand.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "ottoman-empire-subject-peoples"}, {"id": "1839-tanzimat"}],
+      "places": ["koprivshtitsa"],
+      "sources": [{"ref": "wp-en-april-uprising-of-1876"}, {"ref": "wp-en-koprivshtitsa"}],
+      "status": "draft"
+    },
+    {
+      "id": "1878-treaty-of-san-stefano",
+      "title": {
+        "fr": "Traité de San Stefano",
+        "en": "Treaty of San Stefano",
+        "de": "Vorfrieden von San Stefano",
+        "draft": ["en", "de"]
+      },
+      "type": "treaty",
+      "start": {"date": "1878-03-03"},
+      "summary": {
+        "fr": "Victorieuse, la Russie impose à la Porte une grande Bulgarie autonome sous son influence et l'indépendance de la Serbie, du Monténégro et de la Roumanie ; les autres puissances exigent aussitôt une révision.",
+        "en": "Victorious Russia imposes on the Porte a large autonomous Bulgaria under its influence and the independence of Serbia, Montenegro and Romania; the other powers immediately demand a revision.",
+        "de": "Das siegreiche Russland zwingt der Pforte ein großes autonomes Bulgarien unter seinem Einfluss sowie die Unabhängigkeit Serbiens, Montenegros und Rumäniens auf; die anderen Mächte fordern sofort eine Revision.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "ottoman-empire-subject-peoples"},
+        {"id": "1876-hamidian-autocracy"},
+        {"id": "1877-russo-turkish-war"}
+      ],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1878-congress-of-berlin",
+      "title": {
+        "fr": "Congrès de Berlin",
+        "en": "Congress of Berlin",
+        "de": "Berliner Kongress",
+        "draft": ["en", "de"]
+      },
+      "type": "conference",
+      "start": {"date": "1878-06-13"},
+      "end": {"date": "1878-07-13"},
+      "summary": {
+        "fr": "Sous l'arbitrage de Bismarck, les puissances révisent San Stefano : la Bulgarie est réduite et coupée en deux, l'Autriche-Hongrie occupe la Bosnie-Herzégovine, la Grande-Bretagne obtient Chypre ; l'empire perd l'essentiel de ses Balkans.",
+        "en": "With Bismarck as arbiter, the powers revise San Stefano: Bulgaria is reduced and split in two, Austria-Hungary occupies Bosnia-Herzegovina, Britain obtains Cyprus; the empire loses most of its Balkan lands.",
+        "de": "Unter Bismarcks Vermittlung revidieren die Mächte San Stefano: Bulgarien wird verkleinert und geteilt, Österreich-Ungarn besetzt Bosnien-Herzegowina, Großbritannien erhält Zypern; das Reich verliert den Großteil seiner Balkangebiete.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "ottoman-empire-subject-peoples"},
+        {"id": "1876-hamidian-autocracy"},
+        {"id": "world-states"}
+      ],
+      "places": ["berlin"],
+      "status": "draft"
+    },
+    {
+      "id": "1903-ilinden-uprising",
+      "title": {
+        "fr": "Insurrection d'Ilinden",
+        "en": "Ilinden Uprising",
+        "de": "Ilinden-Aufstand",
+        "draft": ["en", "de"]
+      },
+      "type": "insurrection",
+      "start": {"date": "1903-08-02", "original": "1903-07-20", "calendar": "julian"},
+      "summary": {
+        "fr": "L'Organisation révolutionnaire intérieure macédonienne soulève la Macédoine ottomane le jour de la Saint-Élie et proclame à Kruševo une éphémère république, écrasée au bout d'une dizaine de jours.",
+        "en": "The Internal Macedonian Revolutionary Organisation raises Ottoman Macedonia on St Elijah's Day and proclaims a short-lived republic in Kruševo, crushed after about ten days.",
+        "de": "Die Innere Makedonische Revolutionäre Organisation ruft am Eliastag den Aufstand im osmanischen Makedonien aus und proklamiert in Kruševo eine kurzlebige Republik, die nach etwa zehn Tagen niedergeschlagen wird.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "ottoman-empire-subject-peoples"}, {"id": "1876-hamidian-autocracy"}],
+      "places": ["krusevo"],
+      "sources": [{"ref": "wp-en-krusevo"}],
+      "status": "draft"
+    },
+    {
+      "id": "1909-31-march-incident",
+      "title": {
+        "orig": "tr",
+        "tr": "31 Mart Vakası",
+        "fr": "Incident du 31 mars",
+        "en": "31 March Incident",
+        "de": "Ereignis vom 31. März",
+        "draft": ["en", "de"]
+      },
+      "type": "mutiny",
+      "start": {"date": "1909-04-13"},
+      "end": {"date": "1909-04-24"},
+      "summary": {
+        "fr": "Soldats et religieux réactionnaires se soulèvent à Istanbul contre le Comité Union et Progrès ; l'« armée d'action » venue de Salonique écrase la mutinerie et dépose Abdülhamid II. Le nom suit le calendrier ottoman.",
+        "en": "Reactionary soldiers and clerics rise in Istanbul against the Committee of Union and Progress; the \"Action Army\" from Salonica crushes the mutiny and deposes Abdul Hamid II. The name follows the Ottoman calendar.",
+        "de": "Reaktionäre Soldaten und Geistliche erheben sich in Istanbul gegen das Komitee für Einheit und Fortschritt; die „Aktionsarmee“ aus Saloniki schlägt die Meuterei nieder und setzt Abdülhamid II. ab. Der Name folgt dem osmanischen Kalender.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1908-young-turk-era"}],
+      "persons": ["abdulhamid-ii"],
+      "places": ["istanbul", "thessaloniki"],
+      "organizations": ["committee-of-union-and-progress"],
+      "sources": [{"ref": "wp-en-adana-massacre"}],
+      "status": "draft"
+    },
+    {
+      "id": "1909-adana-massacre",
+      "title": {
+        "fr": "Massacre d'Adana",
+        "en": "Adana massacre",
+        "de": "Massaker von Adana",
+        "draft": ["en", "de"]
+      },
+      "type": "massacre",
+      "start": {"date": "1909-04"},
+      "summary": {
+        "fr": "Dans le sillage de la contre-révolution d'Istanbul, des foules musulmanes aidées par des soldats massacrent les Arméniens d'Adana et de Cilicie ; les estimations vont jusqu'à 20 000 à 30 000 morts.",
+        "en": "In the wake of the Istanbul counter-revolution, Muslim mobs helped by soldiers massacre the Armenians of Adana and Cilicia; estimates go up to 20,000 to 30,000 dead.",
+        "de": "Im Gefolge der Istanbuler Konterrevolution massakrieren muslimische Menschenmengen mit Hilfe von Soldaten die Armenier von Adana und Kilikien; die Schätzungen reichen bis zu 20.000 bis 30.000 Toten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "ottoman-empire-subject-peoples"},
+        {"id": "1908-young-turk-era"},
+        {"id": "middle-east-resistance-and-liberation"}
+      ],
+      "places": ["adana"],
+      "sources": [{"ref": "wp-en-adana-massacre"}],
+      "status": "draft"
+    },
+    {
+      "id": "1913-raid-on-the-sublime-porte",
+      "title": {
+        "orig": "tr",
+        "tr": "Bâb-ı Âli Baskını",
+        "fr": "Coup de la Sublime Porte",
+        "en": "Raid on the Sublime Porte",
+        "de": "Putsch an der Hohen Pforte",
+        "draft": ["en", "de"]
+      },
+      "type": "coup",
+      "start": {"date": "1913-01-23"},
+      "summary": {
+        "fr": "Enver et des officiers unionistes font irruption au conseil des ministres, tuent le ministre de la Guerre et renversent le gouvernement : le Comité Union et Progrès installe la dictature d'Enver, Talat et Djemal.",
+        "en": "Enver and Unionist officers burst into the cabinet meeting, kill the war minister and overthrow the government: the Committee of Union and Progress sets up the dictatorship of Enver, Talat and Djemal.",
+        "de": "Enver und unionistische Offiziere stürmen die Ministerratssitzung, töten den Kriegsminister und stürzen die Regierung: Das Komitee für Einheit und Fortschritt errichtet die Diktatur von Enver, Talat und Djemal.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1908-young-turk-era"}, {"id": "middle-east-states-and-wars"}],
+      "persons": ["enver-pasha"],
+      "places": ["istanbul"],
+      "organizations": ["committee-of-union-and-progress"],
+      "status": "draft"
+    },
+    {
+      "id": "1918-occupation-of-istanbul",
+      "title": {
+        "fr": "Occupation d'Istanbul",
+        "en": "Occupation of Istanbul",
+        "de": "Besetzung Istanbuls",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "1918-11-13"},
+      "end": {"date": "1923-10-04"},
+      "summary": {
+        "fr": "Une flotte alliée jette l'ancre devant Istanbul, que les troupes britanniques, françaises et italiennes occupent jusqu'en 1923 ; le sultan et son gouvernement deviennent les instruments des vainqueurs.",
+        "en": "An Allied fleet drops anchor off Istanbul, which British, French and Italian troops occupy until 1923; the sultan and his government become the tools of the victors.",
+        "de": "Eine alliierte Flotte ankert vor Istanbul, das britische, französische und italienische Truppen bis 1923 besetzen; der Sultan und seine Regierung werden zu Werkzeugen der Sieger.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1918-occupation-and-partition"}, {"id": "middle-east-imperialism"}],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1919-greek-landing-at-smyrna",
+      "title": {
+        "fr": "Débarquement grec à Smyrne",
+        "en": "Greek landing at Smyrna",
+        "de": "Griechische Landung in Smyrna",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "1919-05-15"},
+      "summary": {
+        "fr": "Avec l'accord des Alliés, l'armée grecque débarque à Smyrne et s'étend dans l'arrière-pays au milieu de violences contre les musulmans ; le choc donne son élan au mouvement national turc.",
+        "en": "With Allied consent the Greek army lands at Smyrna and spreads into the hinterland amid violence against Muslims; the shock gives impetus to the Turkish national movement.",
+        "de": "Mit Zustimmung der Alliierten landet die griechische Armee in Smyrna und dringt unter Gewalt gegen Muslime ins Hinterland vor; der Schock gibt der türkischen Nationalbewegung Auftrieb.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1918-occupation-and-partition"}],
+      "places": ["izmir"],
+      "status": "draft"
+    },
+    {
+      "id": "1922-abolition-of-the-sultanate",
+      "title": {
+        "fr": "Abolition du sultanat",
+        "en": "Abolition of the sultanate",
+        "de": "Abschaffung des Sultanats",
+        "draft": ["en", "de"]
+      },
+      "type": "law",
+      "start": {"date": "1922-11-01"},
+      "summary": {
+        "fr": "La Grande Assemblée nationale d'Ankara sépare le califat du sultanat et abolit ce dernier ; Mehmed VI quitte Istanbul à bord d'un navire britannique quelques jours plus tard. L'Empire ottoman a cessé d'exister.",
+        "en": "The Grand National Assembly in Ankara separates the caliphate from the sultanate and abolishes the latter; Mehmed VI leaves Istanbul aboard a British warship a few days later. The Ottoman Empire has ceased to exist.",
+        "de": "Die Große Nationalversammlung in Ankara trennt das Kalifat vom Sultanat und schafft dieses ab; Mehmed VI. verlässt Istanbul wenige Tage später an Bord eines britischen Kriegsschiffs. Das Osmanische Reich hat aufgehört zu existieren.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1918-occupation-and-partition"},
+        {"id": "1919-national-movement-and-war-of-independence"},
+        {"id": "middle-east-states-and-wars"}
+      ],
+      "persons": ["mustafa-kemal-ataturk"],
+      "places": ["ankara"],
+      "status": "draft"
+    },
+    {
+      "id": "1793-nizam-i-cedid",
+      "title": {
+        "orig": "tr",
+        "tr": "Nizâm-ı Cedîd",
+        "fr": "Nizam-ı Cedid, l'armée nouvelle de Sélim III",
+        "en": "Nizam-i Cedid, Selim III's New Order",
+        "de": "Nizam-ı Cedid, die Neue Ordnung Selims III.",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1793"},
+      "end": {"date": "1807-05-29"},
+      "summary": {
+        "fr": "Le sultan Sélim III crée une armée à l'européenne et de nouveaux impôts pour la financer ; une révolte des janissaires le renverse en 1807.",
+        "en": "Sultan Selim III creates a European-style army and new taxes to pay for it; a Janissary revolt overthrows him in 1807.",
+        "de": "Sultan Selim III. schafft ein Heer nach europäischem Vorbild und neue Steuern zu dessen Finanzierung; ein Janitscharenaufstand stürzt ihn 1807.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1789-selim-iii-to-mahmud-ii"}, {"id": "middle-east-states-and-wars"}],
+      "persons": ["selim-iii"],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1821-greek-war-of-independence",
+      "title": {
+        "fr": "Guerre d'indépendance grecque",
+        "en": "Greek War of Independence",
+        "de": "Griechischer Unabhängigkeitskrieg",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "1821-03"},
+      "end": {"date": "1829-09-14"},
+      "summary": {
+        "fr": "Soulèvement des Grecs contre l'Empire ottoman ; l'intervention britannique, française et russe (Navarin, 1827) impose l'indépendance d'un petit royaume grec et ouvre le démembrement de l'empire.",
+        "en": "Greek uprising against the Ottoman Empire; British, French and Russian intervention (Navarino, 1827) imposes the independence of a small Greek kingdom and opens the dismemberment of the empire.",
+        "de": "Aufstand der Griechen gegen das Osmanische Reich; das Eingreifen Großbritanniens, Frankreichs und Russlands (Navarino, 1827) erzwingt die Unabhängigkeit eines kleinen griechischen Königreichs und leitet die Zerstückelung des Reiches ein.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "ottoman-empire-subject-peoples"},
+        {"id": "middle-east-states-and-wars"},
+        {"id": "middle-east-resistance-and-liberation"},
+        {"id": "1789-selim-iii-to-mahmud-ii"}
+      ],
+      "persons": ["mahmud-ii"],
+      "status": "draft"
+    },
+    {
+      "id": "1826-auspicious-incident",
+      "title": {
+        "orig": "tr",
+        "tr": "Vaka-i Hayriye",
+        "fr": "Abolition des janissaires",
+        "en": "Abolition of the Janissaries",
+        "de": "Auflösung der Janitscharen",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Événement bienheureux"],
+      "type": "massacre",
+      "start": {"date": "1826-06-15"},
+      "summary": {
+        "fr": "Mahmoud II fait massacrer les janissaires révoltés à Istanbul et dissout leur corps, levant le principal obstacle à la centralisation militaire et administrative de l'empire.",
+        "en": "Mahmud II has the rebellious Janissaries massacred in Istanbul and dissolves their corps, removing the main obstacle to the military and administrative centralisation of the empire.",
+        "de": "Mahmud II. lässt die aufständischen Janitscharen in Istanbul niedermetzeln und löst ihr Korps auf; damit fällt das Haupthindernis für die militärische und administrative Zentralisierung des Reiches.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1789-selim-iii-to-mahmud-ii"}, {"id": "middle-east-states-and-wars"}],
+      "persons": ["mahmud-ii"],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1838-treaty-of-balta-liman",
+      "title": {
+        "fr": "Traité de Balta Liman",
+        "en": "Treaty of Balta Liman",
+        "de": "Vertrag von Balta Liman",
+        "draft": ["en", "de"]
+      },
+      "type": "treaty",
+      "start": {"date": "1838-08-16"},
+      "summary": {
+        "fr": "Traité commercial anglo-ottoman qui abolit les monopoles d'État et fixe de très faibles droits de douane : il ouvre l'empire aux produits industriels britanniques et ruine une partie de l'artisanat local.",
+        "en": "Anglo-Ottoman commercial treaty abolishing state monopolies and setting very low customs duties: it opens the empire to British manufactures and ruins part of local handicrafts.",
+        "de": "Britisch-osmanischer Handelsvertrag, der staatliche Monopole abschafft und sehr niedrige Zölle festlegt: Er öffnet das Reich britischen Industriewaren und ruiniert einen Teil des einheimischen Handwerks.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1789-selim-iii-to-mahmud-ii"},
+        {"id": "middle-east-economy-and-disasters"},
+        {"id": "middle-east-imperialism"},
+        {"id": "united-kingdom-empire"}
+      ],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1839-tanzimat",
+      "title": {
+        "orig": "tr",
+        "tr": "Tanzimat",
+        "fr": "Tanzimat",
+        "en": "Tanzimat",
+        "de": "Tanzimat",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1839-11-03"},
+      "end": {"date": "1876-12-23"},
+      "summary": {
+        "fr": "Ère de réformes ouverte par l'édit de Gülhane : égalité juridique des sujets, conscription, cadastre et codes inspirés de l'Europe, sous la pression des puissances et des créanciers.",
+        "en": "Era of reforms opened by the Edict of Gülhane: legal equality of subjects, conscription, land registry and European-inspired codes, under pressure from the powers and creditors.",
+        "de": "Durch das Edikt von Gülhane eröffnete Reformära: rechtliche Gleichheit der Untertanen, Wehrpflicht, Kataster und europäisch inspirierte Gesetzbücher, unter dem Druck der Mächte und Gläubiger.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "ottoman-empire", "order": 1}, {"id": "middle-east-states-and-wars"}],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1876-ottoman-constitution",
+      "title": {
+        "orig": "tr",
+        "tr": "Kânûn-ı Esâsî",
+        "fr": "Première Constitution ottomane",
+        "en": "First Ottoman Constitution",
+        "de": "Erste osmanische Verfassung",
+        "draft": ["en", "de"]
+      },
+      "type": "law",
+      "start": {"date": "1876-12-23"},
+      "end": {"date": "1878-02-14"},
+      "summary": {
+        "fr": "Les réformateurs imposent une constitution et un parlement ; dès 1878, Abdülhamid II suspend le parlement, dont le rétablissement deviendra le mot d'ordre des Jeunes-Turcs.",
+        "en": "The reformers impose a constitution and a parliament; in 1878 Abdul Hamid II suspends parliament, whose restoration becomes the Young Turks' watchword.",
+        "de": "Die Reformer setzen eine Verfassung und ein Parlament durch; 1878 setzt Abdülhamid II. das Parlament aus, dessen Wiederherstellung zur Losung der Jungtürken wird.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1876-hamidian-autocracy"}, {"id": "middle-east-states-and-wars"}],
+      "persons": ["abdulhamid-ii"],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1881-ottoman-public-debt-administration",
+      "title": {
+        "fr": "Administration de la dette publique ottomane",
+        "en": "Ottoman Public Debt Administration",
+        "de": "Osmanische Staatsschuldenverwaltung",
+        "draft": ["en", "de"]
+      },
+      "type": "monetary",
+      "start": {"date": "1881-12-20"},
+      "summary": {
+        "fr": "Après la banqueroute de 1875, le décret de Mouharrem confie à un conseil de créanciers européens la perception de plusieurs impôts : l'empire passe sous tutelle financière.",
+        "en": "After the bankruptcy of 1875, the Decree of Muharrem hands over the collection of several taxes to a council of European creditors: the empire comes under financial control.",
+        "de": "Nach dem Staatsbankrott von 1875 überträgt das Muharrem-Dekret die Erhebung mehrerer Steuern einem Rat europäischer Gläubiger: Das Reich gerät unter Finanzaufsicht.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1876-hamidian-autocracy"},
+        {"id": "middle-east-economy-and-disasters"},
+        {"id": "middle-east-imperialism"}
+      ],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1889-founding-of-the-committee-of-union-and-progress",
+      "title": {
+        "fr": "Fondation du Comité Union et Progrès",
+        "en": "Founding of the Committee of Union and Progress",
+        "de": "Gründung des Komitees für Einheit und Fortschritt",
+        "draft": ["en", "de"]
+      },
+      "type": "founding",
+      "start": {"date": "1889"},
+      "summary": {
+        "fr": "Des étudiants de l'école de médecine militaire d'Istanbul fondent une société secrète pour rétablir la constitution ; elle deviendra le parti des Jeunes-Turcs.",
+        "en": "Students at the Istanbul military medical school found a secret society to restore the constitution; it becomes the Young Turks' party.",
+        "de": "Studenten der Militärmedizinschule in Istanbul gründen einen Geheimbund zur Wiederherstellung der Verfassung; daraus wird die Partei der Jungtürken.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1876-hamidian-autocracy"},
+        {"id": "middle-east-communism-and-ideas"},
+        {"id": "middle-east-states-and-wars"}
+      ],
+      "places": ["istanbul"],
+      "organizations": ["committee-of-union-and-progress"],
+      "status": "draft"
+    },
+    {
+      "id": "1894-hamidian-massacres",
+      "title": {
+        "fr": "Massacres hamidiens",
+        "en": "Hamidian massacres",
+        "de": "Hamidische Massaker",
+        "draft": ["en", "de"]
+      },
+      "type": "massacre",
+      "start": {"date": "1894"},
+      "end": {"date": "1896"},
+      "summary": {
+        "fr": "Sous Abdülhamid II, troupes et irréguliers kurdes massacrent des dizaines de milliers d'Arméniens en Anatolie orientale et à Istanbul en réponse aux revendications arméniennes de réformes.",
+        "en": "Under Abdul Hamid II, troops and Kurdish irregulars massacre tens of thousands of Armenians in eastern Anatolia and Istanbul in response to Armenian demands for reform.",
+        "de": "Unter Abdülhamid II. ermorden Truppen und kurdische Irreguläre in Ostanatolien und Istanbul Zehntausende Armenier als Antwort auf armenische Reformforderungen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "ottoman-empire-subject-peoples"},
+        {"id": "middle-east-states-and-wars"},
+        {"id": "middle-east-resistance-and-liberation"},
+        {"id": "1876-hamidian-autocracy"}
+      ],
+      "persons": ["abdulhamid-ii"],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1908-young-turk-revolution",
+      "title": {
+        "fr": "Révolution jeune-turque",
+        "en": "Young Turk Revolution",
+        "de": "Jungtürkische Revolution",
+        "draft": ["en", "de"]
+      },
+      "type": "revolution",
+      "start": {"date": "1908-07-23"},
+      "summary": {
+        "fr": "Soulèvement des officiers du Comité Union et Progrès en Macédoine : Abdülhamid II doit rétablir la constitution de 1876. Le Comité finit par confisquer le pouvoir et instaurer une dictature en 1913.",
+        "en": "Uprising by Committee of Union and Progress officers in Macedonia: Abdul Hamid II has to restore the 1876 constitution. The Committee eventually seizes power and sets up a dictatorship in 1913.",
+        "de": "Aufstand der Offiziere des Komitees für Einheit und Fortschritt in Makedonien: Abdülhamid II. muss die Verfassung von 1876 wiederherstellen. Das Komitee reißt schließlich die Macht an sich und errichtet 1913 eine Diktatur.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1908-young-turk-era"},
+        {"id": "middle-east-labour-and-social-struggles"},
+        {"id": "middle-east-states-and-wars"}
+      ],
+      "persons": ["abdulhamid-ii", "enver-pasha"],
+      "places": ["thessaloniki", "istanbul"],
+      "organizations": ["committee-of-union-and-progress"],
+      "status": "draft"
+    },
+    {
+      "id": "1908-ottoman-strike-wave",
+      "title": {
+        "fr": "Vague de grèves ottomane de 1908",
+        "en": "Ottoman strike wave of 1908",
+        "de": "Osmanische Streikwelle von 1908",
+        "draft": ["en", "de"]
+      },
+      "type": "strike",
+      "start": {"date": "1908-08"},
+      "end": {"date": "1908-10"},
+      "summary": {
+        "fr": "La révolution libère une vague de plus d'une centaine de grèves dans les ports, les chemins de fer et les manufactures ; le nouveau pouvoir y répond par une loi qui interdit les syndicats dans les services publics.",
+        "en": "The revolution unleashes a wave of over a hundred strikes in ports, railways and factories; the new regime responds with a law banning unions in public services.",
+        "de": "Die Revolution entfesselt eine Welle von über hundert Streiks in Häfen, Eisenbahnen und Manufakturen; die neue Macht antwortet mit einem Gesetz, das Gewerkschaften im öffentlichen Dienst verbietet.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1908-young-turk-revolution"},
+        {"id": "middle-east-labour-and-social-struggles"},
+        {"id": "1908-young-turk-era"}
+      ],
+      "places": ["istanbul", "thessaloniki", "izmir"],
+      "status": "draft"
+    },
+    {
+      "id": "1909-founding-of-the-socialist-workers-federation",
+      "title": {
+        "fr": "Fondation de la Fédération socialiste ouvrière de Salonique",
+        "en": "Founding of the Socialist Workers' Federation of Salonica",
+        "de": "Gründung der Sozialistischen Arbeiterföderation Saloniki",
+        "draft": ["en", "de"]
+      },
+      "type": "founding",
+      "start": {"date": "1909"},
+      "summary": {
+        "fr": "Autour d'Abraham Benaroya, des ouvriers juifs, bulgares, grecs et turcs de Salonique fondent une organisation socialiste multinationale, liée à la IIe Internationale.",
+        "en": "Around Abraham Benaroya, Jewish, Bulgarian, Greek and Turkish workers in Salonica found a multinational socialist organisation linked to the Second International.",
+        "de": "Um Abraham Benaroya gründen jüdische, bulgarische, griechische und türkische Arbeiter in Saloniki eine multinationale sozialistische Organisation, die der Zweiten Internationale nahesteht.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1908-young-turk-era"},
+        {"id": "middle-east-communism-and-ideas"},
+        {"id": "middle-east-labour-and-social-struggles"}
+      ],
+      "persons": ["abraham-benaroya"],
+      "places": ["thessaloniki"],
+      "organizations": ["socialist-workers-federation-salonica"],
+      "status": "draft"
+    },
+    {
+      "id": "1912-balkan-wars",
+      "title": {
+        "fr": "Guerres balkaniques",
+        "en": "Balkan Wars",
+        "de": "Balkankriege",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "1912-10-08"},
+      "end": {"date": "1913-08-10"},
+      "summary": {
+        "fr": "La Serbie, la Bulgarie, la Grèce et le Monténégro chassent les Ottomans de presque toute l'Europe, puis se disputent le butin ; l'empire perd la Macédoine et Salonique.",
+        "en": "Serbia, Bulgaria, Greece and Montenegro drive the Ottomans out of almost all of Europe, then fight over the spoils; the empire loses Macedonia and Salonica.",
+        "de": "Serbien, Bulgarien, Griechenland und Montenegro vertreiben die Osmanen aus fast ganz Europa und streiten dann um die Beute; das Reich verliert Makedonien und Saloniki.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "ottoman-empire-subject-peoples"},
+        {"id": "middle-east-states-and-wars"},
+        {"id": "1908-young-turk-era"}
+      ],
+      "places": ["thessaloniki"],
+      "status": "draft"
+    },
+    {
+      "id": "1914-ottoman-empire-in-the-first-world-war",
+      "title": {
+        "fr": "L'Empire ottoman dans la Première Guerre mondiale",
+        "en": "The Ottoman Empire in the First World War",
+        "de": "Das Osmanische Reich im Ersten Weltkrieg",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "1914-10-29"},
+      "end": {"date": "1918-10-30"},
+      "summary": {
+        "fr": "Le triumvirat jeune-turc engage l'empire aux côtés de l'Allemagne ; fronts du Caucase, des Détroits, de Mésopotamie et de Palestine, génocide arménien et famines, jusqu'à l'armistice de Moudros.",
+        "en": "The Young Turk triumvirate takes the empire into the war on Germany's side; fronts in the Caucasus, the Straits, Mesopotamia and Palestine, the Armenian genocide and famines, until the Armistice of Mudros.",
+        "de": "Das jungtürkische Triumvirat führt das Reich an der Seite Deutschlands in den Krieg; Fronten im Kaukasus, an den Meerengen, in Mesopotamien und Palästina, Völkermord an den Armeniern und Hungersnöte bis zum Waffenstillstand von Moudros.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "ottoman-empire", "order": 4},
+        {"id": "middle-east-states-and-wars"},
+        {"id": "1914-first-world-war"}
+      ],
+      "persons": ["enver-pasha", "talat-pasha"],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1915-gallipoli-campaign",
+      "title": {
+        "fr": "Bataille des Dardanelles",
+        "en": "Gallipoli campaign",
+        "de": "Schlacht von Gallipoli",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Gallipoli", "Çanakkale"],
+      "type": "battle",
+      "start": {"date": "1915-02-19"},
+      "end": {"date": "1916-01-09"},
+      "summary": {
+        "fr": "L'Entente tente de forcer les Détroits pour prendre Istanbul ; après le débarquement d'avril et des mois de tranchées, elle se retire. Environ un demi-million de morts et de blessés des deux côtés.",
+        "en": "The Entente tries to force the Straits and take Istanbul; after the April landings and months of trench warfare it withdraws. Around half a million dead and wounded on both sides.",
+        "de": "Die Entente versucht, die Meerengen zu erzwingen und Istanbul einzunehmen; nach den Landungen im April und monatelangem Grabenkrieg zieht sie sich zurück. Rund eine halbe Million Tote und Verwundete auf beiden Seiten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1914-ottoman-empire-in-the-first-world-war"},
+        {"id": "1914-first-world-war-and-red-clydeside"},
+        {"id": "1914-great-war-and-sacred-union"}
+      ],
+      "shared": true,
+      "persons": ["mustafa-kemal-ataturk"],
+      "places": ["gallipoli-peninsula"],
+      "status": "draft"
+    },
+    {
+      "id": "1918-armistice-of-mudros",
+      "title": {
+        "fr": "Armistice de Moudros",
+        "en": "Armistice of Mudros",
+        "de": "Waffenstillstand von Moudros",
+        "draft": ["en", "de"]
+      },
+      "type": "treaty",
+      "start": {"date": "1918-10-30"},
+      "summary": {
+        "fr": "L'Empire ottoman capitule ; les Alliés occupent les Détroits puis Istanbul et se partagent ses dépouilles, tandis que les dirigeants jeunes-turcs s'enfuient.",
+        "en": "The Ottoman Empire capitulates; the Allies occupy the Straits and then Istanbul and divide up its remains, while the Young Turk leaders flee.",
+        "de": "Das Osmanische Reich kapituliert; die Alliierten besetzen die Meerengen und dann Istanbul und teilen seine Überreste unter sich auf, während die jungtürkischen Führer fliehen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1914-ottoman-empire-in-the-first-world-war"}, {"id": "middle-east-states-and-wars"}],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1920-treaty-of-sevres",
+      "title": {
+        "fr": "Traité de Sèvres",
+        "en": "Treaty of Sèvres",
+        "de": "Vertrag von Sèvres",
+        "draft": ["en", "de"]
+      },
+      "type": "treaty",
+      "start": {"date": "1920-08-10"},
+      "summary": {
+        "fr": "Le sultan accepte le dépeçage de l'empire : Détroits internationalisés, zones grecque, italienne et française en Anatolie, Arménie indépendante, autonomie kurde. La guerre kémaliste le rend caduc.",
+        "en": "The sultan accepts the carve-up of the empire: internationalised Straits, Greek, Italian and French zones in Anatolia, an independent Armenia, Kurdish autonomy. The Kemalist war renders it void.",
+        "de": "Der Sultan akzeptiert die Zerstückelung des Reiches: internationalisierte Meerengen, griechische, italienische und französische Zonen in Anatolien, ein unabhängiges Armenien, kurdische Autonomie. Der kemalistische Krieg macht ihn hinfällig.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1918-occupation-and-partition"},
+        {"id": "middle-east-imperialism"},
+        {"id": "middle-east-states-and-wars"}
+      ],
+      "places": ["sevres"],
+      "status": "draft"
+    }
+  ]
+}

@@ -2988,7 +2988,8 @@
         {"id": "italy-colonial-empire"},
         {"id": "1900-giolittian-era"},
         {"id": "africa-imperialism", "deep": true},
-        {"id": "middle-east-states-and-wars"}
+        {"id": "middle-east-states-and-wars"},
+        {"id": "1908-young-turk-era"}
       ],
       "persons": ["giovanni-giolitti"],
       "places": ["tripoli"],

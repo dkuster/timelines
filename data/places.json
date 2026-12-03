@@ -9964,6 +9964,165 @@
       "country": "YE",
       "coords": {"lat": 13.32, "lon": 43.25},
       "status": "draft"
+    },
+    {
+      "id": "orasac",
+      "name": {
+        "orig": "sr",
+        "sr": "Орашац",
+        "fr": "Orašac",
+        "en": "Orašac",
+        "de": "Orašac",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "country": "RS",
+      "coords": {"lat": 44.33, "lon": 20.59},
+      "status": "draft"
+    },
+    {
+      "id": "navarino-bay",
+      "name": {
+        "fr": "Baie de Navarin",
+        "en": "Navarino Bay",
+        "de": "Bucht von Navarino",
+        "draft": ["en", "de"]
+      },
+      "kind": "water",
+      "country": "GR",
+      "coords": {"lat": 36.94, "lon": 21.69},
+      "status": "draft"
+    },
+    {
+      "id": "konya",
+      "name": {"fr": "Konya", "en": "Konya", "de": "Konya", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "TR",
+      "coords": {"lat": 37.87, "lon": 32.48},
+      "status": "draft"
+    },
+    {
+      "id": "koprivshtitsa",
+      "name": {
+        "orig": "bg",
+        "bg": "Копривщица",
+        "fr": "Koprivchtitsa",
+        "en": "Koprivshtitsa",
+        "de": "Kopriwschtiza",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "country": "BG",
+      "coords": {"lat": 42.63, "lon": 24.35},
+      "status": "draft"
+    },
+    {
+      "id": "krusevo",
+      "name": {
+        "orig": "mk",
+        "mk": "Крушево",
+        "fr": "Kruševo",
+        "en": "Kruševo",
+        "de": "Kruševo",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "country": "MK",
+      "coords": {"lat": 41.37, "lon": 21.25},
+      "status": "draft"
+    },
+    {
+      "id": "adana",
+      "name": {"fr": "Adana", "en": "Adana", "de": "Adana", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "TR",
+      "coords": {"lat": 37.0, "lon": 35.32},
+      "status": "draft"
+    },
+    {
+      "id": "antakya",
+      "name": {
+        "fr": "Antakya (Antioche)",
+        "en": "Antakya (Antioch)",
+        "de": "Antakya (Antiochia)",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "aliases": ["Antioche"],
+      "country": "TR",
+      "coords": {"lat": 36.2, "lon": 36.16},
+      "status": "draft"
+    },
+    {
+      "id": "montreux",
+      "name": {"fr": "Montreux", "en": "Montreux", "de": "Montreux", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "CH",
+      "coords": {"lat": 46.43, "lon": 6.91},
+      "status": "draft"
+    },
+    {
+      "id": "cyprus",
+      "name": {"fr": "Chypre", "en": "Cyprus", "de": "Zypern", "draft": ["en", "de"]},
+      "kind": "country",
+      "country": "CY",
+      "coords": {"lat": 35.05, "lon": 33.25},
+      "status": "draft"
+    },
+    {
+      "id": "sivas",
+      "name": {"fr": "Sivas", "en": "Sivas", "de": "Sivas", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "TR",
+      "coords": {"lat": 39.75, "lon": 37.02},
+      "status": "draft"
+    },
+    {
+      "id": "jarabulus",
+      "name": {
+        "orig": "ar",
+        "ar": "جرابلس",
+        "fr": "Jarabulus",
+        "en": "Jarabulus",
+        "de": "Dscharabulus",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "country": "SY",
+      "coords": {"lat": 36.82, "lon": 38.01},
+      "status": "draft"
+    },
+    {
+      "id": "afrin",
+      "name": {
+        "orig": "ar",
+        "ar": "عفرين",
+        "fr": "Afrin",
+        "en": "Afrin",
+        "de": "Afrin",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "aliases": ["Efrîn"],
+      "country": "SY",
+      "coords": {"lat": 36.51, "lon": 36.87},
+      "status": "draft"
+    },
+    {
+      "id": "ras-al-ayn",
+      "name": {
+        "orig": "ar",
+        "ar": "رأس العين",
+        "fr": "Ras al-Aïn",
+        "en": "Ras al-Ayn",
+        "de": "Ras al-Ain",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "aliases": ["Serêkaniyê"],
+      "country": "SY",
+      "coords": {"lat": 36.85, "lon": 40.07},
+      "status": "draft"
     }
   ]
 }

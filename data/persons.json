@@ -15717,6 +15717,32 @@
       "name": {"fr": "Balen Shah", "en": "Balen Shah", "de": "Balen Shah", "draft": ["en", "de"]},
       "aliases": ["Balendra Shah"],
       "status": "draft"
+    },
+    {
+      "id": "adnan-menderes",
+      "name": {
+        "fr": "Adnan Menderes",
+        "en": "Adnan Menderes",
+        "de": "Adnan Menderes",
+        "draft": ["en", "de"]
+      },
+      "born": {"date": "1899"},
+      "died": {"date": "1961-09-17"},
+      "status": "draft"
+    },
+    {
+      "id": "deniz-gezmis",
+      "name": {"fr": "Deniz Gezmiş", "en": "Deniz Gezmiş", "de": "Deniz Gezmiş", "draft": ["en", "de"]},
+      "born": {"date": "1947"},
+      "died": {"date": "1972-05-06"},
+      "status": "draft"
+    },
+    {
+      "id": "bulent-ecevit",
+      "name": {"fr": "Bülent Ecevit", "en": "Bülent Ecevit", "de": "Bülent Ecevit", "draft": ["en", "de"]},
+      "born": {"date": "1925"},
+      "died": {"date": "2006-11-05"},
+      "status": "draft"
     }
   ]
 }

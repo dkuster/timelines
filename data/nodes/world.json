@@ -1017,7 +1017,8 @@
         {"id": "1848-victorian-boom-and-labour-aristocracy"},
         {"id": "1825-reign-of-nicholas-i"},
         {"id": "1851-second-empire"},
-        {"id": "middle-east-states-and-wars"}
+        {"id": "middle-east-states-and-wars"},
+        {"id": "1839-tanzimat"}
       ],
       "status": "draft"
     },
@@ -1204,7 +1205,11 @@
         "de": "Die jungtürkische Regierung organisiert Deportationen und Massaker an den Armeniern des Osmanischen Reichs; etwa eine Million oder mehr Tote.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "world-wars"}, {"id": "1914-ottoman-empire-in-the-first-world-war"}],
+      "parents": [
+        {"id": "world-wars"},
+        {"id": "1914-ottoman-empire-in-the-first-world-war"},
+        {"id": "ottoman-empire-subject-peoples"}
+      ],
       "status": "draft"
     },
     {
@@ -1407,7 +1412,8 @@
         {"id": "1945-cold-war-mccarthyism-and-civil-rights"},
         {"id": "united-states-empire"},
         {"id": "1949-new-democracy-and-socialist-transformation"},
-        {"id": "asia-states-and-wars"}
+        {"id": "asia-states-and-wars"},
+        {"id": "turkiye-regional-power"}
       ],
       "status": "draft"
     },
@@ -1802,7 +1808,7 @@
         "de": "Das Londoner Protokoll erkennt die Unabhängigkeit Griechenlands nach fast einem Jahrzehnt Krieg gegen das Osmanische Reich an.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "world-states"}],
+      "parents": [{"id": "world-states"}, {"id": "ottoman-empire-subject-peoples"}],
       "places": ["london"],
       "status": "draft"
     },
@@ -2023,7 +2029,11 @@
         "de": "Nach dem Vertrag von Lausanne und der Abschaffung des Sultanats ruft Mustafa Kemal auf den Trümmern des Osmanischen Reichs die Republik aus.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "world-states"}, {"id": "middle-east-states-and-wars"}],
+      "parents": [
+        {"id": "world-states"},
+        {"id": "middle-east-states-and-wars"},
+        {"id": "1923-kemalist-one-party-republic"}
+      ],
       "status": "draft"
     },
     {

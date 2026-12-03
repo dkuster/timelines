@@ -1,0 +1,1354 @@
+{
+  "$schema": "../../schema/nodes.schema.json",
+  "collection": "nodes",
+  "version": 1,
+  "items": [
+    {
+      "id": "turkiye",
+      "title": {
+        "orig": "tr",
+        "tr": "Türkiye",
+        "fr": "Turquie",
+        "en": "Türkiye",
+        "de": "Türkei",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Turkey", "République de Turquie"],
+      "type": "era",
+      "start": {"date": "1919-05-19"},
+      "ongoing": true,
+      "summary": {
+        "fr": "La Turquie depuis le mouvement national de 1919 : République kémaliste, coups d'État militaires, luttes ouvrières et de la gauche, guerre contre le peuple kurde, régime de l'AKP et ambitions de puissance régionale.",
+        "en": "Türkiye since the 1919 national movement: the Kemalist republic, military coups, the struggles of the workers and the left, the war against the Kurdish people, the AKP regime and regional-power ambitions.",
+        "de": "Die Türkei seit der Nationalbewegung von 1919: kemalistische Republik, Militärputsche, Kämpfe der Arbeiter und der Linken, Krieg gegen das kurdische Volk, AKP-Regime und regionale Machtambitionen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [],
+      "status": "draft",
+      "view": {
+        "color": "#dc2626",
+        "label": {"fr": "Turquie", "en": "Türkiye", "de": "Türkei", "draft": ["en", "de"]},
+        "default_depth": 1
+      }
+    },
+    {
+      "id": "1919-national-movement-and-war-of-independence",
+      "title": {
+        "fr": "Mouvement national et guerre d'indépendance",
+        "en": "National movement and War of Independence",
+        "de": "Nationalbewegung und Unabhängigkeitskrieg",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1919-05-19"},
+      "end": {"date": "1923-10-29"},
+      "summary": {
+        "fr": "Dirigé depuis Ankara par Mustafa Kemal, le mouvement national chasse les armées grecques et alliées, s'appuie un temps sur la Russie soviétique, élimine les communistes et impose à Lausanne les frontières de la nouvelle Turquie.",
+        "en": "Led from Ankara by Mustafa Kemal, the national movement drives out the Greek and Allied armies, relies for a time on Soviet Russia, eliminates the communists and imposes the borders of the new Turkey at Lausanne.",
+        "de": "Von Mustafa Kemal aus Ankara geführt, vertreibt die Nationalbewegung die griechischen und alliierten Armeen, stützt sich zeitweise auf Sowjetrussland, schaltet die Kommunisten aus und setzt in Lausanne die Grenzen der neuen Türkei durch.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "turkiye", "order": 0}],
+      "persons": ["mustafa-kemal-ataturk"],
+      "places": ["ankara"],
+      "status": "draft"
+    },
+    {
+      "id": "1923-kemalist-one-party-republic",
+      "title": {
+        "fr": "République kémaliste du parti unique",
+        "en": "Kemalist one-party republic",
+        "de": "Kemalistische Einparteienrepublik",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1923-10-29"},
+      "end": {"date": "1950-05-14"},
+      "summary": {
+        "fr": "Le Parti républicain du peuple monopolise le pouvoir : laïcisation et occidentalisation par en haut, étatisme économique, interdiction des partis et syndicats indépendants, écrasement des révoltes kurdes. Le multipartisme est concédé en 1946.",
+        "en": "The Republican People's Party monopolises power: secularisation and westernisation from above, economic statism, a ban on independent parties and unions, the crushing of Kurdish revolts. Multi-party politics is conceded in 1946.",
+        "de": "Die Republikanische Volkspartei monopolisiert die Macht: Laizisierung und Verwestlichung von oben, wirtschaftlicher Etatismus, Verbot unabhängiger Parteien und Gewerkschaften, Niederschlagung kurdischer Aufstände. 1946 wird das Mehrparteiensystem zugestanden.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "turkiye", "order": 1}],
+      "persons": ["mustafa-kemal-ataturk"],
+      "places": ["ankara"],
+      "status": "draft"
+    },
+    {
+      "id": "1950-democrat-party-decade",
+      "title": {
+        "fr": "Décennie du Parti démocrate",
+        "en": "Democrat Party decade",
+        "de": "Jahrzehnt der Demokratischen Partei",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1950-05-14"},
+      "end": {"date": "1960-05-27"},
+      "summary": {
+        "fr": "Le Parti démocrate de Menderes arrime le pays au camp occidental (Corée, OTAN), ouvre l'économie aux capitaux et aux crédits américains et devient de plus en plus autoritaire, jusqu'au coup d'État de 1960.",
+        "en": "Menderes's Democrat Party anchors the country in the Western camp (Korea, NATO), opens the economy to American capital and credit and grows ever more authoritarian, until the 1960 coup.",
+        "de": "Die Demokratische Partei unter Menderes verankert das Land im westlichen Lager (Korea, NATO), öffnet die Wirtschaft für amerikanisches Kapital und Kredite und wird immer autoritärer, bis zum Putsch von 1960.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "turkiye", "order": 2}],
+      "persons": ["adnan-menderes"],
+      "organizations": ["democrat-party-turkey"],
+      "status": "draft"
+    },
+    {
+      "id": "1960-coups-and-rise-of-mass-struggles",
+      "title": {
+        "fr": "Coups d'État et montée des luttes de masse",
+        "en": "Coups and the rise of mass struggles",
+        "de": "Putsche und Aufschwung der Massenkämpfe",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1960-05-27"},
+      "end": {"date": "1980-09-12"},
+      "summary": {
+        "fr": "La constitution de 1961 ouvre un espace aux syndicats et à la gauche : naissance de la DİSK, révolte ouvrière de juin 1970, guérillas étudiantes. L'armée répond par le mémorandum de 1971, l'extrême droite par une terreur qui culmine à Maraş.",
+        "en": "The 1961 constitution opens up space for the unions and the left: the founding of DİSK, the June 1970 workers' revolt, student guerrillas. The army answers with the 1971 memorandum, the far right with a terror that peaks at Maraş.",
+        "de": "Die Verfassung von 1961 öffnet Gewerkschaften und Linken Raum: Gründung der DİSK, Arbeiteraufstand vom Juni 1970, Studentenguerillas. Die Armee antwortet mit dem Memorandum von 1971, die extreme Rechte mit einem Terror, der in Maraş gipfelt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "turkiye", "order": 3}],
+      "status": "draft"
+    },
+    {
+      "id": "1980-junta-neoliberalism-and-kurdish-war",
+      "title": {
+        "fr": "Junte, néolibéralisme et guerre au Kurdistan",
+        "en": "Junta, neoliberalism and war in Kurdistan",
+        "de": "Junta, Neoliberalismus und Krieg in Kurdistan",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1980-09-12"},
+      "end": {"date": "2002-11-03"},
+      "summary": {
+        "fr": "La junte du 12 septembre écrase le mouvement ouvrier et impose sa constitution et l'ouverture néolibérale ; à partir de 1984, la guerre contre le PKK ravage le Kurdistan. La crise financière de 2001 discrédite les partis établis.",
+        "en": "The 12 September junta crushes the labour movement and imposes its constitution and neoliberal opening; from 1984 the war against the PKK ravages Kurdistan. The 2001 financial crisis discredits the established parties.",
+        "de": "Die Junta vom 12. September zerschlägt die Arbeiterbewegung und setzt ihre Verfassung und die neoliberale Öffnung durch; ab 1984 verwüstet der Krieg gegen die PKK Kurdistan. Die Finanzkrise von 2001 diskreditiert die etablierten Parteien.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "turkiye", "order": 4}],
+      "persons": ["kenan-evren"],
+      "status": "draft"
+    },
+    {
+      "id": "2002-rise-of-the-akp",
+      "title": {
+        "fr": "Ascension de l'AKP",
+        "en": "Rise of the AKP",
+        "de": "Aufstieg der AKP",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "2002-11-03"},
+      "end": {"date": "2016-07-15"},
+      "summary": {
+        "fr": "Porté par la crise de 2001, l'AKP d'Erdoğan conjugue islamisme conservateur, croissance à crédit et privatisations ; il brise la tutelle de l'armée, puis réprime la révolte de Gezi et relance la guerre au Kurdistan en 2015.",
+        "en": "Carried to power by the 2001 crisis, Erdoğan's AKP combines conservative Islamism, credit-fuelled growth and privatisation; it breaks the army's tutelage, then represses the Gezi revolt and relaunches the war in Kurdistan in 2015.",
+        "de": "Von der Krise 2001 an die Macht getragen, verbindet Erdoğans AKP konservativen Islamismus, kreditfinanziertes Wachstum und Privatisierungen; sie bricht die Vormundschaft der Armee, unterdrückt dann den Gezi-Aufstand und nimmt 2015 den Krieg in Kurdistan wieder auf.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "turkiye", "order": 5}],
+      "persons": ["recep-tayyip-erdogan"],
+      "organizations": ["akp"],
+      "status": "draft"
+    },
+    {
+      "id": "2016-state-of-emergency-and-presidential-regime",
+      "title": {
+        "fr": "État d'urgence et régime présidentiel",
+        "en": "State of emergency and presidential regime",
+        "de": "Ausnahmezustand und Präsidialregime",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "2016-07-15"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Après le putsch manqué, Erdoğan gouverne par décrets, purge l'État, emprisonne des élus kurdes, instaure le régime présidentiel en 2017 et multiplie les interventions armées, sur fond de crise monétaire et d'inflation.",
+        "en": "After the failed putsch Erdoğan rules by decree, purges the state, jails Kurdish elected officials, introduces the presidential system in 2017 and multiplies military interventions, against a backdrop of currency crisis and inflation.",
+        "de": "Nach dem gescheiterten Putsch regiert Erdoğan per Dekret, säubert den Staatsapparat, inhaftiert kurdische Mandatsträger, führt 2017 das Präsidialsystem ein und weitet die Militärinterventionen aus, vor dem Hintergrund von Währungskrise und Inflation.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "turkiye", "order": 6}],
+      "persons": ["recep-tayyip-erdogan"],
+      "organizations": ["akp"],
+      "status": "draft"
+    },
+    {
+      "id": "turkiye-regional-power",
+      "title": {
+        "fr": "Puissance régionale et interventions",
+        "en": "Regional power and military interventions",
+        "de": "Regionalmacht und Militärinterventionen",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1919-05-19"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Ligne transversale : politique extérieure de l'État turc, de l'annexion du Hatay et de l'entrée dans l'OTAN à l'invasion de Chypre, puis occupation du nord de la Syrie et interventions en Libye et au Caucase.",
+        "en": "Cross-cutting line: the Turkish state's foreign policy, from the annexation of Hatay and NATO membership to the invasion of Cyprus, then the occupation of northern Syria and interventions in Libya and the Caucasus.",
+        "de": "Querschnittslinie: Außenpolitik des türkischen Staates, von der Annexion Hatays und dem NATO-Beitritt bis zur Invasion Zyperns, dann Besetzung Nordsyriens und Interventionen in Libyen und im Kaukasus.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "turkiye", "order": 20}],
+      "status": "draft",
+      "view": {
+        "color": "#92400e",
+        "label": {
+          "fr": "Puissance régionale",
+          "en": "Regional power",
+          "de": "Regionalmacht",
+          "draft": ["en", "de"]
+        },
+        "default_depth": 1
+      }
+    },
+    {
+      "id": "turkiye-kurdish-question",
+      "title": {
+        "fr": "Question kurde",
+        "en": "Kurdish question",
+        "de": "Kurdische Frage",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1919-05-19"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Ligne transversale : négation de l'existence kurde par l'État turc, révoltes écrasées de 1925 et 1937-1938, naissance du PKK, guerre de 1984 à 2025 et répression du mouvement politique kurde.",
+        "en": "Cross-cutting line: the Turkish state's denial of Kurdish existence, the crushed revolts of 1925 and 1937-1938, the birth of the PKK, the war from 1984 to 2025 and the repression of the Kurdish political movement.",
+        "de": "Querschnittslinie: Leugnung der kurdischen Existenz durch den türkischen Staat, niedergeschlagene Aufstände von 1925 und 1937-1938, Entstehung der PKK, Krieg von 1984 bis 2025 und Unterdrückung der kurdischen politischen Bewegung.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "turkiye", "order": 21}],
+      "status": "draft",
+      "view": {
+        "color": "#ca8a04",
+        "label": {
+          "fr": "Question kurde",
+          "en": "Kurdish question",
+          "de": "Kurdische Frage",
+          "draft": ["en", "de"]
+        },
+        "default_depth": 1
+      }
+    },
+    {
+      "id": "turkiye-labour-and-left",
+      "title": {
+        "fr": "Mouvement ouvrier et gauche",
+        "en": "Labour movement and the left",
+        "de": "Arbeiterbewegung und Linke",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1919-05-19"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Ligne transversale : du Parti communiste de 1920 aux syndicats de classe, aux révoltes ouvrières et aux organisations révolutionnaires, et à leur répression par l'État et l'extrême droite.",
+        "en": "Cross-cutting line: from the 1920 Communist Party to class-struggle unions, workers' revolts and revolutionary organisations, and their repression by the state and the far right.",
+        "de": "Querschnittslinie: von der Kommunistischen Partei von 1920 zu klassenkämpferischen Gewerkschaften, Arbeiteraufständen und revolutionären Organisationen sowie deren Unterdrückung durch Staat und extreme Rechte.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "turkiye", "order": 22}],
+      "status": "draft",
+      "view": {
+        "color": "#be185d",
+        "label": {
+          "fr": "Ouvriers et gauche",
+          "en": "Labour and the left",
+          "de": "Arbeiter und Linke",
+          "draft": ["en", "de"]
+        },
+        "default_depth": 1
+      }
+    },
+    {
+      "id": "1920-opening-of-the-grand-national-assembly",
+      "title": {
+        "orig": "tr",
+        "tr": "Türkiye Büyük Millet Meclisi'nin açılışı",
+        "fr": "Ouverture de la Grande Assemblée nationale",
+        "en": "Opening of the Grand National Assembly",
+        "de": "Eröffnung der Großen Nationalversammlung",
+        "draft": ["en", "de"]
+      },
+      "type": "founding",
+      "start": {"date": "1920-04-23"},
+      "summary": {
+        "fr": "Après l'occupation d'Istanbul, les délégués du mouvement national se réunissent à Ankara en un parlement qui se proclame seul détenteur de la souveraineté et forme un gouvernement rival de celui du sultan.",
+        "en": "After the occupation of Istanbul, delegates of the national movement meet in Ankara as a parliament that proclaims itself the sole holder of sovereignty and forms a government rivalling the sultan's.",
+        "de": "Nach der Besetzung Istanbuls treten die Delegierten der Nationalbewegung in Ankara zu einem Parlament zusammen, das sich zum alleinigen Träger der Souveränität erklärt und eine Gegenregierung zu der des Sultans bildet.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1919-national-movement-and-war-of-independence"},
+        {"id": "1918-occupation-and-partition"}
+      ],
+      "persons": ["mustafa-kemal-ataturk"],
+      "places": ["ankara"],
+      "status": "draft"
+    },
+    {
+      "id": "1921-treaty-of-moscow",
+      "title": {
+        "fr": "Traité de Moscou",
+        "en": "Treaty of Moscow",
+        "de": "Vertrag von Moskau",
+        "draft": ["en", "de"]
+      },
+      "type": "treaty",
+      "start": {"date": "1921-03-16"},
+      "summary": {
+        "fr": "La Russie soviétique et le gouvernement d'Ankara fixent leur frontière au Caucase et se promettent amitié : Moscou livre or et armes aux kémalistes, au moment même où ceux-ci pourchassent les communistes turcs.",
+        "en": "Soviet Russia and the Ankara government fix their border in the Caucasus and pledge friendship: Moscow supplies gold and arms to the Kemalists at the very moment they are hunting down Turkish communists.",
+        "de": "Sowjetrussland und die Regierung in Ankara legen ihre Grenze im Kaukasus fest und schließen Freundschaft: Moskau liefert den Kemalisten Gold und Waffen, während diese zur gleichen Zeit die türkischen Kommunisten verfolgen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1919-national-movement-and-war-of-independence"},
+        {"id": "turkiye-regional-power"},
+        {"id": "1917-soviet-power-civil-war-and-war-communism"}
+      ],
+      "places": ["moscow"],
+      "status": "draft"
+    },
+    {
+      "id": "1923-greek-turkish-population-exchange",
+      "title": {
+        "fr": "Échange de populations gréco-turc",
+        "en": "Greek-Turkish population exchange",
+        "de": "Griechisch-türkischer Bevölkerungsaustausch",
+        "draft": ["en", "de"]
+      },
+      "type": "treaty",
+      "start": {"date": "1923-01-30"},
+      "summary": {
+        "fr": "Signée à Lausanne, une convention impose l'échange obligatoire des populations : environ 1,2 million d'orthodoxes d'Anatolie et 400 000 musulmans de Grèce sont expulsés selon leur religion.",
+        "en": "Signed at Lausanne, a convention imposes a compulsory exchange of populations: about 1.2 million Orthodox Christians from Anatolia and 400,000 Muslims from Greece are expelled according to their religion.",
+        "de": "Ein in Lausanne unterzeichnetes Abkommen erzwingt den Bevölkerungsaustausch: Rund 1,2 Millionen orthodoxe Christen aus Anatolien und 400.000 Muslime aus Griechenland werden nach ihrer Religion vertrieben.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1919-national-movement-and-war-of-independence"}, {"id": "world-states"}],
+      "places": ["lausanne"],
+      "status": "draft"
+    },
+    {
+      "id": "1925-law-on-the-maintenance-of-order",
+      "title": {
+        "orig": "tr",
+        "tr": "Takrir-i Sükûn Kanunu",
+        "fr": "Loi sur le maintien de l'ordre",
+        "en": "Law on the Maintenance of Order",
+        "de": "Gesetz zur Aufrechterhaltung der Ordnung",
+        "draft": ["en", "de"]
+      },
+      "type": "law",
+      "start": {"date": "1925-03-04"},
+      "end": {"date": "1929-03-04"},
+      "summary": {
+        "fr": "Votée pendant la révolte de Cheikh Saïd, la loi donne au gouvernement le pouvoir de fermer journaux et organisations ; les tribunaux d'indépendance s'en servent contre les Kurdes, l'opposition et la gauche jusqu'à son abrogation en 1929.",
+        "en": "Passed during the Sheikh Said rebellion, the law gives the government the power to close newspapers and organisations; the Independence Tribunals use it against the Kurds, the opposition and the left until its repeal in 1929.",
+        "de": "Während des Scheich-Said-Aufstands verabschiedet, gibt das Gesetz der Regierung die Befugnis, Zeitungen und Organisationen zu schließen; die Unabhängigkeitsgerichte setzen es bis zu seiner Aufhebung 1929 gegen Kurden, Opposition und Linke ein.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1923-kemalist-one-party-republic"},
+        {"id": "turkiye-kurdish-question"},
+        {"id": "turkiye-labour-and-left"}
+      ],
+      "places": ["ankara"],
+      "sources": [{"ref": "wp-en-one-party-period-of-turkey"}],
+      "status": "draft"
+    },
+    {
+      "id": "1936-montreux-convention",
+      "title": {
+        "fr": "Convention de Montreux",
+        "en": "Montreux Convention",
+        "de": "Vertrag von Montreux",
+        "draft": ["en", "de"]
+      },
+      "type": "treaty",
+      "start": {"date": "1936-07-20"},
+      "summary": {
+        "fr": "La conférence de Montreux rend à la Turquie le contrôle militaire des Détroits, démilitarisés depuis Lausanne, et règle le passage des navires de guerre vers la mer Noire, un régime toujours en vigueur.",
+        "en": "The Montreux conference returns military control of the Straits, demilitarised since Lausanne, to Turkey and regulates the passage of warships into the Black Sea, a regime still in force.",
+        "de": "Die Konferenz von Montreux gibt der Türkei die militärische Kontrolle über die seit Lausanne entmilitarisierten Meerengen zurück und regelt die Durchfahrt von Kriegsschiffen ins Schwarze Meer, eine bis heute geltende Regelung.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1923-kemalist-one-party-republic"}, {"id": "turkiye-regional-power"}],
+      "places": ["montreux"],
+      "status": "draft"
+    },
+    {
+      "id": "1939-annexation-of-hatay",
+      "title": {
+        "fr": "Annexion du Hatay",
+        "en": "Annexation of Hatay",
+        "de": "Annexion Hatays",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "1939-06-29"},
+      "end": {"date": "1939-07-23"},
+      "summary": {
+        "fr": "L'assemblée de l'État du Hatay, créé un an plus tôt, vote son rattachement à la Turquie : la France, puissance mandataire en Syrie, abandonne le sandjak d'Alexandrette, alors qu'elle recherche l'alliance turque face à l'Allemagne.",
+        "en": "The assembly of the Hatay State, created a year earlier, votes to join Turkey: France, the mandatory power in Syria, gives up the Sanjak of Alexandretta while seeking a Turkish alliance against Germany.",
+        "de": "Die Versammlung des ein Jahr zuvor geschaffenen Staates Hatay beschließt den Anschluss an die Türkei: Frankreich, Mandatsmacht in Syrien, gibt den Sandschak Alexandrette auf, während es ein Bündnis mit der Türkei gegen Deutschland sucht.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1923-kemalist-one-party-republic"},
+        {"id": "turkiye-regional-power"},
+        {"id": "middle-east-states-and-wars"}
+      ],
+      "places": ["antakya"],
+      "sources": [{"ref": "wp-en-hatay-state"}],
+      "status": "draft"
+    },
+    {
+      "id": "1942-wealth-tax",
+      "title": {
+        "orig": "tr",
+        "tr": "Varlık Vergisi",
+        "fr": "Impôt sur la fortune",
+        "en": "Wealth tax",
+        "de": "Vermögensteuer",
+        "draft": ["en", "de"]
+      },
+      "type": "law",
+      "start": {"date": "1942-11-11"},
+      "summary": {
+        "fr": "Un impôt exceptionnel, fixé arbitrairement et bien plus lourd pour les non-musulmans, ruine des commerçants grecs, arméniens et juifs ; les insolvables sont envoyés aux travaux forcés à Aşkale. Il accélère la turquification de la bourgeoisie.",
+        "en": "An emergency tax, set arbitrarily and far heavier for non-Muslims, ruins Greek, Armenian and Jewish merchants; those unable to pay are sent to forced labour at Aşkale. It speeds up the Turkification of the bourgeoisie.",
+        "de": "Eine willkürlich festgesetzte und für Nichtmuslime weit höhere Sondersteuer ruiniert griechische, armenische und jüdische Kaufleute; Zahlungsunfähige werden zur Zwangsarbeit nach Aşkale geschickt. Sie beschleunigt die Türkisierung des Bürgertums.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1923-kemalist-one-party-republic"}],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1950-democrat-party-election-victory",
+      "title": {
+        "fr": "Victoire électorale du Parti démocrate",
+        "en": "Democrat Party election victory",
+        "de": "Wahlsieg der Demokratischen Partei",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "1950-05-14"},
+      "summary": {
+        "fr": "Aux premières élections libres au scrutin secret, le Parti démocrate de Celâl Bayar et Adnan Menderes écrase le Parti républicain du peuple : fin du parti unique, au profit d'un parti de propriétaires fonciers et d'hommes d'affaires.",
+        "en": "In the first free elections by secret ballot, the Democrat Party of Celâl Bayar and Adnan Menderes crushes the Republican People's Party: the end of one-party rule, to the benefit of a party of landowners and businessmen.",
+        "de": "Bei den ersten freien und geheimen Wahlen schlägt die Demokratische Partei von Celâl Bayar und Adnan Menderes die Republikanische Volkspartei vernichtend: Ende der Einparteienherrschaft zugunsten einer Partei der Grundbesitzer und Geschäftsleute.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1950-democrat-party-decade"}],
+      "persons": ["adnan-menderes"],
+      "organizations": ["democrat-party-turkey"],
+      "status": "draft"
+    },
+    {
+      "id": "1952-turkey-joins-nato",
+      "title": {
+        "fr": "Entrée de la Turquie dans l'OTAN",
+        "en": "Turkey joins NATO",
+        "de": "NATO-Beitritt der Türkei",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "1952-02-18"},
+      "summary": {
+        "fr": "Après avoir envoyé une brigade en Corée, la Turquie entre dans l'OTAN en même temps que la Grèce : elle devient le flanc sud-est de l'alliance face à l'URSS et accueille des bases américaines.",
+        "en": "Having sent a brigade to Korea, Turkey joins NATO at the same time as Greece: it becomes the alliance's south-eastern flank against the USSR and hosts American bases.",
+        "de": "Nachdem sie eine Brigade nach Korea entsandt hat, tritt die Türkei zusammen mit Griechenland der NATO bei: Sie wird zur Südostflanke des Bündnisses gegen die UdSSR und beherbergt amerikanische Stützpunkte.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1950-democrat-party-decade"}, {"id": "turkiye-regional-power"}],
+      "organizations": ["nato"],
+      "status": "draft"
+    },
+    {
+      "id": "1955-istanbul-pogrom",
+      "title": {
+        "orig": "tr",
+        "tr": "6-7 Eylül Olayları",
+        "fr": "Pogrom d'Istanbul",
+        "en": "Istanbul pogrom",
+        "de": "Pogrom von Istanbul",
+        "draft": ["en", "de"]
+      },
+      "type": "massacre",
+      "start": {"date": "1955-09-06"},
+      "end": {"date": "1955-09-07"},
+      "summary": {
+        "fr": "Sur la fausse nouvelle d'un attentat contre la maison natale d'Atatürk à Thessalonique, des foules organisées saccagent commerces, églises et maisons des Grecs, Arméniens et Juifs d'Istanbul, avec la complicité des autorités.",
+        "en": "On the false news of a bomb attack on Atatürk's birthplace in Thessaloniki, organised mobs ransack the shops, churches and homes of Istanbul's Greeks, Armenians and Jews, with the complicity of the authorities.",
+        "de": "Auf die Falschmeldung eines Anschlags auf Atatürks Geburtshaus in Thessaloniki hin verwüsten organisierte Mobs Geschäfte, Kirchen und Häuser der Griechen, Armenier und Juden Istanbuls, mit Duldung der Behörden.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1950-democrat-party-decade"}],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1967-founding-of-disk",
+      "title": {
+        "fr": "Fondation de la DİSK",
+        "en": "Founding of DİSK",
+        "de": "Gründung der DİSK",
+        "draft": ["en", "de"]
+      },
+      "type": "founding",
+      "start": {"date": "1967"},
+      "summary": {
+        "fr": "Des syndicats combatifs quittent la confédération Türk-İş, proche du pouvoir, et fondent la Confédération des syndicats révolutionnaires (DİSK), qui conduit les grandes luttes ouvrières des années 1970.",
+        "en": "Militant unions leave the government-friendly Türk-İş confederation and found the Confederation of Progressive Trade Unions (DİSK), which leads the great workers' struggles of the 1970s.",
+        "de": "Kämpferische Gewerkschaften verlassen den regierungsnahen Dachverband Türk-İş und gründen die Konföderation der Revolutionären Gewerkschaften (DİSK), die die großen Arbeiterkämpfe der 1970er Jahre anführt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1960-coups-and-rise-of-mass-struggles"}, {"id": "turkiye-labour-and-left"}],
+      "places": ["istanbul"],
+      "organizations": ["disk"],
+      "sources": [{"ref": "wp-en-disk"}],
+      "status": "draft"
+    },
+    {
+      "id": "1971-military-memorandum",
+      "title": {
+        "orig": "tr",
+        "tr": "12 Mart Muhtırası",
+        "fr": "Mémorandum militaire de 1971",
+        "en": "1971 military memorandum",
+        "de": "Militärmemorandum von 1971",
+        "draft": ["en", "de"]
+      },
+      "type": "coup",
+      "start": {"date": "1971-03-12"},
+      "summary": {
+        "fr": "Par un ultimatum, l'état-major force le gouvernement Demirel à démissionner et impose un cabinet « au-dessus des partis » ; la loi martiale sert à décapiter la gauche révolutionnaire, les syndicats et les organisations étudiantes.",
+        "en": "With an ultimatum, the general staff forces the Demirel government to resign and imposes an \"above-party\" cabinet; martial law is used to decapitate the revolutionary left, the unions and the student organisations.",
+        "de": "Mit einem Ultimatum zwingt der Generalstab die Regierung Demirel zum Rücktritt und setzt ein „überparteiliches“ Kabinett ein; das Kriegsrecht dient dazu, die revolutionäre Linke, die Gewerkschaften und die Studentenorganisationen zu enthaupten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1960-coups-and-rise-of-mass-struggles"}, {"id": "turkiye-labour-and-left"}],
+      "places": ["ankara"],
+      "status": "draft"
+    },
+    {
+      "id": "1972-execution-of-deniz-gezmis",
+      "title": {
+        "fr": "Exécution de Deniz Gezmiş",
+        "en": "Execution of Deniz Gezmiş",
+        "de": "Hinrichtung von Deniz Gezmiş",
+        "draft": ["en", "de"]
+      },
+      "type": "repression",
+      "start": {"date": "1972-05-06"},
+      "summary": {
+        "fr": "Deniz Gezmiş, Yusuf Aslan et Hüseyin İnan, dirigeants de l'Armée populaire de libération de Turquie, sont pendus à Ankara ; leur exécution en fait des symboles durables de la jeunesse révolutionnaire.",
+        "en": "Deniz Gezmiş, Yusuf Aslan and Hüseyin İnan, leaders of the People's Liberation Army of Turkey, are hanged in Ankara; their execution makes them lasting symbols of revolutionary youth.",
+        "de": "Deniz Gezmiş, Yusuf Aslan und Hüseyin İnan, Anführer der Volksbefreiungsarmee der Türkei, werden in Ankara gehängt; ihre Hinrichtung macht sie zu dauerhaften Symbolen der revolutionären Jugend.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1960-coups-and-rise-of-mass-struggles"}, {"id": "turkiye-labour-and-left"}],
+      "persons": ["deniz-gezmis"],
+      "places": ["ankara"],
+      "status": "draft"
+    },
+    {
+      "id": "1974-turkish-invasion-of-cyprus",
+      "title": {
+        "fr": "Invasion turque de Chypre",
+        "en": "Turkish invasion of Cyprus",
+        "de": "Türkische Invasion Zyperns",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "1974-07-20"},
+      "end": {"date": "1974-08-16"},
+      "summary": {
+        "fr": "En réponse au coup d'État fomenté à Nicosie par la junte grecque, l'armée turque débarque à Chypre et occupe plus du tiers de l'île ; les expulsions de masse séparent les deux communautés, et le Nord reste occupé.",
+        "en": "In response to the coup engineered in Nicosia by the Greek junta, the Turkish army lands in Cyprus and occupies over a third of the island; mass expulsions separate the two communities, and the north remains occupied.",
+        "de": "Als Antwort auf den von der griechischen Junta in Nikosia angezettelten Putsch landet die türkische Armee auf Zypern und besetzt über ein Drittel der Insel; Massenvertreibungen trennen die beiden Volksgruppen, der Norden bleibt besetzt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1960-coups-and-rise-of-mass-struggles"},
+        {"id": "turkiye-regional-power"},
+        {"id": "world-wars"}
+      ],
+      "persons": ["bulent-ecevit"],
+      "places": ["cyprus"],
+      "status": "draft"
+    },
+    {
+      "id": "1978-maras-massacre",
+      "title": {
+        "orig": "tr",
+        "tr": "Maraş katliamı",
+        "fr": "Massacre de Maraş",
+        "en": "Maraş massacre",
+        "de": "Massaker von Maraş",
+        "draft": ["en", "de"]
+      },
+      "type": "massacre",
+      "start": {"date": "1978-12-19"},
+      "end": {"date": "1978-12-26"},
+      "summary": {
+        "fr": "Des militants d'extrême droite, les Loups gris, lancent un pogrom contre les Alévis kurdes et la gauche à Maraş : plus de cent morts. Le gouvernement Ecevit proclame la loi martiale dans treize provinces, prélude au coup d'État de 1980.",
+        "en": "Far-right militants, the Grey Wolves, launch a pogrom against Kurdish Alevis and the left in Maraş: over a hundred dead. The Ecevit government declares martial law in thirteen provinces, a prelude to the 1980 coup.",
+        "de": "Rechtsextreme Militante, die Grauen Wölfe, verüben in Maraş ein Pogrom gegen kurdische Aleviten und Linke: über hundert Tote. Die Regierung Ecevit verhängt in dreizehn Provinzen das Kriegsrecht, Vorspiel zum Putsch von 1980.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1960-coups-and-rise-of-mass-struggles"},
+        {"id": "turkiye-labour-and-left"},
+        {"id": "turkiye-kurdish-question"}
+      ],
+      "persons": ["bulent-ecevit"],
+      "places": ["kahramanmaras"],
+      "organizations": ["grey-wolves"],
+      "sources": [{"ref": "wp-en-maras-massacre"}],
+      "status": "draft"
+    },
+    {
+      "id": "1993-sivas-massacre",
+      "title": {
+        "orig": "tr",
+        "tr": "Sivas katliamı",
+        "fr": "Massacre de Sivas",
+        "en": "Sivas massacre",
+        "de": "Massaker von Sivas",
+        "draft": ["en", "de"]
+      },
+      "type": "massacre",
+      "start": {"date": "1993-07-02"},
+      "summary": {
+        "fr": "Pendant un festival culturel alévi, une foule islamiste incendie l'hôtel Madımak de Sivas sous les yeux de la police : trente-cinq personnes meurent, en majorité des écrivains, musiciens et intellectuels.",
+        "en": "During an Alevi cultural festival, an Islamist mob sets fire to the Madımak hotel in Sivas as the police look on: thirty-five people die, most of them writers, musicians and intellectuals.",
+        "de": "Während eines alevitischen Kulturfestivals setzt ein islamistischer Mob unter den Augen der Polizei das Hotel Madımak in Sivas in Brand: 35 Menschen sterben, die meisten von ihnen Schriftsteller, Musiker und Intellektuelle.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1980-junta-neoliberalism-and-kurdish-war"}, {"id": "turkiye-labour-and-left"}],
+      "places": ["sivas"],
+      "status": "draft"
+    },
+    {
+      "id": "2001-turkish-economic-crisis",
+      "title": {
+        "fr": "Crise financière de 2001",
+        "en": "2001 Turkish economic crisis",
+        "de": "Türkische Wirtschaftskrise 2001",
+        "draft": ["en", "de"]
+      },
+      "type": "crisis",
+      "start": {"date": "2001-02"},
+      "summary": {
+        "fr": "Une crise bancaire et monétaire fait s'effondrer la livre ; le gouvernement applique le programme du FMI piloté par Kemal Derviş, et la colère sociale balaie les partis au pouvoir aux élections de 2002.",
+        "en": "A banking and currency crisis sends the lira crashing; the government applies the IMF programme run by Kemal Derviş, and social anger sweeps away the governing parties in the 2002 election.",
+        "de": "Eine Banken- und Währungskrise lässt die Lira abstürzen; die Regierung setzt das von Kemal Derviş gesteuerte IWF-Programm um, und die soziale Wut fegt die Regierungsparteien bei der Wahl 2002 hinweg.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1980-junta-neoliberalism-and-kurdish-war"}, {"id": "world-economy"}],
+      "status": "draft"
+    },
+    {
+      "id": "2002-akp-election-victory",
+      "title": {
+        "fr": "Victoire électorale de l'AKP",
+        "en": "AKP election victory",
+        "de": "Wahlsieg der AKP",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2002-11-03"},
+      "summary": {
+        "fr": "Fondé un an plus tôt par des dissidents de l'islamisme politique, l'AKP obtient la majorité absolue des sièges avec un tiers des voix ; seuls deux partis franchissent le seuil de 10 %, et toute la coalition sortante est éliminée.",
+        "en": "Founded a year earlier by dissidents from political Islam, the AKP wins an absolute majority of seats with a third of the vote; only two parties clear the 10% threshold, and the entire outgoing coalition is wiped out.",
+        "de": "Ein Jahr zuvor von Dissidenten des politischen Islam gegründet, erringt die AKP mit einem Drittel der Stimmen die absolute Mehrheit der Sitze; nur zwei Parteien überwinden die Zehnprozenthürde, die gesamte bisherige Koalition scheidet aus.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2002-rise-of-the-akp"}],
+      "persons": ["recep-tayyip-erdogan"],
+      "organizations": ["akp"],
+      "status": "draft"
+    },
+    {
+      "id": "2015-ankara-bombing",
+      "title": {
+        "fr": "Attentat d'Ankara",
+        "en": "Ankara bombing",
+        "de": "Anschlag von Ankara",
+        "draft": ["en", "de"]
+      },
+      "type": "massacre",
+      "start": {"date": "2015-10-10"},
+      "summary": {
+        "fr": "Deux kamikazes de l'État islamique se font exploser au milieu d'une manifestation pour la paix appelée par les syndicats et le mouvement kurde devant la gare d'Ankara : plus de cent morts, l'attentat le plus meurtrier de l'histoire du pays.",
+        "en": "Two Islamic State suicide bombers blow themselves up in a peace rally called by the unions and the Kurdish movement outside Ankara station: over a hundred dead, the deadliest attack in the country's history.",
+        "de": "Zwei Selbstmordattentäter des Islamischen Staates sprengen sich vor dem Bahnhof von Ankara inmitten einer von Gewerkschaften und kurdischer Bewegung aufgerufenen Friedenskundgebung in die Luft: über hundert Tote, der schwerste Anschlag in der Geschichte des Landes.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "2002-rise-of-the-akp"},
+        {"id": "turkiye-kurdish-question"},
+        {"id": "turkiye-labour-and-left"}
+      ],
+      "places": ["ankara"],
+      "status": "draft"
+    },
+    {
+      "id": "2016-operation-euphrates-shield",
+      "title": {
+        "orig": "tr",
+        "tr": "Fırat Kalkanı Harekâtı",
+        "fr": "Opération Bouclier de l'Euphrate",
+        "en": "Operation Euphrates Shield",
+        "de": "Operation Schutzschild Euphrat",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "2016-08-24"},
+      "end": {"date": "2017-03-29"},
+      "summary": {
+        "fr": "L'armée turque et des milices syriennes alliées entrent en Syrie à Jarabulus, chassent l'État islamique jusqu'à al-Bab et s'installent entre les cantons kurdes pour empêcher leur jonction : début de l'occupation turque du nord syrien.",
+        "en": "The Turkish army and allied Syrian militias enter Syria at Jarabulus, drive Islamic State back to al-Bab and dig in between the Kurdish cantons to prevent them linking up: the start of the Turkish occupation of northern Syria.",
+        "de": "Die türkische Armee und verbündete syrische Milizen marschieren bei Dscharabulus in Syrien ein, drängen den Islamischen Staat bis al-Bab zurück und setzen sich zwischen den kurdischen Kantonen fest, um deren Verbindung zu verhindern: Beginn der türkischen Besetzung Nordsyriens.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "2016-state-of-emergency-and-presidential-regime"},
+        {"id": "turkiye-regional-power"},
+        {"id": "2011-syrian-revolution-and-civil-war"}
+      ],
+      "places": ["jarabulus"],
+      "sources": [{"ref": "wp-en-operation-euphrates-shield"}, {"ref": "wp-en-jarabulus"}],
+      "status": "draft"
+    },
+    {
+      "id": "2017-constitutional-referendum",
+      "title": {
+        "fr": "Référendum constitutionnel de 2017",
+        "en": "2017 constitutional referendum",
+        "de": "Verfassungsreferendum 2017",
+        "draft": ["en", "de"]
+      },
+      "type": "vote",
+      "start": {"date": "2017-04-16"},
+      "summary": {
+        "fr": "Par 51,4 % des voix, sous l'état d'urgence et malgré des irrégularités dénoncées par l'opposition, les électeurs approuvent un régime présidentiel qui concentre l'essentiel des pouvoirs entre les mains d'Erdoğan.",
+        "en": "By 51.4% of the vote, under the state of emergency and despite irregularities denounced by the opposition, voters approve a presidential system that concentrates most powers in Erdoğan's hands.",
+        "de": "Mit 51,4 % der Stimmen billigen die Wähler unter dem Ausnahmezustand und trotz von der Opposition angeprangerter Unregelmäßigkeiten ein Präsidialsystem, das die meisten Befugnisse in Erdoğans Händen bündelt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2016-state-of-emergency-and-presidential-regime"}],
+      "persons": ["recep-tayyip-erdogan"],
+      "organizations": ["akp"],
+      "status": "draft"
+    },
+    {
+      "id": "2018-operation-olive-branch",
+      "title": {
+        "orig": "tr",
+        "tr": "Zeytin Dalı Harekâtı",
+        "fr": "Opération Rameau d'olivier",
+        "en": "Operation Olive Branch",
+        "de": "Operation Olivenzweig",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "2018-01-20"},
+      "end": {"date": "2018-03-24"},
+      "summary": {
+        "fr": "L'armée turque et ses supplétifs syriens envahissent le canton kurde d'Afrin et prennent la ville le 18 mars ; jusqu'à 300 000 Kurdes sont déplacés selon l'Observatoire syrien des droits de l'homme.",
+        "en": "The Turkish army and its Syrian auxiliaries invade the Kurdish canton of Afrin and take the town on 18 March; up to 300,000 Kurds are displaced according to the Syrian Observatory for Human Rights.",
+        "de": "Die türkische Armee und ihre syrischen Hilfstruppen fallen in den kurdischen Kanton Afrin ein und nehmen die Stadt am 18. März; laut der Syrischen Beobachtungsstelle für Menschenrechte werden bis zu 300.000 Kurden vertrieben.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "2016-state-of-emergency-and-presidential-regime"},
+        {"id": "turkiye-regional-power"},
+        {"id": "turkiye-kurdish-question"},
+        {"id": "2011-syrian-revolution-and-civil-war"}
+      ],
+      "places": ["afrin"],
+      "sources": [{"ref": "wp-en-operation-olive-branch"}, {"ref": "wp-en-afrin"}],
+      "status": "draft"
+    },
+    {
+      "id": "2019-operation-peace-spring",
+      "title": {
+        "orig": "tr",
+        "tr": "Barış Pınarı Harekâtı",
+        "fr": "Opération Source de paix",
+        "en": "Operation Peace Spring",
+        "de": "Operation Friedensquelle",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "2019-10-09"},
+      "end": {"date": "2019-11-25"},
+      "summary": {
+        "fr": "Après l'annonce du retrait américain, la Turquie attaque le nord-est syrien administré par les Kurdes et s'empare de la bande entre Tal Abyad et Ras al-Aïn ; des accords avec Washington puis Moscou figent le front.",
+        "en": "After the announced US withdrawal, Turkey attacks Kurdish-run north-eastern Syria and seizes the strip between Tal Abyad and Ras al-Ayn; agreements with Washington and then Moscow freeze the front.",
+        "de": "Nach dem angekündigten US-Abzug greift die Türkei den kurdisch verwalteten Nordosten Syriens an und erobert den Streifen zwischen Tall Abyad und Ras al-Ain; Abkommen mit Washington und dann Moskau frieren die Front ein.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "2016-state-of-emergency-and-presidential-regime"},
+        {"id": "turkiye-regional-power"},
+        {"id": "turkiye-kurdish-question"},
+        {"id": "2011-syrian-revolution-and-civil-war"}
+      ],
+      "places": ["ras-al-ayn"],
+      "sources": [
+        {"ref": "wp-en-2019-turkish-offensive-into-north-eastern-syria"},
+        {"ref": "wp-en-ras-al-ayn"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2020-turkish-intervention-in-libya",
+      "title": {
+        "fr": "Intervention militaire turque en Libye",
+        "en": "Turkish military intervention in Libya",
+        "de": "Türkische Militärintervention in Libyen",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "2020-01-02"},
+      "summary": {
+        "fr": "Le parlement autorise l'envoi de troupes pour soutenir le gouvernement de Tripoli contre l'offensive du maréchal Haftar ; drones, officiers et mercenaires syriens envoyés par Ankara font reculer ses forces.",
+        "en": "Parliament authorises sending troops to support the Tripoli government against Field Marshal Haftar's offensive; drones, officers and Syrian mercenaries sent by Ankara push his forces back.",
+        "de": "Das Parlament genehmigt die Entsendung von Truppen zur Unterstützung der Regierung in Tripolis gegen die Offensive von Feldmarschall Haftar; von Ankara geschickte Drohnen, Offiziere und syrische Söldner drängen seine Truppen zurück.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "2016-state-of-emergency-and-presidential-regime"},
+        {"id": "turkiye-regional-power"},
+        {"id": "africa-states-and-wars"}
+      ],
+      "persons": ["recep-tayyip-erdogan"],
+      "places": ["tripoli"],
+      "sources": [{"ref": "aljazeera-2020-01-02-turkey-libya-deployment"}],
+      "status": "draft"
+    },
+    {
+      "id": "2020-second-nagorno-karabakh-war",
+      "title": {
+        "fr": "Deuxième guerre du Haut-Karabakh",
+        "en": "Second Nagorno-Karabakh War",
+        "de": "Zweiter Bergkarabach-Krieg",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "2020-09-27"},
+      "end": {"date": "2020-11-10"},
+      "summary": {
+        "fr": "Armé de drones turcs et soutenu par Ankara, qui y achemine aussi des mercenaires syriens, l'Azerbaïdjan reprend une grande partie du Haut-Karabakh ; la Russie impose un cessez-le-feu et déploie des soldats.",
+        "en": "Armed with Turkish drones and backed by Ankara, which also sends in Syrian mercenaries, Azerbaijan retakes much of Nagorno-Karabakh; Russia imposes a ceasefire and deploys troops.",
+        "de": "Mit türkischen Drohnen ausgerüstet und von Ankara unterstützt, das auch syrische Söldner schickt, erobert Aserbaidschan einen Großteil Bergkarabachs zurück; Russland erzwingt einen Waffenstillstand und stationiert Truppen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "2016-state-of-emergency-and-presidential-regime"},
+        {"id": "turkiye-regional-power"},
+        {"id": "russia-empire-and-national-question"},
+        {"id": "world-wars"}
+      ],
+      "places": ["nagorno-karabakh"],
+      "status": "draft"
+    },
+    {
+      "id": "1919-turkish-war-of-independence",
+      "title": {
+        "orig": "tr",
+        "tr": "Kurtuluş Savaşı",
+        "fr": "Guerre d'indépendance turque",
+        "en": "Turkish War of Independence",
+        "de": "Türkischer Befreiungskrieg",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "1919-05-19"},
+      "end": {"date": "1923-07-24"},
+      "summary": {
+        "fr": "Depuis l'Anatolie, Mustafa Kemal organise la résistance contre l'occupation alliée et l'invasion grecque, avec des armes et de l'or de la Russie soviétique ; la victoire fait annuler le traité de Sèvres.",
+        "en": "From Anatolia, Mustafa Kemal organises resistance to Allied occupation and the Greek invasion, with arms and gold from Soviet Russia; victory leads to the annulment of the Treaty of Sèvres.",
+        "de": "Von Anatolien aus organisiert Mustafa Kemal den Widerstand gegen die alliierte Besatzung und die griechische Invasion, mit Waffen und Gold aus Sowjetrussland; der Sieg bringt den Vertrag von Sèvres zu Fall.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1919-national-movement-and-war-of-independence"},
+        {"id": "middle-east-resistance-and-liberation"},
+        {"id": "middle-east-states-and-wars"},
+        {"id": "1918-occupation-and-partition"}
+      ],
+      "persons": ["mustafa-kemal-ataturk"],
+      "places": ["ankara"],
+      "status": "draft"
+    },
+    {
+      "id": "1920-founding-of-the-communist-party-of-turkey",
+      "title": {
+        "fr": "Fondation du Parti communiste de Turquie",
+        "en": "Founding of the Communist Party of Turkey",
+        "de": "Gründung der Kommunistischen Partei der Türkei",
+        "draft": ["en", "de"]
+      },
+      "type": "founding",
+      "start": {"date": "1920-09-10"},
+      "summary": {
+        "fr": "Juste après le congrès des peuples de l'Orient, Mustafa Suphi fonde à Bakou le Parti communiste de Turquie, qui veut gagner le mouvement national anatolien à la révolution.",
+        "en": "Just after the Congress of the Peoples of the East, Mustafa Suphi founds the Communist Party of Turkey in Baku, aiming to win the Anatolian national movement to revolution.",
+        "de": "Unmittelbar nach dem Kongress der Völker des Ostens gründet Mustafa Suphi in Baku die Kommunistische Partei der Türkei, die die anatolische Nationalbewegung für die Revolution gewinnen will.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "turkiye-labour-and-left"},
+        {"id": "middle-east-communism-and-ideas"},
+        {"id": "marxism"},
+        {"id": "1919-national-movement-and-war-of-independence"}
+      ],
+      "persons": ["mustafa-suphi"],
+      "places": ["baku"],
+      "organizations": ["communist-party-of-turkey"],
+      "status": "draft"
+    },
+    {
+      "id": "1921-murder-of-mustafa-suphi",
+      "title": {
+        "fr": "Assassinat de Mustafa Suphi",
+        "en": "Murder of Mustafa Suphi",
+        "de": "Ermordung Mustafa Suphis",
+        "draft": ["en", "de"]
+      },
+      "type": "assassination",
+      "start": {"date": "1921-01-28"},
+      "summary": {
+        "fr": "Rentrés en Anatolie, Mustafa Suphi et quatorze dirigeants communistes sont noyés en mer Noire au large de Trabzon ; le pouvoir kémaliste, allié de Moscou, réprime les communistes turcs.",
+        "en": "Having returned to Anatolia, Mustafa Suphi and fourteen communist leaders are drowned in the Black Sea off Trabzon; the Kemalist regime, allied with Moscow, represses the Turkish communists.",
+        "de": "Nach ihrer Rückkehr nach Anatolien werden Mustafa Suphi und vierzehn kommunistische Führer vor Trabzon im Schwarzen Meer ertränkt; die mit Moskau verbündete kemalistische Macht verfolgt die türkischen Kommunisten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "turkiye-labour-and-left"},
+        {"id": "middle-east-communism-and-ideas"},
+        {"id": "middle-east-resistance-and-liberation"},
+        {"id": "1919-national-movement-and-war-of-independence"}
+      ],
+      "persons": ["mustafa-suphi"],
+      "places": ["trabzon"],
+      "organizations": ["communist-party-of-turkey"],
+      "status": "draft"
+    },
+    {
+      "id": "1922-burning-of-smyrna",
+      "title": {
+        "fr": "Incendie de Smyrne",
+        "en": "Burning of Smyrna",
+        "de": "Brand von Smyrna",
+        "draft": ["en", "de"]
+      },
+      "type": "massacre",
+      "start": {"date": "1922-09-13"},
+      "end": {"date": "1922-09-22"},
+      "summary": {
+        "fr": "Après la reprise de la ville par l'armée kémaliste, les quartiers grec et arménien de Smyrne brûlent ; des dizaines de milliers de chrétiens sont tués ou chassés vers la mer.",
+        "en": "After the Kemalist army retakes the city, the Greek and Armenian quarters of Smyrna burn; tens of thousands of Christians are killed or driven to the sea.",
+        "de": "Nach der Rückeroberung der Stadt durch die kemalistische Armee brennen das griechische und das armenische Viertel Smyrnas; Zehntausende Christen werden getötet oder ans Meer getrieben.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1919-turkish-war-of-independence"}, {"id": "middle-east-states-and-wars"}],
+      "places": ["izmir"],
+      "status": "draft"
+    },
+    {
+      "id": "1923-treaty-of-lausanne",
+      "title": {
+        "fr": "Traité de Lausanne",
+        "en": "Treaty of Lausanne",
+        "de": "Vertrag von Lausanne",
+        "draft": ["en", "de"]
+      },
+      "type": "treaty",
+      "start": {"date": "1923-07-24"},
+      "summary": {
+        "fr": "Les Alliés reconnaissent les frontières de la Turquie kémaliste ; le traité entérine l'échange forcé des populations grecque et turque et ignore les Kurdes et les Arméniens.",
+        "en": "The Allies recognise the borders of Kemalist Turkey; the treaty ratifies the forced exchange of the Greek and Turkish populations and ignores the Kurds and the Armenians.",
+        "de": "Die Alliierten erkennen die Grenzen der kemalistischen Türkei an; der Vertrag besiegelt den erzwungenen griechisch-türkischen Bevölkerungsaustausch und übergeht Kurden und Armenier.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1919-national-movement-and-war-of-independence"},
+        {"id": "middle-east-states-and-wars"},
+        {"id": "world-states"},
+        {"id": "1919-interwar-and-second-world-war"}
+      ],
+      "places": ["lausanne"],
+      "status": "draft"
+    },
+    {
+      "id": "1924-abolition-of-the-caliphate",
+      "title": {
+        "fr": "Abolition du califat",
+        "en": "Abolition of the Caliphate",
+        "de": "Abschaffung des Kalifats",
+        "draft": ["en", "de"]
+      },
+      "type": "law",
+      "start": {"date": "1924-03-03"},
+      "summary": {
+        "fr": "La Grande Assemblée nationale de Turquie abolit le califat ottoman et expulse la dynastie : début des réformes laïques autoritaires du kémalisme.",
+        "en": "The Grand National Assembly of Turkey abolishes the Ottoman caliphate and expels the dynasty: start of Kemalism's authoritarian secular reforms.",
+        "de": "Die Große Nationalversammlung der Türkei schafft das osmanische Kalifat ab und verbannt die Dynastie: Beginn der autoritären laizistischen Reformen des Kemalismus.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1923-kemalist-one-party-republic"}, {"id": "middle-east-states-and-wars"}],
+      "persons": ["mustafa-kemal-ataturk"],
+      "places": ["ankara"],
+      "status": "draft"
+    },
+    {
+      "id": "1925-sheikh-said-rebellion",
+      "title": {
+        "fr": "Révolte de Cheikh Saïd",
+        "en": "Sheikh Said rebellion",
+        "de": "Scheich-Said-Aufstand",
+        "draft": ["en", "de"]
+      },
+      "type": "insurrection",
+      "start": {"date": "1925-02-13"},
+      "end": {"date": "1925-04"},
+      "summary": {
+        "fr": "Insurrection kurde menée par un chef religieux naqshbandi contre la république kémaliste ; écrasée par l'armée, elle sert de prétexte à la loi de maintien de l'ordre et à l'interdiction de toute opposition.",
+        "en": "Kurdish insurrection led by a Naqshbandi religious leader against the Kemalist republic; crushed by the army, it serves as a pretext for the Law on the Maintenance of Order and the banning of all opposition.",
+        "de": "Kurdischer Aufstand unter Führung eines Naqschbandi-Scheichs gegen die kemalistische Republik; von der Armee niedergeschlagen, dient er als Vorwand für das Gesetz zur Aufrechterhaltung der Ordnung und das Verbot jeder Opposition.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "turkiye-kurdish-question"},
+        {"id": "middle-east-resistance-and-liberation"},
+        {"id": "1923-kemalist-one-party-republic"}
+      ],
+      "persons": ["sheikh-said"],
+      "places": ["diyarbakir"],
+      "status": "draft"
+    },
+    {
+      "id": "1937-dersim-massacre",
+      "title": {
+        "fr": "Massacre de Dersim",
+        "en": "Dersim massacre",
+        "de": "Massaker von Dersim",
+        "draft": ["en", "de"]
+      },
+      "type": "massacre",
+      "start": {"date": "1937"},
+      "end": {"date": "1938"},
+      "summary": {
+        "fr": "L'armée turque écrase la révolte des Kurdes alévis de Dersim par des bombardements, des gaz et des déportations ; Seyid Rıza est pendu et des dizaines de milliers de personnes sont tuées ou déplacées.",
+        "en": "The Turkish army crushes the revolt of the Alevi Kurds of Dersim with bombing, gas and deportations; Seyid Rıza is hanged and tens of thousands are killed or displaced.",
+        "de": "Die türkische Armee schlägt den Aufstand der alevitischen Kurden von Dersim mit Bombardements, Gas und Deportationen nieder; Seyid Rıza wird gehängt, Zehntausende werden getötet oder vertrieben.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "turkiye-kurdish-question"},
+        {"id": "middle-east-resistance-and-liberation"},
+        {"id": "middle-east-states-and-wars"},
+        {"id": "1923-kemalist-one-party-republic"}
+      ],
+      "persons": ["seyid-riza", "mustafa-kemal-ataturk"],
+      "places": ["tunceli"],
+      "sources": [{"ref": "wp-en-tunceli"}],
+      "status": "draft"
+    },
+    {
+      "id": "1960-turkish-coup",
+      "title": {
+        "fr": "Coup d'État de 1960 en Turquie",
+        "en": "1960 Turkish coup",
+        "de": "Militärputsch von 1960 in der Türkei",
+        "draft": ["en", "de"]
+      },
+      "type": "coup",
+      "start": {"date": "1960-05-27"},
+      "summary": {
+        "fr": "L'armée renverse le gouvernement Menderes, dont le Premier ministre est pendu en 1961 ; elle s'installe comme arbitre de la vie politique turque.",
+        "en": "The army overthrows the Menderes government, whose prime minister is hanged in 1961; it establishes itself as the arbiter of Turkish political life.",
+        "de": "Die Armee stürzt die Regierung Menderes, deren Premierminister 1961 gehängt wird; sie etabliert sich als Schiedsrichter des politischen Lebens der Türkei.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1960-coups-and-rise-of-mass-struggles"}, {"id": "middle-east-states-and-wars"}],
+      "places": ["ankara"],
+      "status": "draft"
+    },
+    {
+      "id": "1970-june-15-16-workers-resistance",
+      "title": {
+        "orig": "tr",
+        "tr": "15-16 Haziran",
+        "fr": "Grande résistance ouvrière des 15 et 16 juin 1970",
+        "en": "Great workers' resistance of 15-16 June 1970",
+        "de": "Großer Arbeiterwiderstand vom 15. und 16. Juni 1970",
+        "draft": ["en", "de"]
+      },
+      "type": "strike",
+      "start": {"date": "1970-06-15"},
+      "end": {"date": "1970-06-16"},
+      "summary": {
+        "fr": "Plus de cent mille ouvriers d'Istanbul et de Kocaeli occupent les rues contre une loi visant la confédération syndicale DİSK ; le gouvernement proclame la loi martiale.",
+        "en": "Over a hundred thousand workers in Istanbul and Kocaeli take to the streets against a law targeting the DİSK union confederation; the government declares martial law.",
+        "de": "Über hunderttausend Arbeiter in Istanbul und Kocaeli gehen gegen ein Gesetz auf die Straße, das sich gegen den Gewerkschaftsbund DİSK richtet; die Regierung verhängt das Kriegsrecht.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "turkiye-labour-and-left"},
+        {"id": "middle-east-labour-and-social-struggles"},
+        {"id": "1960-coups-and-rise-of-mass-struggles"}
+      ],
+      "places": ["istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1977-taksim-square-massacre",
+      "title": {
+        "fr": "Massacre de la place Taksim",
+        "en": "Taksim Square massacre",
+        "de": "Massaker auf dem Taksim-Platz",
+        "draft": ["en", "de"]
+      },
+      "type": "massacre",
+      "start": {"date": "1977-05-01"},
+      "summary": {
+        "fr": "Des tirs sur le rassemblement du 1er Mai de la DİSK, qui réunit des centaines de milliers de personnes, provoquent une panique meurtrière : 34 morts, auteurs jamais jugés.",
+        "en": "Shots fired at DİSK's May Day rally of hundreds of thousands cause a deadly stampede: 34 dead, the perpetrators never tried.",
+        "de": "Schüsse auf die Kundgebung der DİSK zum 1. Mai mit Hunderttausenden Teilnehmern lösen eine tödliche Massenpanik aus: 34 Tote, die Täter wurden nie verurteilt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "turkiye-labour-and-left"},
+        {"id": "middle-east-labour-and-social-struggles"},
+        {"id": "1960-coups-and-rise-of-mass-struggles"}
+      ],
+      "places": ["taksim-square"],
+      "status": "draft"
+    },
+    {
+      "id": "1978-founding-of-the-pkk",
+      "title": {
+        "fr": "Fondation du PKK",
+        "en": "Founding of the PKK",
+        "de": "Gründung der PKK",
+        "draft": ["en", "de"]
+      },
+      "type": "founding",
+      "start": {"date": "1978-11-27"},
+      "summary": {
+        "fr": "Autour d'Abdullah Öcalan, des étudiants kurdes marxistes-léninistes fondent le Parti des travailleurs du Kurdistan, qui vise un Kurdistan indépendant et socialiste.",
+        "en": "Around Abdullah Öcalan, Kurdish Marxist-Leninist students found the Kurdistan Workers' Party, which aims for an independent socialist Kurdistan.",
+        "de": "Um Abdullah Öcalan gründen kurdische marxistisch-leninistische Studenten die Arbeiterpartei Kurdistans, die ein unabhängiges sozialistisches Kurdistan anstrebt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "turkiye-kurdish-question"},
+        {"id": "middle-east-communism-and-ideas"},
+        {"id": "middle-east-resistance-and-liberation"},
+        {"id": "1960-coups-and-rise-of-mass-struggles"}
+      ],
+      "persons": ["abdullah-ocalan"],
+      "organizations": ["pkk"],
+      "status": "draft"
+    },
+    {
+      "id": "1980-turkish-coup",
+      "title": {
+        "fr": "Coup d'État du 12 septembre 1980",
+        "en": "12 September 1980 coup",
+        "de": "Militärputsch vom 12. September 1980",
+        "draft": ["en", "de"]
+      },
+      "type": "coup",
+      "start": {"date": "1980-09-12"},
+      "summary": {
+        "fr": "L'armée du général Evren prend le pouvoir, interdit la DİSK et les partis, arrête des centaines de milliers de personnes et impose la constitution de 1982 et le programme du FMI.",
+        "en": "General Evren's army seizes power, bans DİSK and the parties, arrests hundreds of thousands and imposes the 1982 constitution and the IMF programme.",
+        "de": "Die Armee unter General Evren übernimmt die Macht, verbietet die DİSK und die Parteien, verhaftet Hunderttausende und setzt die Verfassung von 1982 und das IWF-Programm durch.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1980-junta-neoliberalism-and-kurdish-war"},
+        {"id": "middle-east-states-and-wars"},
+        {"id": "middle-east-labour-and-social-struggles"},
+        {"id": "turkiye-labour-and-left"}
+      ],
+      "persons": ["kenan-evren"],
+      "places": ["ankara", "istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "1984-pkk-insurgency",
+      "title": {
+        "fr": "Insurrection du PKK",
+        "en": "PKK insurgency",
+        "de": "PKK-Aufstand",
+        "draft": ["en", "de"]
+      },
+      "type": "war",
+      "start": {"date": "1984-08-15"},
+      "end": {"date": "2025-05-12"},
+      "summary": {
+        "fr": "Le PKK lance la lutte armée contre l'État turc ; la guerre, marquée par la destruction de milliers de villages kurdes, fait environ quarante mille morts jusqu'à l'annonce de la dissolution du PKK en 2025.",
+        "en": "The PKK launches armed struggle against the Turkish state; the war, marked by the destruction of thousands of Kurdish villages, costs some forty thousand lives until the PKK announces its dissolution in 2025.",
+        "de": "Die PKK beginnt den bewaffneten Kampf gegen den türkischen Staat; der von der Zerstörung Tausender kurdischer Dörfer geprägte Krieg fordert rund vierzigtausend Tote, bis die PKK 2025 ihre Auflösung verkündet.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "turkiye-kurdish-question"},
+        {"id": "middle-east-resistance-and-liberation"},
+        {"id": "middle-east-states-and-wars"},
+        {"id": "1980-junta-neoliberalism-and-kurdish-war"}
+      ],
+      "persons": ["abdullah-ocalan"],
+      "places": ["diyarbakir"],
+      "organizations": ["pkk"],
+      "status": "draft"
+    },
+    {
+      "id": "1999-izmit-earthquake",
+      "title": {
+        "fr": "Séisme d'Izmit",
+        "en": "İzmit earthquake",
+        "de": "Erdbeben von İzmit",
+        "draft": ["en", "de"]
+      },
+      "type": "disaster",
+      "start": {"date": "1999-08-17"},
+      "summary": {
+        "fr": "Un séisme dévaste la région industrielle de Marmara et fait plus de 17 000 morts ; les immeubles construits sans contrôle par les promoteurs s'effondrent par milliers.",
+        "en": "An earthquake devastates the industrial Marmara region, killing over 17,000; thousands of buildings put up by developers without inspection collapse.",
+        "de": "Ein Erdbeben verwüstet die Industrieregion Marmara und tötet über 17 000 Menschen; Tausende ohne Kontrolle errichtete Bauträgerhäuser stürzen ein.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1980-junta-neoliberalism-and-kurdish-war"},
+        {"id": "middle-east-economy-and-disasters"}
+      ],
+      "places": ["izmit"],
+      "status": "draft"
+    },
+    {
+      "id": "2013-gezi-park-protests",
+      "title": {
+        "orig": "tr",
+        "tr": "Gezi Parkı protestoları",
+        "fr": "Révolte de Gezi",
+        "en": "Gezi Park protests",
+        "de": "Gezi-Proteste",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2013-05-28"},
+      "end": {"date": "2013-06"},
+      "summary": {
+        "fr": "La défense d'un parc d'Istanbul promis à un centre commercial devient un soulèvement de millions de personnes dans tout le pays contre l'autoritarisme d'Erdoğan.",
+        "en": "The defence of an Istanbul park slated for a shopping mall becomes an uprising of millions across the country against Erdoğan's authoritarianism.",
+        "de": "Die Verteidigung eines Istanbuler Parks, an dessen Stelle ein Einkaufszentrum entstehen soll, wird zu einem landesweiten Aufstand von Millionen gegen Erdoğans Autoritarismus.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "turkiye-labour-and-left"},
+        {"id": "middle-east-labour-and-social-struggles"},
+        {"id": "2002-rise-of-the-akp"}
+      ],
+      "persons": ["recep-tayyip-erdogan"],
+      "places": ["taksim-square"],
+      "status": "draft"
+    },
+    {
+      "id": "2016-turkish-coup-attempt",
+      "title": {
+        "fr": "Tentative de coup d'État de 2016 en Turquie",
+        "en": "2016 Turkish coup attempt",
+        "de": "Putschversuch in der Türkei 2016",
+        "draft": ["en", "de"]
+      },
+      "type": "coup",
+      "start": {"date": "2016-07-15"},
+      "summary": {
+        "fr": "L'échec d'un putsch militaire attribué à la confrérie Gülen sert à Erdoğan de prétexte à l'état d'urgence et à la révocation ou l'arrestation de plus de cent cinquante mille personnes.",
+        "en": "The failure of a military putsch blamed on the Gülen movement gives Erdoğan a pretext for a state of emergency and the dismissal or arrest of over a hundred and fifty thousand people.",
+        "de": "Das Scheitern eines der Gülen-Bewegung zugeschriebenen Militärputsches dient Erdoğan als Vorwand für den Ausnahmezustand und die Entlassung oder Verhaftung von über hundertfünfzigtausend Menschen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "2016-state-of-emergency-and-presidential-regime"},
+        {"id": "middle-east-states-and-wars"}
+      ],
+      "persons": ["recep-tayyip-erdogan"],
+      "places": ["ankara", "istanbul"],
+      "status": "draft"
+    },
+    {
+      "id": "2023-turkey-syria-earthquakes",
+      "title": {
+        "fr": "Séismes de Turquie et de Syrie",
+        "en": "Turkey-Syria earthquakes",
+        "de": "Erdbeben in der Türkei und Syrien",
+        "draft": ["en", "de"]
+      },
+      "type": "disaster",
+      "start": {"date": "2023-02-06"},
+      "summary": {
+        "fr": "Deux séismes frappent le sud-est de la Turquie et le nord de la Syrie et font plus de cinquante mille morts ; l'effondrement d'immeubles amnistiés par le pouvoir révèle la corruption du BTP.",
+        "en": "Two earthquakes strike south-eastern Turkey and northern Syria, killing over fifty thousand; the collapse of buildings amnestied by the government exposes construction-sector corruption.",
+        "de": "Zwei Erdbeben treffen den Südosten der Türkei und den Norden Syriens und töten über fünfzigtausend Menschen; der Einsturz von der Regierung amnestierter Gebäude enthüllt die Korruption im Bausektor.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "2016-state-of-emergency-and-presidential-regime"},
+        {"id": "middle-east-economy-and-disasters"}
+      ],
+      "places": ["kahramanmaras", "aleppo"],
+      "status": "draft"
+    },
+    {
+      "id": "2025-protests-after-imamoglu-arrest",
+      "title": {
+        "fr": "Manifestations après l'arrestation d'İmamoğlu",
+        "en": "Protests after İmamoğlu's arrest",
+        "de": "Proteste nach der Verhaftung İmamoğlus",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2025-03-19"},
+      "end": {"date": "2025-04"},
+      "summary": {
+        "fr": "L'arrestation du maire d'Istanbul, principal rival d'Erdoğan, provoque les plus grandes manifestations depuis Gezi, portées par les étudiants, et des boycotts ; des milliers d'arrestations.",
+        "en": "The arrest of the mayor of Istanbul, Erdoğan's main rival, sparks the largest protests since Gezi, driven by students, and boycotts; thousands are arrested.",
+        "de": "Die Verhaftung des Istanbuler Bürgermeisters, Erdoğans wichtigsten Rivalen, löst die größten Proteste seit Gezi aus, getragen von Studierenden, und Boykotte; Tausende Festnahmen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "turkiye-labour-and-left"},
+        {"id": "middle-east-labour-and-social-struggles"},
+        {"id": "2016-state-of-emergency-and-presidential-regime"}
+      ],
+      "persons": ["ekrem-imamoglu", "recep-tayyip-erdogan"],
+      "places": ["istanbul"],
+      "status": "draft"
+    }
+  ]
+}

@@ -4563,6 +4563,78 @@
       "provenance": {"by": "claude", "date": "2026-12-01"},
       "justification": "Après l'accord de Paris (2017, puis 2025), Washington quitte la convention-cadre sur le climat elle-même.",
       "sources": [{"ref": "pbs-2026-01-07-us-leaves-66-organizations"}]
+    },
+    {
+      "id": "1875-ottoman-default-leads-to-1881-ottoman-public-debt-administration",
+      "from": "node:1875-ottoman-default",
+      "to": "node:1881-ottoman-public-debt-administration",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-02"},
+      "justification": "La faillite de 1875 aboutit à la mise sous tutelle de la dette ottomane par les créanciers européens."
+    },
+    {
+      "id": "1876-april-uprising-leads-to-1877-russo-turkish-war",
+      "from": "node:1876-april-uprising",
+      "to": "node:1877-russo-turkish-war",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-02"},
+      "justification": "La répression de l'insurrection bulgare sert à la Russie de justification pour entrer en guerre."
+    },
+    {
+      "id": "1878-congress-of-berlin-reaction-to-1878-treaty-of-san-stefano",
+      "from": "node:1878-congress-of-berlin",
+      "to": "node:1878-treaty-of-san-stefano",
+      "type": "reaction_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-02"},
+      "justification": "Les puissances réunies à Berlin révisent le traité imposé par la Russie à San Stefano."
+    },
+    {
+      "id": "1909-31-march-incident-leads-to-1909-adana-massacre",
+      "from": "node:1909-31-march-incident",
+      "to": "node:1909-adana-massacre",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-02"},
+      "justification": "La mutinerie d'Istanbul ranime l'hostilité contre les Arméniens et précède les tueries d'Adana."
+    },
+    {
+      "id": "1919-greek-landing-at-smyrna-leads-to-1919-turkish-war-of-independence",
+      "from": "node:1919-greek-landing-at-smyrna",
+      "to": "node:1919-turkish-war-of-independence",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-02"},
+      "justification": "Le débarquement grec à Smyrne donne l'élan au mouvement national lancé quatre jours plus tard."
+    },
+    {
+      "id": "1925-law-on-the-maintenance-of-order-reaction-to-1925-sheikh-said-rebellion",
+      "from": "node:1925-law-on-the-maintenance-of-order",
+      "to": "node:1925-sheikh-said-rebellion",
+      "type": "reaction_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-02"},
+      "justification": "La loi est votée pour réprimer la révolte de Cheikh Saïd, puis étendue à toute opposition."
+    },
+    {
+      "id": "1978-maras-massacre-leads-to-1980-turkish-coup",
+      "from": "node:1978-maras-massacre",
+      "to": "node:1980-turkish-coup",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-02"},
+      "justification": "La loi martiale proclamée après Maraş ouvre la voie à la prise du pouvoir par l'armée."
+    },
+    {
+      "id": "2016-turkish-coup-attempt-leads-to-2017-constitutional-referendum",
+      "from": "node:2016-turkish-coup-attempt",
+      "to": "node:2017-constitutional-referendum",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-02"},
+      "justification": "L'état d'urgence décrété après le putsch manqué encadre le référendum sur le régime présidentiel."
     }
   ]
 }

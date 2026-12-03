@@ -184,122 +184,6 @@
       }
     },
     {
-      "id": "1793-nizam-i-cedid",
-      "title": {
-        "orig": "tr",
-        "tr": "Nizâm-ı Cedîd",
-        "fr": "Nizam-ı Cedid, l'armée nouvelle de Sélim III",
-        "en": "Nizam-i Cedid, Selim III's New Order",
-        "de": "Nizam-ı Cedid, die Neue Ordnung Selims III.",
-        "draft": ["en", "de"]
-      },
-      "type": "period",
-      "start": {"date": "1793"},
-      "end": {"date": "1807-05-29"},
-      "summary": {
-        "fr": "Le sultan Sélim III crée une armée à l'européenne et de nouveaux impôts pour la financer ; une révolte des janissaires le renverse en 1807.",
-        "en": "Sultan Selim III creates a European-style army and new taxes to pay for it; a Janissary revolt overthrows him in 1807.",
-        "de": "Sultan Selim III. schafft ein Heer nach europäischem Vorbild und neue Steuern zu dessen Finanzierung; ein Janitscharenaufstand stürzt ihn 1807.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-states-and-wars"}],
-      "persons": ["selim-iii"],
-      "places": ["istanbul"],
-      "status": "draft"
-    },
-    {
-      "id": "1821-greek-war-of-independence",
-      "title": {
-        "fr": "Guerre d'indépendance grecque",
-        "en": "Greek War of Independence",
-        "de": "Griechischer Unabhängigkeitskrieg",
-        "draft": ["en", "de"]
-      },
-      "type": "war",
-      "start": {"date": "1821-03"},
-      "end": {"date": "1829-09-14"},
-      "summary": {
-        "fr": "Soulèvement des Grecs contre l'Empire ottoman ; l'intervention britannique, française et russe (Navarin, 1827) impose l'indépendance d'un petit royaume grec et ouvre le démembrement de l'empire.",
-        "en": "Greek uprising against the Ottoman Empire; British, French and Russian intervention (Navarino, 1827) imposes the independence of a small Greek kingdom and opens the dismemberment of the empire.",
-        "de": "Aufstand der Griechen gegen das Osmanische Reich; das Eingreifen Großbritanniens, Frankreichs und Russlands (Navarino, 1827) erzwingt die Unabhängigkeit eines kleinen griechischen Königreichs und leitet die Zerstückelung des Reiches ein.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-states-and-wars"}, {"id": "middle-east-resistance-and-liberation"}],
-      "persons": ["mahmud-ii"],
-      "status": "draft"
-    },
-    {
-      "id": "1826-auspicious-incident",
-      "title": {
-        "orig": "tr",
-        "tr": "Vaka-i Hayriye",
-        "fr": "Abolition des janissaires",
-        "en": "Abolition of the Janissaries",
-        "de": "Auflösung der Janitscharen",
-        "draft": ["en", "de"]
-      },
-      "aliases": ["Événement bienheureux"],
-      "type": "massacre",
-      "start": {"date": "1826-06-15"},
-      "summary": {
-        "fr": "Mahmoud II fait massacrer les janissaires révoltés à Istanbul et dissout leur corps, levant le principal obstacle à la centralisation militaire et administrative de l'empire.",
-        "en": "Mahmud II has the rebellious Janissaries massacred in Istanbul and dissolves their corps, removing the main obstacle to the military and administrative centralisation of the empire.",
-        "de": "Mahmud II. lässt die aufständischen Janitscharen in Istanbul niedermetzeln und löst ihr Korps auf; damit fällt das Haupthindernis für die militärische und administrative Zentralisierung des Reiches.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-states-and-wars"}],
-      "persons": ["mahmud-ii"],
-      "places": ["istanbul"],
-      "status": "draft"
-    },
-    {
-      "id": "1838-treaty-of-balta-liman",
-      "title": {
-        "fr": "Traité de Balta Liman",
-        "en": "Treaty of Balta Liman",
-        "de": "Vertrag von Balta Liman",
-        "draft": ["en", "de"]
-      },
-      "type": "treaty",
-      "start": {"date": "1838-08-16"},
-      "summary": {
-        "fr": "Traité commercial anglo-ottoman qui abolit les monopoles d'État et fixe de très faibles droits de douane : il ouvre l'empire aux produits industriels britanniques et ruine une partie de l'artisanat local.",
-        "en": "Anglo-Ottoman commercial treaty abolishing state monopolies and setting very low customs duties: it opens the empire to British manufactures and ruins part of local handicrafts.",
-        "de": "Britisch-osmanischer Handelsvertrag, der staatliche Monopole abschafft und sehr niedrige Zölle festlegt: Er öffnet das Reich britischen Industriewaren und ruiniert einen Teil des einheimischen Handwerks.",
-        "draft": ["en", "de"]
-      },
-      "parents": [
-        {"id": "middle-east-economy-and-disasters"},
-        {"id": "middle-east-imperialism"},
-        {"id": "united-kingdom-empire"}
-      ],
-      "places": ["istanbul"],
-      "status": "draft"
-    },
-    {
-      "id": "1839-tanzimat",
-      "title": {
-        "orig": "tr",
-        "tr": "Tanzimat",
-        "fr": "Tanzimat",
-        "en": "Tanzimat",
-        "de": "Tanzimat",
-        "draft": ["en", "de"]
-      },
-      "type": "period",
-      "start": {"date": "1839-11-03"},
-      "end": {"date": "1876-12-23"},
-      "summary": {
-        "fr": "Ère de réformes ouverte par l'édit de Gülhane : égalité juridique des sujets, conscription, cadastre et codes inspirés de l'Europe, sous la pression des puissances et des créanciers.",
-        "en": "Era of reforms opened by the Edict of Gülhane: legal equality of subjects, conscription, land registry and European-inspired codes, under pressure from the powers and creditors.",
-        "de": "Durch das Edikt von Gülhane eröffnete Reformära: rechtliche Gleichheit der Untertanen, Wehrpflicht, Kataster und europäisch inspirierte Gesetzbücher, unter dem Druck der Mächte und Gläubiger.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-states-and-wars"}],
-      "places": ["istanbul"],
-      "status": "draft"
-    },
-    {
       "id": "1840-convention-of-london",
       "title": {
         "fr": "Convention de Londres de 1840",
@@ -318,7 +202,8 @@
       "parents": [
         {"id": "middle-east-imperialism"},
         {"id": "middle-east-states-and-wars"},
-        {"id": "united-kingdom-empire"}
+        {"id": "united-kingdom-empire"},
+        {"id": "1839-tanzimat"}
       ],
       "persons": ["muhammad-ali-of-egypt"],
       "places": ["london", "beirut"],
@@ -341,7 +226,11 @@
         "de": "Der Konflikt zwischen maronitischen Bauern und drusischen Notabeln mündet in die Ermordung Tausender Christen im Libanon und in Damaskus; Frankreich landet Truppen und erzwingt eine Autonomie des Libanongebirges.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "middle-east-states-and-wars"}, {"id": "middle-east-imperialism"}],
+      "parents": [
+        {"id": "middle-east-states-and-wars"},
+        {"id": "middle-east-imperialism"},
+        {"id": "1839-tanzimat"}
+      ],
       "places": ["mount-lebanon", "damascus"],
       "status": "draft"
     },
@@ -397,50 +286,6 @@
       "status": "draft"
     },
     {
-      "id": "1876-ottoman-constitution",
-      "title": {
-        "orig": "tr",
-        "tr": "Kânûn-ı Esâsî",
-        "fr": "Première Constitution ottomane",
-        "en": "First Ottoman Constitution",
-        "de": "Erste osmanische Verfassung",
-        "draft": ["en", "de"]
-      },
-      "type": "law",
-      "start": {"date": "1876-12-23"},
-      "end": {"date": "1878-02-14"},
-      "summary": {
-        "fr": "Les réformateurs imposent une constitution et un parlement ; dès 1878, Abdülhamid II suspend le parlement, dont le rétablissement deviendra le mot d'ordre des Jeunes-Turcs.",
-        "en": "The reformers impose a constitution and a parliament; in 1878 Abdul Hamid II suspends parliament, whose restoration becomes the Young Turks' watchword.",
-        "de": "Die Reformer setzen eine Verfassung und ein Parlament durch; 1878 setzt Abdülhamid II. das Parlament aus, dessen Wiederherstellung zur Losung der Jungtürken wird.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-states-and-wars"}],
-      "persons": ["abdulhamid-ii"],
-      "places": ["istanbul"],
-      "status": "draft"
-    },
-    {
-      "id": "1881-ottoman-public-debt-administration",
-      "title": {
-        "fr": "Administration de la dette publique ottomane",
-        "en": "Ottoman Public Debt Administration",
-        "de": "Osmanische Staatsschuldenverwaltung",
-        "draft": ["en", "de"]
-      },
-      "type": "monetary",
-      "start": {"date": "1881-12-20"},
-      "summary": {
-        "fr": "Après la banqueroute de 1875, le décret de Mouharrem confie à un conseil de créanciers européens la perception de plusieurs impôts : l'empire passe sous tutelle financière.",
-        "en": "After the bankruptcy of 1875, the Decree of Muharrem hands over the collection of several taxes to a council of European creditors: the empire comes under financial control.",
-        "de": "Nach dem Staatsbankrott von 1875 überträgt das Muharrem-Dekret die Erhebung mehrerer Steuern einem Rat europäischer Gläubiger: Das Reich gerät unter Finanzaufsicht.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-economy-and-disasters"}, {"id": "middle-east-imperialism"}],
-      "places": ["istanbul"],
-      "status": "draft"
-    },
-    {
       "id": "1882-first-aliyah",
       "title": {
         "fr": "Première vague de colonisation sioniste",
@@ -484,27 +329,6 @@
       "status": "draft"
     },
     {
-      "id": "1889-founding-of-the-committee-of-union-and-progress",
-      "title": {
-        "fr": "Fondation du Comité Union et Progrès",
-        "en": "Founding of the Committee of Union and Progress",
-        "de": "Gründung des Komitees für Einheit und Fortschritt",
-        "draft": ["en", "de"]
-      },
-      "type": "founding",
-      "start": {"date": "1889"},
-      "summary": {
-        "fr": "Des étudiants de l'école de médecine militaire d'Istanbul fondent une société secrète pour rétablir la constitution ; elle deviendra le parti des Jeunes-Turcs.",
-        "en": "Students at the Istanbul military medical school found a secret society to restore the constitution; it becomes the Young Turks' party.",
-        "de": "Studenten der Militärmedizinschule in Istanbul gründen einen Geheimbund zur Wiederherstellung der Verfassung; daraus wird die Partei der Jungtürken.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-communism-and-ideas"}, {"id": "middle-east-states-and-wars"}],
-      "places": ["istanbul"],
-      "organizations": ["committee-of-union-and-progress"],
-      "status": "draft"
-    },
-    {
       "id": "1891-tobacco-protest",
       "title": {
         "orig": "fa",
@@ -528,28 +352,6 @@
         {"id": "middle-east-labour-and-social-struggles"}
       ],
       "places": ["tehran"],
-      "status": "draft"
-    },
-    {
-      "id": "1894-hamidian-massacres",
-      "title": {
-        "fr": "Massacres hamidiens",
-        "en": "Hamidian massacres",
-        "de": "Hamidische Massaker",
-        "draft": ["en", "de"]
-      },
-      "type": "massacre",
-      "start": {"date": "1894"},
-      "end": {"date": "1896"},
-      "summary": {
-        "fr": "Sous Abdülhamid II, troupes et irréguliers kurdes massacrent des dizaines de milliers d'Arméniens en Anatolie orientale et à Istanbul en réponse aux revendications arméniennes de réformes.",
-        "en": "Under Abdul Hamid II, troops and Kurdish irregulars massacre tens of thousands of Armenians in eastern Anatolia and Istanbul in response to Armenian demands for reform.",
-        "de": "Unter Abdülhamid II. ermorden Truppen und kurdische Irreguläre in Ostanatolien und Istanbul Zehntausende Armenier als Antwort auf armenische Reformforderungen.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-states-and-wars"}, {"id": "middle-east-resistance-and-liberation"}],
-      "persons": ["abdulhamid-ii"],
-      "places": ["istanbul"],
       "status": "draft"
     },
     {
@@ -730,142 +532,6 @@
       "status": "draft"
     },
     {
-      "id": "1908-young-turk-revolution",
-      "title": {
-        "fr": "Révolution jeune-turque",
-        "en": "Young Turk Revolution",
-        "de": "Jungtürkische Revolution",
-        "draft": ["en", "de"]
-      },
-      "type": "revolution",
-      "start": {"date": "1908-07-23"},
-      "summary": {
-        "fr": "Soulèvement des officiers du Comité Union et Progrès en Macédoine : Abdülhamid II doit rétablir la constitution de 1876. Le Comité finit par confisquer le pouvoir et instaurer une dictature en 1913.",
-        "en": "Uprising by Committee of Union and Progress officers in Macedonia: Abdul Hamid II has to restore the 1876 constitution. The Committee eventually seizes power and sets up a dictatorship in 1913.",
-        "de": "Aufstand der Offiziere des Komitees für Einheit und Fortschritt in Makedonien: Abdülhamid II. muss die Verfassung von 1876 wiederherstellen. Das Komitee reißt schließlich die Macht an sich und errichtet 1913 eine Diktatur.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-labour-and-social-struggles"}, {"id": "middle-east-states-and-wars"}],
-      "persons": ["abdulhamid-ii", "enver-pasha"],
-      "places": ["thessaloniki", "istanbul"],
-      "organizations": ["committee-of-union-and-progress"],
-      "status": "draft"
-    },
-    {
-      "id": "1908-ottoman-strike-wave",
-      "title": {
-        "fr": "Vague de grèves ottomane de 1908",
-        "en": "Ottoman strike wave of 1908",
-        "de": "Osmanische Streikwelle von 1908",
-        "draft": ["en", "de"]
-      },
-      "type": "strike",
-      "start": {"date": "1908-08"},
-      "end": {"date": "1908-10"},
-      "summary": {
-        "fr": "La révolution libère une vague de plus d'une centaine de grèves dans les ports, les chemins de fer et les manufactures ; le nouveau pouvoir y répond par une loi qui interdit les syndicats dans les services publics.",
-        "en": "The revolution unleashes a wave of over a hundred strikes in ports, railways and factories; the new regime responds with a law banning unions in public services.",
-        "de": "Die Revolution entfesselt eine Welle von über hundert Streiks in Häfen, Eisenbahnen und Manufakturen; die neue Macht antwortet mit einem Gesetz, das Gewerkschaften im öffentlichen Dienst verbietet.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-labour-and-social-struggles"}, {"id": "1908-young-turk-revolution"}],
-      "places": ["istanbul", "thessaloniki", "izmir"],
-      "status": "draft"
-    },
-    {
-      "id": "1909-founding-of-the-socialist-workers-federation",
-      "title": {
-        "fr": "Fondation de la Fédération socialiste ouvrière de Salonique",
-        "en": "Founding of the Socialist Workers' Federation of Salonica",
-        "de": "Gründung der Sozialistischen Arbeiterföderation Saloniki",
-        "draft": ["en", "de"]
-      },
-      "type": "founding",
-      "start": {"date": "1909"},
-      "summary": {
-        "fr": "Autour d'Abraham Benaroya, des ouvriers juifs, bulgares, grecs et turcs de Salonique fondent une organisation socialiste multinationale, liée à la IIe Internationale.",
-        "en": "Around Abraham Benaroya, Jewish, Bulgarian, Greek and Turkish workers in Salonica found a multinational socialist organisation linked to the Second International.",
-        "de": "Um Abraham Benaroya gründen jüdische, bulgarische, griechische und türkische Arbeiter in Saloniki eine multinationale sozialistische Organisation, die der Zweiten Internationale nahesteht.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-communism-and-ideas"}, {"id": "middle-east-labour-and-social-struggles"}],
-      "persons": ["abraham-benaroya"],
-      "places": ["thessaloniki"],
-      "organizations": ["socialist-workers-federation-salonica"],
-      "status": "draft"
-    },
-    {
-      "id": "1912-balkan-wars",
-      "title": {
-        "fr": "Guerres balkaniques",
-        "en": "Balkan Wars",
-        "de": "Balkankriege",
-        "draft": ["en", "de"]
-      },
-      "type": "war",
-      "start": {"date": "1912-10-08"},
-      "end": {"date": "1913-08-10"},
-      "summary": {
-        "fr": "La Serbie, la Bulgarie, la Grèce et le Monténégro chassent les Ottomans de presque toute l'Europe, puis se disputent le butin ; l'empire perd la Macédoine et Salonique.",
-        "en": "Serbia, Bulgaria, Greece and Montenegro drive the Ottomans out of almost all of Europe, then fight over the spoils; the empire loses Macedonia and Salonica.",
-        "de": "Serbien, Bulgarien, Griechenland und Montenegro vertreiben die Osmanen aus fast ganz Europa und streiten dann um die Beute; das Reich verliert Makedonien und Saloniki.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-states-and-wars"}],
-      "places": ["thessaloniki"],
-      "status": "draft"
-    },
-    {
-      "id": "1914-ottoman-empire-in-the-first-world-war",
-      "title": {
-        "fr": "L'Empire ottoman dans la Première Guerre mondiale",
-        "en": "The Ottoman Empire in the First World War",
-        "de": "Das Osmanische Reich im Ersten Weltkrieg",
-        "draft": ["en", "de"]
-      },
-      "type": "war",
-      "start": {"date": "1914-10-29"},
-      "end": {"date": "1918-10-30"},
-      "summary": {
-        "fr": "Le triumvirat jeune-turc engage l'empire aux côtés de l'Allemagne ; fronts du Caucase, des Détroits, de Mésopotamie et de Palestine, génocide arménien et famines, jusqu'à l'armistice de Moudros.",
-        "en": "The Young Turk triumvirate takes the empire into the war on Germany's side; fronts in the Caucasus, the Straits, Mesopotamia and Palestine, the Armenian genocide and famines, until the Armistice of Mudros.",
-        "de": "Das jungtürkische Triumvirat führt das Reich an der Seite Deutschlands in den Krieg; Fronten im Kaukasus, an den Meerengen, in Mesopotamien und Palästina, Völkermord an den Armeniern und Hungersnöte bis zum Waffenstillstand von Moudros.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-states-and-wars"}, {"id": "1914-first-world-war"}],
-      "persons": ["enver-pasha", "talat-pasha"],
-      "places": ["istanbul"],
-      "status": "draft"
-    },
-    {
-      "id": "1915-gallipoli-campaign",
-      "title": {
-        "fr": "Bataille des Dardanelles",
-        "en": "Gallipoli campaign",
-        "de": "Schlacht von Gallipoli",
-        "draft": ["en", "de"]
-      },
-      "aliases": ["Gallipoli", "Çanakkale"],
-      "type": "battle",
-      "start": {"date": "1915-02-19"},
-      "end": {"date": "1916-01-09"},
-      "summary": {
-        "fr": "L'Entente tente de forcer les Détroits pour prendre Istanbul ; après le débarquement d'avril et des mois de tranchées, elle se retire. Environ un demi-million de morts et de blessés des deux côtés.",
-        "en": "The Entente tries to force the Straits and take Istanbul; after the April landings and months of trench warfare it withdraws. Around half a million dead and wounded on both sides.",
-        "de": "Die Entente versucht, die Meerengen zu erzwingen und Istanbul einzunehmen; nach den Landungen im April und monatelangem Grabenkrieg zieht sie sich zurück. Rund eine halbe Million Tote und Verwundete auf beiden Seiten.",
-        "draft": ["en", "de"]
-      },
-      "parents": [
-        {"id": "1914-ottoman-empire-in-the-first-world-war"},
-        {"id": "1914-first-world-war-and-red-clydeside"},
-        {"id": "1914-great-war-and-sacred-union"}
-      ],
-      "shared": true,
-      "persons": ["mustafa-kemal-ataturk"],
-      "places": ["gallipoli-peninsula"],
-      "status": "draft"
-    },
-    {
       "id": "1915-great-famine-of-mount-lebanon",
       "title": {
         "fr": "Grande famine du Mont-Liban",
@@ -937,7 +603,8 @@
       },
       "parents": [
         {"id": "middle-east-resistance-and-liberation"},
-        {"id": "1914-ottoman-empire-in-the-first-world-war"}
+        {"id": "1914-ottoman-empire-in-the-first-world-war"},
+        {"id": "ottoman-empire-subject-peoples"}
       ],
       "persons": ["hussein-bin-ali", "faisal-i-of-iraq"],
       "places": ["mecca", "damascus"],
@@ -991,50 +658,6 @@
       "status": "draft"
     },
     {
-      "id": "1918-armistice-of-mudros",
-      "title": {
-        "fr": "Armistice de Moudros",
-        "en": "Armistice of Mudros",
-        "de": "Waffenstillstand von Moudros",
-        "draft": ["en", "de"]
-      },
-      "type": "treaty",
-      "start": {"date": "1918-10-30"},
-      "summary": {
-        "fr": "L'Empire ottoman capitule ; les Alliés occupent les Détroits puis Istanbul et se partagent ses dépouilles, tandis que les dirigeants jeunes-turcs s'enfuient.",
-        "en": "The Ottoman Empire capitulates; the Allies occupy the Straits and then Istanbul and divide up its remains, while the Young Turk leaders flee.",
-        "de": "Das Osmanische Reich kapituliert; die Alliierten besetzen die Meerengen und dann Istanbul und teilen seine Überreste unter sich auf, während die jungtürkischen Führer fliehen.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-states-and-wars"}, {"id": "1914-ottoman-empire-in-the-first-world-war"}],
-      "places": ["istanbul"],
-      "status": "draft"
-    },
-    {
-      "id": "1919-turkish-war-of-independence",
-      "title": {
-        "orig": "tr",
-        "tr": "Kurtuluş Savaşı",
-        "fr": "Guerre d'indépendance turque",
-        "en": "Turkish War of Independence",
-        "de": "Türkischer Befreiungskrieg",
-        "draft": ["en", "de"]
-      },
-      "type": "war",
-      "start": {"date": "1919-05-19"},
-      "end": {"date": "1923-07-24"},
-      "summary": {
-        "fr": "Depuis l'Anatolie, Mustafa Kemal organise la résistance contre l'occupation alliée et l'invasion grecque, avec des armes et de l'or de la Russie soviétique ; la victoire fait annuler le traité de Sèvres.",
-        "en": "From Anatolia, Mustafa Kemal organises resistance to Allied occupation and the Greek invasion, with arms and gold from Soviet Russia; victory leads to the annulment of the Treaty of Sèvres.",
-        "de": "Von Anatolien aus organisiert Mustafa Kemal den Widerstand gegen die alliierte Besatzung und die griechische Invasion, mit Waffen und Gold aus Sowjetrussland; der Sieg bringt den Vertrag von Sèvres zu Fall.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-resistance-and-liberation"}, {"id": "middle-east-states-and-wars"}],
-      "persons": ["mustafa-kemal-ataturk"],
-      "places": ["ankara"],
-      "status": "draft"
-    },
-    {
       "id": "1920-san-remo-conference",
       "title": {
         "fr": "Conférence de San Remo",
@@ -1051,7 +674,12 @@
         "de": "Die Alliierten vergeben die Mandate: Syrien und Libanon an Frankreich, Irak und Palästina samt Balfour-Deklaration an Großbritannien. Der Völkerbund bestätigt sie 1922.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "middle-east-imperialism"}, {"id": "world-states"}, {"id": "middle-east-palestine"}],
+      "parents": [
+        {"id": "middle-east-imperialism"},
+        {"id": "world-states"},
+        {"id": "middle-east-palestine"},
+        {"id": "1918-occupation-and-partition"}
+      ],
       "places": ["san-remo"],
       "organizations": ["league-of-nations"],
       "status": "draft"
@@ -1154,48 +782,6 @@
       "status": "draft"
     },
     {
-      "id": "1920-treaty-of-sevres",
-      "title": {
-        "fr": "Traité de Sèvres",
-        "en": "Treaty of Sèvres",
-        "de": "Vertrag von Sèvres",
-        "draft": ["en", "de"]
-      },
-      "type": "treaty",
-      "start": {"date": "1920-08-10"},
-      "summary": {
-        "fr": "Le sultan accepte le dépeçage de l'empire : Détroits internationalisés, zones grecque, italienne et française en Anatolie, Arménie indépendante, autonomie kurde. La guerre kémaliste le rend caduc.",
-        "en": "The sultan accepts the carve-up of the empire: internationalised Straits, Greek, Italian and French zones in Anatolia, an independent Armenia, Kurdish autonomy. The Kemalist war renders it void.",
-        "de": "Der Sultan akzeptiert die Zerstückelung des Reiches: internationalisierte Meerengen, griechische, italienische und französische Zonen in Anatolien, ein unabhängiges Armenien, kurdische Autonomie. Der kemalistische Krieg macht ihn hinfällig.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-imperialism"}, {"id": "middle-east-states-and-wars"}],
-      "places": ["sevres"],
-      "status": "draft"
-    },
-    {
-      "id": "1920-founding-of-the-communist-party-of-turkey",
-      "title": {
-        "fr": "Fondation du Parti communiste de Turquie",
-        "en": "Founding of the Communist Party of Turkey",
-        "de": "Gründung der Kommunistischen Partei der Türkei",
-        "draft": ["en", "de"]
-      },
-      "type": "founding",
-      "start": {"date": "1920-09-10"},
-      "summary": {
-        "fr": "Juste après le congrès des peuples de l'Orient, Mustafa Suphi fonde à Bakou le Parti communiste de Turquie, qui veut gagner le mouvement national anatolien à la révolution.",
-        "en": "Just after the Congress of the Peoples of the East, Mustafa Suphi founds the Communist Party of Turkey in Baku, aiming to win the Anatolian national movement to revolution.",
-        "de": "Unmittelbar nach dem Kongress der Völker des Ostens gründet Mustafa Suphi in Baku die Kommunistische Partei der Türkei, die die anatolische Nationalbewegung für die Revolution gewinnen will.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-communism-and-ideas"}, {"id": "marxism"}],
-      "persons": ["mustafa-suphi"],
-      "places": ["baku"],
-      "organizations": ["communist-party-of-turkey"],
-      "status": "draft"
-    },
-    {
       "id": "1920-founding-of-the-histadrut",
       "title": {
         "fr": "Fondation de la Histadrout",
@@ -1221,28 +807,6 @@
       "status": "draft"
     },
     {
-      "id": "1921-murder-of-mustafa-suphi",
-      "title": {
-        "fr": "Assassinat de Mustafa Suphi",
-        "en": "Murder of Mustafa Suphi",
-        "de": "Ermordung Mustafa Suphis",
-        "draft": ["en", "de"]
-      },
-      "type": "assassination",
-      "start": {"date": "1921-01-28"},
-      "summary": {
-        "fr": "Rentrés en Anatolie, Mustafa Suphi et quatorze dirigeants communistes sont noyés en mer Noire au large de Trabzon ; le pouvoir kémaliste, allié de Moscou, réprime les communistes turcs.",
-        "en": "Having returned to Anatolia, Mustafa Suphi and fourteen communist leaders are drowned in the Black Sea off Trabzon; the Kemalist regime, allied with Moscow, represses the Turkish communists.",
-        "de": "Nach ihrer Rückkehr nach Anatolien werden Mustafa Suphi und vierzehn kommunistische Führer vor Trabzon im Schwarzen Meer ertränkt; die mit Moskau verbündete kemalistische Macht verfolgt die türkischen Kommunisten.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-communism-and-ideas"}, {"id": "middle-east-resistance-and-liberation"}],
-      "persons": ["mustafa-suphi"],
-      "places": ["trabzon"],
-      "organizations": ["communist-party-of-turkey"],
-      "status": "draft"
-    },
-    {
       "id": "1921-reza-khan-coup",
       "title": {
         "fr": "Coup d'État de Reza Khan",
@@ -1261,51 +825,6 @@
       "parents": [{"id": "middle-east-states-and-wars"}],
       "persons": ["reza-shah"],
       "places": ["tehran"],
-      "status": "draft"
-    },
-    {
-      "id": "1922-burning-of-smyrna",
-      "title": {
-        "fr": "Incendie de Smyrne",
-        "en": "Burning of Smyrna",
-        "de": "Brand von Smyrna",
-        "draft": ["en", "de"]
-      },
-      "type": "massacre",
-      "start": {"date": "1922-09-13"},
-      "end": {"date": "1922-09-22"},
-      "summary": {
-        "fr": "Après la reprise de la ville par l'armée kémaliste, les quartiers grec et arménien de Smyrne brûlent ; des dizaines de milliers de chrétiens sont tués ou chassés vers la mer.",
-        "en": "After the Kemalist army retakes the city, the Greek and Armenian quarters of Smyrna burn; tens of thousands of Christians are killed or driven to the sea.",
-        "de": "Nach der Rückeroberung der Stadt durch die kemalistische Armee brennen das griechische und das armenische Viertel Smyrnas; Zehntausende Christen werden getötet oder ans Meer getrieben.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-states-and-wars"}, {"id": "1919-turkish-war-of-independence"}],
-      "places": ["izmir"],
-      "status": "draft"
-    },
-    {
-      "id": "1923-treaty-of-lausanne",
-      "title": {
-        "fr": "Traité de Lausanne",
-        "en": "Treaty of Lausanne",
-        "de": "Vertrag von Lausanne",
-        "draft": ["en", "de"]
-      },
-      "type": "treaty",
-      "start": {"date": "1923-07-24"},
-      "summary": {
-        "fr": "Les Alliés reconnaissent les frontières de la Turquie kémaliste ; le traité entérine l'échange forcé des populations grecque et turque et ignore les Kurdes et les Arméniens.",
-        "en": "The Allies recognise the borders of Kemalist Turkey; the treaty ratifies the forced exchange of the Greek and Turkish populations and ignores the Kurds and the Armenians.",
-        "de": "Die Alliierten erkennen die Grenzen der kemalistischen Türkei an; der Vertrag besiegelt den erzwungenen griechisch-türkischen Bevölkerungsaustausch und übergeht Kurden und Armenier.",
-        "draft": ["en", "de"]
-      },
-      "parents": [
-        {"id": "middle-east-states-and-wars"},
-        {"id": "world-states"},
-        {"id": "1919-interwar-and-second-world-war"}
-      ],
-      "places": ["lausanne"],
       "status": "draft"
     },
     {
@@ -1330,27 +849,6 @@
       "status": "draft"
     },
     {
-      "id": "1924-abolition-of-the-caliphate",
-      "title": {
-        "fr": "Abolition du califat",
-        "en": "Abolition of the Caliphate",
-        "de": "Abschaffung des Kalifats",
-        "draft": ["en", "de"]
-      },
-      "type": "law",
-      "start": {"date": "1924-03-03"},
-      "summary": {
-        "fr": "La Grande Assemblée nationale de Turquie abolit le califat ottoman et expulse la dynastie : début des réformes laïques autoritaires du kémalisme.",
-        "en": "The Grand National Assembly of Turkey abolishes the Ottoman caliphate and expels the dynasty: start of Kemalism's authoritarian secular reforms.",
-        "de": "Die Große Nationalversammlung der Türkei schafft das osmanische Kalifat ab und verbannt die Dynastie: Beginn der autoritären laizistischen Reformen des Kemalismus.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-states-and-wars"}],
-      "persons": ["mustafa-kemal-ataturk"],
-      "places": ["ankara"],
-      "status": "draft"
-    },
-    {
       "id": "1924-founding-of-the-lebanese-communist-party",
       "title": {
         "fr": "Fondation du Parti communiste libanais",
@@ -1369,28 +867,6 @@
       "parents": [{"id": "middle-east-communism-and-ideas"}],
       "places": ["beirut"],
       "organizations": ["lebanese-communist-party"],
-      "status": "draft"
-    },
-    {
-      "id": "1925-sheikh-said-rebellion",
-      "title": {
-        "fr": "Révolte de Cheikh Saïd",
-        "en": "Sheikh Said rebellion",
-        "de": "Scheich-Said-Aufstand",
-        "draft": ["en", "de"]
-      },
-      "type": "insurrection",
-      "start": {"date": "1925-02-13"},
-      "end": {"date": "1925-04"},
-      "summary": {
-        "fr": "Insurrection kurde menée par un chef religieux naqshbandi contre la république kémaliste ; écrasée par l'armée, elle sert de prétexte à la loi de maintien de l'ordre et à l'interdiction de toute opposition.",
-        "en": "Kurdish insurrection led by a Naqshbandi religious leader against the Kemalist republic; crushed by the army, it serves as a pretext for the Law on the Maintenance of Order and the banning of all opposition.",
-        "de": "Kurdischer Aufstand unter Führung eines Naqschbandi-Scheichs gegen die kemalistische Republik; von der Armee niedergeschlagen, dient er als Vorwand für das Gesetz zur Aufrechterhaltung der Ordnung und das Verbot jeder Opposition.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-resistance-and-liberation"}],
-      "persons": ["sheikh-said"],
-      "places": ["diyarbakir"],
       "status": "draft"
     },
     {
@@ -1585,29 +1061,6 @@
       "parents": [{"id": "middle-east-communism-and-ideas"}],
       "places": ["baghdad", "basra"],
       "organizations": ["iraqi-communist-party"],
-      "status": "draft"
-    },
-    {
-      "id": "1937-dersim-massacre",
-      "title": {
-        "fr": "Massacre de Dersim",
-        "en": "Dersim massacre",
-        "de": "Massaker von Dersim",
-        "draft": ["en", "de"]
-      },
-      "type": "massacre",
-      "start": {"date": "1937"},
-      "end": {"date": "1938"},
-      "summary": {
-        "fr": "L'armée turque écrase la révolte des Kurdes alévis de Dersim par des bombardements, des gaz et des déportations ; Seyid Rıza est pendu et des dizaines de milliers de personnes sont tuées ou déplacées.",
-        "en": "The Turkish army crushes the revolt of the Alevi Kurds of Dersim with bombing, gas and deportations; Seyid Rıza is hanged and tens of thousands are killed or displaced.",
-        "de": "Die türkische Armee schlägt den Aufstand der alevitischen Kurden von Dersim mit Bombardements, Gas und Deportationen nieder; Seyid Rıza wird gehängt, Zehntausende werden getötet oder vertrieben.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-resistance-and-liberation"}, {"id": "middle-east-states-and-wars"}],
-      "persons": ["seyid-riza", "mustafa-kemal-ataturk"],
-      "places": ["tunceli"],
-      "sources": [{"ref": "wp-en-tunceli"}],
       "status": "draft"
     },
     {
@@ -2271,26 +1724,6 @@
       "status": "draft"
     },
     {
-      "id": "1960-turkish-coup",
-      "title": {
-        "fr": "Coup d'État de 1960 en Turquie",
-        "en": "1960 Turkish coup",
-        "de": "Militärputsch von 1960 in der Türkei",
-        "draft": ["en", "de"]
-      },
-      "type": "coup",
-      "start": {"date": "1960-05-27"},
-      "summary": {
-        "fr": "L'armée renverse le gouvernement Menderes, dont le Premier ministre est pendu en 1961 ; elle s'installe comme arbitre de la vie politique turque.",
-        "en": "The army overthrows the Menderes government, whose prime minister is hanged in 1961; it establishes itself as the arbiter of Turkish political life.",
-        "de": "Die Armee stürzt die Regierung Menderes, deren Premierminister 1961 gehängt wird; sie etabliert sich als Schiedsrichter des politischen Lebens der Türkei.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-states-and-wars"}],
-      "places": ["ankara"],
-      "status": "draft"
-    },
-    {
       "id": "1962-north-yemen-revolution",
       "title": {
         "fr": "Révolution et guerre civile au Yémen du Nord",
@@ -2567,29 +2000,6 @@
       "status": "draft"
     },
     {
-      "id": "1970-june-15-16-workers-resistance",
-      "title": {
-        "orig": "tr",
-        "tr": "15-16 Haziran",
-        "fr": "Grande résistance ouvrière des 15 et 16 juin 1970",
-        "en": "Great workers' resistance of 15-16 June 1970",
-        "de": "Großer Arbeiterwiderstand vom 15. und 16. Juni 1970",
-        "draft": ["en", "de"]
-      },
-      "type": "strike",
-      "start": {"date": "1970-06-15"},
-      "end": {"date": "1970-06-16"},
-      "summary": {
-        "fr": "Plus de cent mille ouvriers d'Istanbul et de Kocaeli occupent les rues contre une loi visant la confédération syndicale DİSK ; le gouvernement proclame la loi martiale.",
-        "en": "Over a hundred thousand workers in Istanbul and Kocaeli take to the streets against a law targeting the DİSK union confederation; the government declares martial law.",
-        "de": "Über hunderttausend Arbeiter in Istanbul und Kocaeli gehen gegen ein Gesetz auf die Straße, das sich gegen den Gewerkschaftsbund DİSK richtet; die Regierung verhängt das Kriegsrecht.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-labour-and-social-struggles"}],
-      "places": ["istanbul"],
-      "status": "draft"
-    },
-    {
       "id": "1970-black-september",
       "title": {
         "fr": "Septembre noir",
@@ -2779,26 +2189,6 @@
       "status": "draft"
     },
     {
-      "id": "1977-taksim-square-massacre",
-      "title": {
-        "fr": "Massacre de la place Taksim",
-        "en": "Taksim Square massacre",
-        "de": "Massaker auf dem Taksim-Platz",
-        "draft": ["en", "de"]
-      },
-      "type": "massacre",
-      "start": {"date": "1977-05-01"},
-      "summary": {
-        "fr": "Des tirs sur le rassemblement du 1er Mai de la DİSK, qui réunit des centaines de milliers de personnes, provoquent une panique meurtrière : 34 morts, auteurs jamais jugés.",
-        "en": "Shots fired at DİSK's May Day rally of hundreds of thousands cause a deadly stampede: 34 dead, the perpetrators never tried.",
-        "de": "Schüsse auf die Kundgebung der DİSK zum 1. Mai mit Hunderttausenden Teilnehmern lösen eine tödliche Massenpanik aus: 34 Tote, die Täter wurden nie verurteilt.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-labour-and-social-struggles"}],
-      "places": ["taksim-square"],
-      "status": "draft"
-    },
-    {
       "id": "1978-camp-david-accords",
       "title": {
         "fr": "Accords de Camp David",
@@ -2896,27 +2286,6 @@
       "status": "draft"
     },
     {
-      "id": "1978-founding-of-the-pkk",
-      "title": {
-        "fr": "Fondation du PKK",
-        "en": "Founding of the PKK",
-        "de": "Gründung der PKK",
-        "draft": ["en", "de"]
-      },
-      "type": "founding",
-      "start": {"date": "1978-11-27"},
-      "summary": {
-        "fr": "Autour d'Abdullah Öcalan, des étudiants kurdes marxistes-léninistes fondent le Parti des travailleurs du Kurdistan, qui vise un Kurdistan indépendant et socialiste.",
-        "en": "Around Abdullah Öcalan, Kurdish Marxist-Leninist students found the Kurdistan Workers' Party, which aims for an independent socialist Kurdistan.",
-        "de": "Um Abdullah Öcalan gründen kurdische marxistisch-leninistische Studenten die Arbeiterpartei Kurdistans, die ein unabhängiges sozialistisches Kurdistan anstrebt.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-communism-and-ideas"}, {"id": "middle-east-resistance-and-liberation"}],
-      "persons": ["abdullah-ocalan"],
-      "organizations": ["pkk"],
-      "status": "draft"
-    },
-    {
       "id": "1979-workers-councils-in-iran",
       "title": {
         "fr": "Conseils ouvriers (chouras) en Iran",
@@ -3004,27 +2373,6 @@
       ],
       "persons": ["ruhollah-khomeini", "jimmy-carter"],
       "places": ["tehran"],
-      "status": "draft"
-    },
-    {
-      "id": "1980-turkish-coup",
-      "title": {
-        "fr": "Coup d'État du 12 septembre 1980",
-        "en": "12 September 1980 coup",
-        "de": "Militärputsch vom 12. September 1980",
-        "draft": ["en", "de"]
-      },
-      "type": "coup",
-      "start": {"date": "1980-09-12"},
-      "summary": {
-        "fr": "L'armée du général Evren prend le pouvoir, interdit la DİSK et les partis, arrête des centaines de milliers de personnes et impose la constitution de 1982 et le programme du FMI.",
-        "en": "General Evren's army seizes power, bans DİSK and the parties, arrests hundreds of thousands and imposes the 1982 constitution and the IMF programme.",
-        "de": "Die Armee unter General Evren übernimmt die Macht, verbietet die DİSK und die Parteien, verhaftet Hunderttausende und setzt die Verfassung von 1982 und das IWF-Programm durch.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-states-and-wars"}, {"id": "middle-east-labour-and-social-struggles"}],
-      "persons": ["kenan-evren"],
-      "places": ["ankara", "istanbul"],
       "status": "draft"
     },
     {
@@ -3127,29 +2475,6 @@
       "persons": ["ariel-sharon"],
       "places": ["shatila"],
       "sources": [{"ref": "wp-en-sabra-and-shatila-massacre"}],
-      "status": "draft"
-    },
-    {
-      "id": "1984-pkk-insurgency",
-      "title": {
-        "fr": "Insurrection du PKK",
-        "en": "PKK insurgency",
-        "de": "PKK-Aufstand",
-        "draft": ["en", "de"]
-      },
-      "type": "war",
-      "start": {"date": "1984-08-15"},
-      "end": {"date": "2025-05-12"},
-      "summary": {
-        "fr": "Le PKK lance la lutte armée contre l'État turc ; la guerre, marquée par la destruction de milliers de villages kurdes, fait environ quarante mille morts jusqu'à l'annonce de la dissolution du PKK en 2025.",
-        "en": "The PKK launches armed struggle against the Turkish state; the war, marked by the destruction of thousands of Kurdish villages, costs some forty thousand lives until the PKK announces its dissolution in 2025.",
-        "de": "Die PKK beginnt den bewaffneten Kampf gegen den türkischen Staat; der von der Zerstörung Tausender kurdischer Dörfer geprägte Krieg fordert rund vierzigtausend Tote, bis die PKK 2025 ihre Auflösung verkündet.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-resistance-and-liberation"}, {"id": "middle-east-states-and-wars"}],
-      "persons": ["abdullah-ocalan"],
-      "places": ["diyarbakir"],
-      "organizations": ["pkk"],
       "status": "draft"
     },
     {
@@ -3364,26 +2689,6 @@
       ],
       "persons": ["yasser-arafat", "bill-clinton"],
       "organizations": ["plo"],
-      "status": "draft"
-    },
-    {
-      "id": "1999-izmit-earthquake",
-      "title": {
-        "fr": "Séisme d'Izmit",
-        "en": "İzmit earthquake",
-        "de": "Erdbeben von İzmit",
-        "draft": ["en", "de"]
-      },
-      "type": "disaster",
-      "start": {"date": "1999-08-17"},
-      "summary": {
-        "fr": "Un séisme dévaste la région industrielle de Marmara et fait plus de 17 000 morts ; les immeubles construits sans contrôle par les promoteurs s'effondrent par milliers.",
-        "en": "An earthquake devastates the industrial Marmara region, killing over 17,000; thousands of buildings put up by developers without inspection collapse.",
-        "de": "Ein Erdbeben verwüstet die Industrieregion Marmara und tötet über 17 000 Menschen; Tausende ohne Kontrolle errichtete Bauträgerhäuser stürzen ein.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-economy-and-disasters"}],
-      "places": ["izmit"],
       "status": "draft"
     },
     {
@@ -3685,30 +2990,6 @@
       "status": "draft"
     },
     {
-      "id": "2013-gezi-park-protests",
-      "title": {
-        "orig": "tr",
-        "tr": "Gezi Parkı protestoları",
-        "fr": "Révolte de Gezi",
-        "en": "Gezi Park protests",
-        "de": "Gezi-Proteste",
-        "draft": ["en", "de"]
-      },
-      "type": "demonstration",
-      "start": {"date": "2013-05-28"},
-      "end": {"date": "2013-06"},
-      "summary": {
-        "fr": "La défense d'un parc d'Istanbul promis à un centre commercial devient un soulèvement de millions de personnes dans tout le pays contre l'autoritarisme d'Erdoğan.",
-        "en": "The defence of an Istanbul park slated for a shopping mall becomes an uprising of millions across the country against Erdoğan's authoritarianism.",
-        "de": "Die Verteidigung eines Istanbuler Parks, an dessen Stelle ein Einkaufszentrum entstehen soll, wird zu einem landesweiten Aufstand von Millionen gegen Erdoğans Autoritarismus.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-labour-and-social-struggles"}],
-      "persons": ["recep-tayyip-erdogan"],
-      "places": ["taksim-square"],
-      "status": "draft"
-    },
-    {
       "id": "2014-islamic-state",
       "title": {
         "fr": "Califat de l'État islamique",
@@ -3799,27 +3080,6 @@
       "parents": [{"id": "middle-east-states-and-wars"}, {"id": "middle-east-imperialism"}],
       "places": ["sanaa", "yemen"],
       "organizations": ["houthis"],
-      "status": "draft"
-    },
-    {
-      "id": "2016-turkish-coup-attempt",
-      "title": {
-        "fr": "Tentative de coup d'État de 2016 en Turquie",
-        "en": "2016 Turkish coup attempt",
-        "de": "Putschversuch in der Türkei 2016",
-        "draft": ["en", "de"]
-      },
-      "type": "coup",
-      "start": {"date": "2016-07-15"},
-      "summary": {
-        "fr": "L'échec d'un putsch militaire attribué à la confrérie Gülen sert à Erdoğan de prétexte à l'état d'urgence et à la révocation ou l'arrestation de plus de cent cinquante mille personnes.",
-        "en": "The failure of a military putsch blamed on the Gülen movement gives Erdoğan a pretext for a state of emergency and the dismissal or arrest of over a hundred and fifty thousand people.",
-        "de": "Das Scheitern eines der Gülen-Bewegung zugeschriebenen Militärputsches dient Erdoğan als Vorwand für den Ausnahmezustand und die Entlassung oder Verhaftung von über hundertfünfzigtausend Menschen.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-states-and-wars"}],
-      "persons": ["recep-tayyip-erdogan"],
-      "places": ["ankara", "istanbul"],
       "status": "draft"
     },
     {
@@ -4006,26 +3266,6 @@
       "status": "draft"
     },
     {
-      "id": "2023-turkey-syria-earthquakes",
-      "title": {
-        "fr": "Séismes de Turquie et de Syrie",
-        "en": "Turkey-Syria earthquakes",
-        "de": "Erdbeben in der Türkei und Syrien",
-        "draft": ["en", "de"]
-      },
-      "type": "disaster",
-      "start": {"date": "2023-02-06"},
-      "summary": {
-        "fr": "Deux séismes frappent le sud-est de la Turquie et le nord de la Syrie et font plus de cinquante mille morts ; l'effondrement d'immeubles amnistiés par le pouvoir révèle la corruption du BTP.",
-        "en": "Two earthquakes strike south-eastern Turkey and northern Syria, killing over fifty thousand; the collapse of buildings amnestied by the government exposes construction-sector corruption.",
-        "de": "Zwei Erdbeben treffen den Südosten der Türkei und den Norden Syriens und töten über fünfzigtausend Menschen; der Einsturz von der Regierung amnestierter Gebäude enthüllt die Korruption im Bausektor.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-economy-and-disasters"}],
-      "places": ["kahramanmaras", "aleppo"],
-      "status": "draft"
-    },
-    {
       "id": "2024-israeli-offensive-in-lebanon",
       "title": {
         "fr": "Offensive israélienne au Liban",
@@ -4070,28 +3310,6 @@
       "parents": [{"id": "middle-east-states-and-wars"}, {"id": "2011-syrian-revolution-and-civil-war"}],
       "persons": ["bashar-al-assad", "ahmed-al-sharaa"],
       "places": ["damascus", "aleppo"],
-      "status": "draft"
-    },
-    {
-      "id": "2025-protests-after-imamoglu-arrest",
-      "title": {
-        "fr": "Manifestations après l'arrestation d'İmamoğlu",
-        "en": "Protests after İmamoğlu's arrest",
-        "de": "Proteste nach der Verhaftung İmamoğlus",
-        "draft": ["en", "de"]
-      },
-      "type": "demonstration",
-      "start": {"date": "2025-03-19"},
-      "end": {"date": "2025-04"},
-      "summary": {
-        "fr": "L'arrestation du maire d'Istanbul, principal rival d'Erdoğan, provoque les plus grandes manifestations depuis Gezi, portées par les étudiants, et des boycotts ; des milliers d'arrestations.",
-        "en": "The arrest of the mayor of Istanbul, Erdoğan's main rival, sparks the largest protests since Gezi, driven by students, and boycotts; thousands are arrested.",
-        "de": "Die Verhaftung des Istanbuler Bürgermeisters, Erdoğans wichtigsten Rivalen, löst die größten Proteste seit Gezi aus, getragen von Studierenden, und Boykotte; Tausende Festnahmen.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "middle-east-labour-and-social-struggles"}],
-      "persons": ["ekrem-imamoglu", "recep-tayyip-erdogan"],
-      "places": ["istanbul"],
       "status": "draft"
     },
     {

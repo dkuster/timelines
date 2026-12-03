@@ -9601,6 +9601,65 @@
       "aliases": ["LDF"],
       "type": "other",
       "status": "draft"
+    },
+    {
+      "id": "disk",
+      "name": {
+        "orig": "tr",
+        "tr": "Devrimci İşçi Sendikaları Konfederasyonu",
+        "fr": "Confédération des syndicats révolutionnaires de Turquie",
+        "en": "Confederation of Progressive Trade Unions of Turkey",
+        "de": "Konföderation der Revolutionären Gewerkschaften der Türkei",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["DİSK"],
+      "type": "union",
+      "founded": {"date": "1967"},
+      "status": "draft"
+    },
+    {
+      "id": "akp",
+      "name": {
+        "orig": "tr",
+        "tr": "Adalet ve Kalkınma Partisi",
+        "fr": "Parti de la justice et du développement",
+        "en": "Justice and Development Party",
+        "de": "Partei für Gerechtigkeit und Aufschwung",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["AKP", "AK Parti"],
+      "type": "party",
+      "founded": {"date": "2001-08-14"},
+      "status": "draft"
+    },
+    {
+      "id": "democrat-party-turkey",
+      "name": {
+        "orig": "tr",
+        "tr": "Demokrat Parti",
+        "fr": "Parti démocrate (Turquie)",
+        "en": "Democrat Party (Turkey)",
+        "de": "Demokratische Partei (Türkei)",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["DP"],
+      "type": "party",
+      "founded": {"date": "1946-01-07"},
+      "status": "draft"
+    },
+    {
+      "id": "grey-wolves",
+      "name": {
+        "orig": "tr",
+        "tr": "Ülkü Ocakları",
+        "fr": "Loups gris",
+        "en": "Grey Wolves",
+        "de": "Graue Wölfe",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Bozkurtlar", "Ülkücüler"],
+      "type": "other",
+      "status": "draft"
     }
   ]
 }

@@ -23,6 +23,8 @@
     {"id": "united-states", "group": 3, "last_checked": "2026-04"},
     {"id": "trotskyism", "group": 3, "last_checked": "2026-10", "checked_on": "2026-12-01"},
     {"id": "middle-east", "group": 3, "last_checked": "2026-10", "note": "racine créée le 2026-11-26 avec des évènements jusqu'à octobre 2026"},
+    {"id": "turkiye", "group": 3, "last_checked": "2026-10", "note": "racine créée le 2026-12-02 ; actualité turque déjà suivie dans middle-east jusqu'en octobre 2026"},
+    {"id": "ottoman-empire", "active": false, "note": "période close (1922)"},
     {"id": "bolshevism", "active": false, "note": "période close (fin 1927)"},
     {"id": "stalinism", "active": false, "note": "période close (1991)"}
   ]

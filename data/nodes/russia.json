@@ -1139,7 +1139,9 @@
       "parents": [
         {"id": "1855-great-reforms-and-populism"},
         {"id": "world-wars"},
-        {"id": "middle-east-states-and-wars"}
+        {"id": "middle-east-states-and-wars"},
+        {"id": "1876-hamidian-autocracy"},
+        {"id": "ottoman-empire-subject-peoples"}
       ],
       "persons": ["alexander-ii"],
       "sources": [{"ref": "wp-en-russo-turkish-war-1877-1878"}],

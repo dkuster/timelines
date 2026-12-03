@@ -285,7 +285,12 @@
         "de": "Der albanische Offizier der osmanischen Armee Muhammad Ali wird Statthalter Ägyptens; er schaltet die Mamluken aus, errichtet ein Staatsmonopol auf Baumwolle und versucht eine Industrialisierung von oben, die die europäischen Mächte zerschlagen.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "africa-states-and-wars"}, {"id": "middle-east-states-and-wars"}],
+      "parents": [
+        {"id": "africa-states-and-wars"},
+        {"id": "middle-east-states-and-wars"},
+        {"id": "1789-selim-iii-to-mahmud-ii"},
+        {"id": "ottoman-empire-subject-peoples"}
+      ],
       "persons": ["muhammad-ali-of-egypt"],
       "places": ["cairo"],
       "status": "draft"

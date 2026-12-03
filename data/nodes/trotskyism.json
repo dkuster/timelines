@@ -94,7 +94,7 @@
         "de": "Aus der UdSSR ausgewiesen, lässt sich Trotzki auf der Insel Prinkipo bei Istanbul nieder, wo er Mein Leben und die Geschichte der Russischen Revolution schreibt.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1929-international-left-opposition"}],
+      "parents": [{"id": "1929-international-left-opposition"}, {"id": "1923-kemalist-one-party-republic"}],
       "persons": ["trotsky"],
       "places": ["istanbul"],
       "works": ["history-of-the-russian-revolution"],
