@@ -9846,6 +9846,115 @@
       "name": {"fr": "École Praxis", "en": "Praxis School", "de": "Praxis-Gruppe", "draft": ["en", "de"]},
       "type": "other",
       "status": "draft"
+    },
+    {
+      "id": "serbian-progressive-party",
+      "name": {
+        "fr": "Parti progressiste serbe",
+        "en": "Serbian Progressive Party",
+        "de": "Serbische Fortschrittspartei",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["SNS"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "vetevendosje",
+      "name": {
+        "fr": "Vetëvendosje (Autodétermination)",
+        "en": "Vetëvendosje (Self-Determination)",
+        "de": "Vetëvendosje (Selbstbestimmung)",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["VV", "Autodétermination"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "unmik",
+      "name": {
+        "fr": "Mission d'administration intérimaire des Nations unies au Kosovo",
+        "en": "United Nations Interim Administration Mission in Kosovo",
+        "de": "Übergangsverwaltungsmission der Vereinten Nationen im Kosovo",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["MINUK", "UNMIK"],
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "snsd",
+      "name": {
+        "fr": "Alliance des sociaux-démocrates indépendants",
+        "en": "Alliance of Independent Social Democrats",
+        "de": "Bund unabhängiger Sozialdemokraten",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["SNSD"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "student-list",
+      "name": {"fr": "Liste étudiante", "en": "Student List", "de": "Studentenliste", "draft": ["en", "de"]},
+      "aliases": ["Studentska lista"],
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "slovenian-democratic-party",
+      "name": {
+        "fr": "Parti démocratique slovène",
+        "en": "Slovenian Democratic Party",
+        "de": "Slowenische Demokratische Partei",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["SDS"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "vmro-dpmne",
+      "name": {"fr": "VMRO-DPMNE", "en": "VMRO-DPMNE", "de": "VMRO-DPMNE", "draft": ["en", "de"]},
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "dps-montenegro",
+      "name": {
+        "fr": "Parti démocratique des socialistes du Monténégro",
+        "en": "Democratic Party of Socialists of Montenegro",
+        "de": "Demokratische Partei der Sozialisten Montenegros",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["DPS"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "freedom-movement",
+      "name": {
+        "fr": "Mouvement pour la liberté",
+        "en": "Freedom Movement",
+        "de": "Freiheitsbewegung",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Gibanje Svoboda", "GS"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "league-of-democratic-kosovo",
+      "name": {
+        "fr": "Ligue démocratique du Kosovo",
+        "en": "Democratic League of Kosovo",
+        "de": "Demokratische Liga des Kosovo",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["LDK"],
+      "type": "party",
+      "status": "draft"
     }
   ]
 }

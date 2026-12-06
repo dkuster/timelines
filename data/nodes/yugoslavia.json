@@ -2690,7 +2690,9 @@
       "parents": [
         {"id": "1991-dissolution-and-wars"},
         {"id": "yugoslavia-national-question"},
-        {"id": "world-states"}
+        {"id": "world-states"},
+        {"id": "post-yugoslav-slovenia"},
+        {"id": "post-yugoslav-croatia"}
       ],
       "places": ["ljubljana", "zagreb"],
       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
@@ -2713,7 +2715,11 @@
         "de": "Die Jugoslawische Volksarmee greift in Slowenien ein und zieht sich nach dem Abkommen von Brioni zurück; Slowenien ohne nennenswerte serbische Minderheit wird ziehen gelassen.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1991-yugoslav-wars"}, {"id": "1991-dissolution-and-wars"}],
+      "parents": [
+        {"id": "1991-yugoslav-wars"},
+        {"id": "1991-dissolution-and-wars"},
+        {"id": "post-yugoslav-slovenia"}
+      ],
       "places": ["slovenia"],
       "organizations": ["jna"],
       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
@@ -2736,7 +2742,11 @@
         "de": "Serbische Milizen in der Krajina erobern mit Unterstützung der Bundesarmee ein Drittel Kroatiens und vertreiben die Kroaten; Zagreb erobert das Gebiet 1995 zurück und vertreibt seinerseits die serbische Bevölkerung.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1991-yugoslav-wars"}, {"id": "yugoslavia-national-question"}],
+      "parents": [
+        {"id": "1991-yugoslav-wars"},
+        {"id": "yugoslavia-national-question"},
+        {"id": "post-yugoslav-croatia", "deep": true}
+      ],
       "places": ["croatia"],
       "organizations": ["jna", "hdz"],
       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
@@ -2781,7 +2791,11 @@
         "de": "Nach einem Referendum erklärt Makedonien am 25. September seine Unabhängigkeit; es geht ohne Krieg, doch Griechenland bestreitet fast dreißig Jahre lang seinen Namen.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "yugoslavia-national-question"}],
+      "parents": [
+        {"id": "1991-dissolution-and-wars"},
+        {"id": "yugoslavia-national-question"},
+        {"id": "post-yugoslav-north-macedonia"}
+      ],
       "places": ["north-macedonia"],
       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
       "status": "draft"
@@ -2802,7 +2816,12 @@
         "de": "Zehntausende Einwohner aller Nationalitäten, viele Arbeiter und Studenten, demonstrieren gegen den Krieg und die nationalistischen Parteien; serbische Heckenschützen eröffnen das Feuer und töten zwei junge Frauen.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "yugoslavia-labour-and-left"}],
+      "parents": [
+        {"id": "1991-dissolution-and-wars"},
+        {"id": "yugoslavia-labour-and-left"},
+        {"id": "post-yugoslav-bosnia-and-herzegovina"},
+        {"id": "post-yugoslav-social-struggles"}
+      ],
       "places": ["sarajevo"],
       "status": "draft"
     },
@@ -2823,7 +2842,11 @@
         "de": "Nach dem Unabhängigkeitsreferendum führen die von Belgrad unterstützten bosnisch-serbischen Truppen und dann kroatische Nationalisten einen Teilungskrieg mit ethnischen Säuberungen; er fordert etwa 100 000 Tote und mehr als zwei Millionen Vertriebene.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1991-yugoslav-wars"}, {"id": "1991-dissolution-and-wars"}],
+      "parents": [
+        {"id": "1991-yugoslav-wars"},
+        {"id": "1991-dissolution-and-wars"},
+        {"id": "post-yugoslav-bosnia-and-herzegovina", "deep": true}
+      ],
       "persons": ["alija-izetbegovic", "slobodan-milosevic", "franjo-tudjman"],
       "places": ["bosnia-and-herzegovina"],
       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
@@ -2867,7 +2890,12 @@
         "de": "Serbien und Montenegro verabschieden die Verfassung einer Bundesrepublik Jugoslawien, die sich als alleinige Nachfolgerin versteht: Die sozialistische Föderation existiert nicht mehr.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "world-states"}],
+      "parents": [
+        {"id": "1991-dissolution-and-wars"},
+        {"id": "world-states"},
+        {"id": "post-yugoslav-serbia"},
+        {"id": "post-yugoslav-montenegro"}
+      ],
       "places": ["belgrade"],
       "sources": [
         {"ref": "wp-en-breakup-of-yugoslavia"},
@@ -2891,7 +2919,12 @@
         "de": "Der Sicherheitsrat verhängt ein vollständiges Handelsembargo gegen Serbien und Montenegro; die Bevölkerung zahlt den Preis, während Regime und Mafias am Schmuggel verdienen.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "yugoslavia-great-powers-and-non-alignment"}],
+      "parents": [
+        {"id": "1991-dissolution-and-wars"},
+        {"id": "yugoslavia-great-powers-and-non-alignment"},
+        {"id": "post-yugoslav-serbia"},
+        {"id": "post-yugoslav-montenegro"}
+      ],
       "organizations": ["united-nations"],
       "status": "draft"
     },
@@ -2915,7 +2948,9 @@
       "parents": [
         {"id": "1991-dissolution-and-wars"},
         {"id": "yugoslavia-labour-and-left"},
-        {"id": "world-economy"}
+        {"id": "world-economy"},
+        {"id": "post-yugoslav-serbia"},
+        {"id": "post-yugoslav-social-struggles"}
       ],
       "status": "draft"
     },
@@ -2935,7 +2970,11 @@
         "de": "Der Sicherheitsrat richtet in Den Haag ein Tribunal ein, das seit 1991 begangene Kriegsverbrechen, Verbrechen gegen die Menschlichkeit und Völkermord ahndet.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "yugoslavia-great-powers-and-non-alignment"}],
+      "parents": [
+        {"id": "1991-dissolution-and-wars"},
+        {"id": "yugoslavia-great-powers-and-non-alignment"},
+        {"id": "post-yugoslav-bosnia-and-herzegovina"}
+      ],
       "organizations": ["icty", "united-nations"],
       "status": "draft"
     },
@@ -3001,7 +3040,8 @@
       "parents": [
         {"id": "1991-dissolution-and-wars"},
         {"id": "yugoslavia-great-powers-and-non-alignment"},
-        {"id": "world-states"}
+        {"id": "world-states"},
+        {"id": "post-yugoslav-bosnia-and-herzegovina"}
       ],
       "persons": ["slobodan-milosevic", "franjo-tudjman", "alija-izetbegovic"],
       "places": ["dayton"],
@@ -3025,7 +3065,12 @@
         "de": "Die Annullierung von Oppositionssiegen bei den Kommunalwahlen löst drei Monate tägliche Demonstrationen von Studenten und Einwohnern in Belgrad und anderen Städten aus; das Regime erkennt die Ergebnisse schließlich an.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "yugoslavia-labour-and-left"}],
+      "parents": [
+        {"id": "1991-dissolution-and-wars"},
+        {"id": "yugoslavia-labour-and-left"},
+        {"id": "post-yugoslav-serbia"},
+        {"id": "post-yugoslav-social-struggles"}
+      ],
       "persons": ["slobodan-milosevic"],
       "places": ["belgrade"],
       "status": "draft"
@@ -3045,7 +3090,8 @@
       "parents": [
         {"id": "1991-yugoslav-wars"},
         {"id": "1991-dissolution-and-wars"},
-        {"id": "yugoslavia-national-question"}
+        {"id": "yugoslavia-national-question"},
+        {"id": "post-yugoslav-kosovo", "deep": true}
       ],
       "places": ["kosovo"],
       "organizations": ["kla"],
@@ -3116,7 +3162,12 @@
         "de": "Um die Anerkennung des Oppositionssieges zu erzwingen, treten die Bergleute des Kohlereviers Kolubara, das den größten Teil des serbischen Stroms liefert, in den Streik und widerstehen der Polizei: Der Streik ebnet den Weg zum Aufstand.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "yugoslavia-labour-and-left"}],
+      "parents": [
+        {"id": "1991-dissolution-and-wars"},
+        {"id": "yugoslavia-labour-and-left"},
+        {"id": "post-yugoslav-serbia"},
+        {"id": "post-yugoslav-social-struggles"}
+      ],
       "places": ["lazarevac"],
       "sources": [{"ref": "wp-en-overthrow-of-slobodan-milosevic"}],
       "status": "draft"
@@ -3138,7 +3189,12 @@
         "de": "Nach der Weigerung, Koštunicas Sieg anzuerkennen, stürmen Hunderttausende Demonstranten aus dem ganzen Land in Belgrad Parlament und Staatsfernsehen; Milošević gibt auf. Der Aufstand nützt einer prowestlichen liberalen Opposition.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "yugoslavia-labour-and-left"}],
+      "parents": [
+        {"id": "1991-dissolution-and-wars"},
+        {"id": "yugoslavia-labour-and-left"},
+        {"id": "post-yugoslav-serbia"},
+        {"id": "post-yugoslav-social-struggles"}
+      ],
       "persons": ["slobodan-milosevic", "vojislav-kostunica"],
       "places": ["belgrade"],
       "organizations": ["dos", "otpor"],
@@ -3165,7 +3221,8 @@
       "parents": [
         {"id": "1991-yugoslav-wars"},
         {"id": "1991-dissolution-and-wars"},
-        {"id": "yugoslavia-national-question"}
+        {"id": "yugoslavia-national-question"},
+        {"id": "post-yugoslav-north-macedonia"}
       ],
       "places": ["tetovo", "ohrid"],
       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
@@ -3187,7 +3244,7 @@
         "de": "Am 1. April in Belgrad verhaftet, wird der frühere Präsident dem Internationalen Strafgerichtshof überstellt; er stirbt 2006 in Haft, bevor sein Prozess abgeschlossen ist.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1991-dissolution-and-wars"}],
+      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "post-yugoslav-serbia"}],
       "persons": ["slobodan-milosevic"],
       "organizations": ["icty"],
       "sources": [{"ref": "wp-en-overthrow-of-slobodan-milosevic"}],
@@ -3209,7 +3266,12 @@
         "de": "Die Bundesrepublik Jugoslawien wird unter Federführung der Europäischen Union zu einer lockeren Staatenunion Serbien und Montenegro: Der Name Jugoslawien verschwindet. Montenegro trennt sich 2006.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "world-states"}],
+      "parents": [
+        {"id": "1991-dissolution-and-wars"},
+        {"id": "world-states"},
+        {"id": "post-yugoslav-serbia"},
+        {"id": "post-yugoslav-montenegro"}
+      ],
       "places": ["belgrade"],
       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
       "status": "draft"

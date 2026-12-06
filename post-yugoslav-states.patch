@@ -1,0 +1,2261 @@
+diff --git a/data/links.json b/data/links.json
+index 120f027..2ef4b63 100644
+--- a/data/links.json
++++ b/data/links.json
+@@ -4743,6 +4743,78 @@
+       "status": "draft",
+       "provenance": {"by": "claude", "date": "2026-12-06"},
+       "justification": "La grève des mines qui fournissent l'électricité du pays paralyse le régime et ouvre la voie à la marche sur Belgrade."
++    },
++    {
++      "id": "2024-novi-sad-railway-station-canopy-collapse-causes-2024-serbian-student-movement",
++      "from": "node:2024-novi-sad-railway-station-canopy-collapse",
++      "to": "node:2024-serbian-student-movement",
++      "type": "causes",
++      "status": "draft",
++      "provenance": {"by": "claude", "date": "2026-12-06"},
++      "justification": "Les hommages aux victimes de l'effondrement sont le point de départ du mouvement étudiant."
++    },
++    {
++      "id": "1968-june-student-demonstrations-comparable-to-2024-serbian-student-movement",
++      "from": "node:1968-june-student-demonstrations",
++      "to": "node:2024-serbian-student-movement",
++      "type": "comparable_to",
++      "status": "draft",
++      "provenance": {"by": "claude", "date": "2026-12-06"},
++      "justification": "Deux révoltes nées dans l'université de Belgrade contre la corruption et les privilèges du pouvoir, à plus d'un demi-siècle d'écart."
++    },
++    {
++      "id": "2000-overthrow-of-slobodan-milosevic-comparable-to-2024-serbian-student-movement",
++      "from": "node:2000-overthrow-of-slobodan-milosevic",
++      "to": "node:2024-serbian-student-movement",
++      "type": "comparable_to",
++      "status": "draft",
++      "provenance": {"by": "claude", "date": "2026-12-06"},
++      "justification": "Deux mouvements de masse qui renversent un régime serbe, l'un par un soulèvement en 2000, l'autre par une campagne électorale portée par la rue."
++    },
++    {
++      "id": "2012-slovenian-protests-comparable-to-2014-bosnian-unrest",
++      "from": "node:2012-slovenian-protests",
++      "to": "node:2014-bosnian-unrest",
++      "type": "comparable_to",
++      "status": "draft",
++      "provenance": {"by": "claude", "date": "2026-12-06"},
++      "justification": "Deux révoltes contre l'austérité, la corruption et la classe politique post-yougoslave, organisées en dehors des partis."
++    },
++    {
++      "id": "1999-nato-bombing-of-yugoslavia-leads-to-1999-un-administration-of-kosovo",
++      "from": "node:1999-nato-bombing-of-yugoslavia",
++      "to": "node:1999-un-administration-of-kosovo",
++      "type": "leads_to",
++      "status": "draft",
++      "provenance": {"by": "claude", "date": "2026-12-06"},
++      "justification": "Le retrait serbe obtenu par les bombardements ouvre la voie à l'administration internationale du Kosovo."
++    },
++    {
++      "id": "2008-kosovo-declaration-of-independence-leads-to-2013-brussels-agreement",
++      "from": "node:2008-kosovo-declaration-of-independence",
++      "to": "node:2013-brussels-agreement",
++      "type": "leads_to",
++      "status": "draft",
++      "provenance": {"by": "claude", "date": "2026-12-06"},
++      "justification": "Le refus serbe de reconnaître l'indépendance conduit au dialogue sous égide de l'UE et à l'accord sur le nord du Kosovo."
++    },
++    {
++      "id": "2015-macedonian-political-crisis-leads-to-2018-prespa-agreement",
++      "from": "node:2015-macedonian-political-crisis",
++      "to": "node:2018-prespa-agreement",
++      "type": "leads_to",
++      "status": "draft",
++      "provenance": {"by": "claude", "date": "2026-12-06"},
++      "justification": "La chute de Gruevski porte au pouvoir Zoran Zaev, qui négocie l'accord avec la Grèce."
++    },
++    {
++      "id": "1991-croatian-privatisation-comparable-to-2014-bosnian-unrest",
++      "from": "node:1991-croatian-privatisation",
++      "to": "node:2014-bosnian-unrest",
++      "type": "comparable_to",
++      "status": "draft",
++      "provenance": {"by": "claude", "date": "2026-12-06"},
++      "justification": "La révolte de Tuzla est d'abord celle des ouvriers d'usines ruinées par des privatisations du même type qu'en Croatie."
+     }
+   ]
+ }
+diff --git a/data/nodes/post-yugoslav-states.json b/data/nodes/post-yugoslav-states.json
+new file mode 100644
+index 0000000..1d7a9ed
+--- /dev/null
++++ b/data/nodes/post-yugoslav-states.json
+@@ -0,0 +1,1306 @@
++{
++  "$schema": "../../schema/nodes.schema.json",
++  "collection": "nodes",
++  "version": 1,
++  "items": [
++    {
++      "id": "post-yugoslav-states",
++      "title": {
++        "fr": "États post-yougoslaves",
++        "en": "Post-Yugoslav states",
++        "de": "Postjugoslawische Staaten",
++        "draft": ["en", "de"]
++      },
++      "aliases": ["Balkans occidentaux", "ex-Yougoslavie"],
++      "type": "era",
++      "start": {"date": "1991"},
++      "ongoing": true,
++      "summary": {
++        "fr": "Les États issus de l'éclatement de la Yougoslavie depuis 1991 : guerres, restauration du capitalisme et privatisations, nationalismes au pouvoir, intégration inégale à l'Union européenne et à l'OTAN, et nouvelles luttes sociales.",
++        "en": "The states born from the break-up of Yugoslavia since 1991: wars, capitalist restoration and privatisation, nationalisms in power, uneven integration into the European Union and NATO, and new social struggles.",
++        "de": "Die aus dem Zerfall Jugoslawiens hervorgegangenen Staaten seit 1991: Kriege, Restauration des Kapitalismus und Privatisierungen, Nationalismen an der Macht, ungleiche Integration in EU und NATO sowie neue soziale Kämpfe.",
++        "draft": ["en", "de"]
++      },
++      "parents": [],
++      "status": "draft",
++      "view": {
++        "color": "#6366f1",
++        "label": {
++          "fr": "Après la Yougoslavie",
++          "en": "After Yugoslavia",
++          "de": "Nach Jugoslawien",
++          "draft": ["en", "de"]
++        },
++        "default_depth": 1
++      }
++    },
++    {
++      "id": "post-yugoslav-slovenia",
++      "title": {"fr": "Slovénie", "en": "Slovenia", "de": "Slowenien", "draft": ["en", "de"]},
++      "type": "period",
++      "start": {"date": "1991-06-25"},
++      "ongoing": true,
++      "summary": {
++        "fr": "Ligne de la Slovénie indépendante : la république la plus riche, sortie presque sans guerre, intégrée à l'UE et à l'OTAN dès 2004, alternance entre libéraux et droite de Janša.",
++        "en": "Line of independent Slovenia: the richest republic, which left almost without war, joined the EU and NATO in 2004, and alternates between liberals and Janša's right.",
++        "de": "Linie des unabhängigen Slowenien: die reichste Republik, fast ohne Krieg ausgeschieden, seit 2004 in EU und NATO, im Wechsel zwischen Liberalen und Janšas Rechter.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-states", "order": 10}],
++      "places": ["slovenia"],
++      "status": "draft",
++      "view": {
++        "color": "#0ea5e9",
++        "label": {"fr": "Slovénie", "en": "Slovenia", "de": "Slowenien", "draft": ["en", "de"]},
++        "default_depth": 1
++      }
++    },
++    {
++      "id": "post-yugoslav-croatia",
++      "title": {"fr": "Croatie", "en": "Croatia", "de": "Kroatien", "draft": ["en", "de"]},
++      "type": "period",
++      "start": {"date": "1991"},
++      "ongoing": true,
++      "summary": {
++        "fr": "Ligne de la Croatie indépendante : guerre de 1991-1995, régime nationaliste de Tuđman et privatisations au profit de ses proches, puis intégration à l'OTAN, à l'UE et à la zone euro.",
++        "en": "Line of independent Croatia: the war of 1991-1995, Tuđman's nationalist regime and privatisations benefiting his associates, then integration into NATO, the EU and the euro area.",
++        "de": "Linie des unabhängigen Kroatien: Krieg 1991–1995, nationalistisches Regime Tuđmans und Privatisierungen zugunsten seiner Vertrauten, dann Integration in NATO, EU und Eurozone.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-states", "order": 11}],
++      "places": ["croatia"],
++      "status": "draft",
++      "view": {
++        "color": "#dc2626",
++        "label": {"fr": "Croatie", "en": "Croatia", "de": "Kroatien", "draft": ["en", "de"]},
++        "default_depth": 1
++      }
++    },
++    {
++      "id": "post-yugoslav-bosnia-and-herzegovina",
++      "title": {
++        "fr": "Bosnie-Herzégovine",
++        "en": "Bosnia and Herzegovina",
++        "de": "Bosnien und Herzegowina",
++        "draft": ["en", "de"]
++      },
++      "type": "period",
++      "start": {"date": "1992-03-03"},
++      "ongoing": true,
++      "summary": {
++        "fr": "Ligne de la Bosnie-Herzégovine : guerre et génocide, État divisé par Dayton entre entités ethniques sous tutelle internationale, partis nationalistes au pouvoir et révoltes sociales.",
++        "en": "Line of Bosnia and Herzegovina: war and genocide, a state divided by Dayton into ethnic entities under international supervision, nationalist parties in power and social revolts.",
++        "de": "Linie Bosniens und der Herzegowina: Krieg und Völkermord, ein durch Dayton in ethnische Entitäten geteilter Staat unter internationaler Aufsicht, nationalistische Parteien an der Macht und soziale Revolten.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-states", "order": 12}],
++      "places": ["bosnia-and-herzegovina"],
++      "status": "draft",
++      "view": {
++        "color": "#2563eb",
++        "label": {"fr": "Bosnie", "en": "Bosnia", "de": "Bosnien", "draft": ["en", "de"]},
++        "default_depth": 1
++      }
++    },
++    {
++      "id": "post-yugoslav-serbia",
++      "title": {"fr": "Serbie", "en": "Serbia", "de": "Serbien", "draft": ["en", "de"]},
++      "type": "period",
++      "start": {"date": "1992-04-27"},
++      "ongoing": true,
++      "summary": {
++        "fr": "Ligne de la Serbie, d'abord au sein de la RF de Yougoslavie puis de la Serbie-et-Monténégro, indépendante en 2006 : régime de Milošević, transition libérale, ère Vučić et soulèvement étudiant de 2024-2026.",
++        "en": "Line of Serbia, first within the FR of Yugoslavia and then Serbia and Montenegro, independent in 2006: the Milošević regime, liberal transition, the Vučić era and the student uprising of 2024-2026.",
++        "de": "Linie Serbiens, zunächst in der BR Jugoslawien, dann in Serbien und Montenegro, seit 2006 unabhängig: Milošević-Regime, liberale Transition, Ära Vučić und Studentenaufstand 2024–2026.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-states", "order": 13}],
++      "places": ["serbia"],
++      "status": "draft",
++      "view": {
++        "color": "#b91c1c",
++        "label": {"fr": "Serbie", "en": "Serbia", "de": "Serbien", "draft": ["en", "de"]},
++        "default_depth": 1
++      }
++    },
++    {
++      "id": "post-yugoslav-montenegro",
++      "title": {"fr": "Monténégro", "en": "Montenegro", "de": "Montenegro", "draft": ["en", "de"]},
++      "type": "period",
++      "start": {"date": "1992-04-27"},
++      "ongoing": true,
++      "summary": {
++        "fr": "Ligne du Monténégro : allié de Belgrade puis rival sous Đukanović, indépendant en 2006, membre de l'OTAN en 2017 et premier candidat des Balkans à l'entrée dans l'UE.",
++        "en": "Line of Montenegro: Belgrade's ally then rival under Đukanović, independent in 2006, a NATO member in 2017 and the Balkans' frontrunner for EU entry.",
++        "de": "Linie Montenegros: zuerst Verbündeter, dann Rivale Belgrads unter Đukanović, 2006 unabhängig, seit 2017 NATO-Mitglied und Spitzenkandidat des Balkans für den EU-Beitritt.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-states", "order": 14}],
++      "places": ["montenegro"],
++      "status": "draft",
++      "view": {
++        "color": "#a16207",
++        "label": {"fr": "Monténégro", "en": "Montenegro", "de": "Montenegro", "draft": ["en", "de"]},
++        "default_depth": 1
++      }
++    },
++    {
++      "id": "post-yugoslav-north-macedonia",
++      "title": {
++        "fr": "Macédoine du Nord",
++        "en": "North Macedonia",
++        "de": "Nordmazedonien",
++        "draft": ["en", "de"]
++      },
++      "type": "period",
++      "start": {"date": "1991-09-08"},
++      "ongoing": true,
++      "summary": {
++        "fr": "Ligne de la Macédoine du Nord : indépendance sans guerre, conflit de 2001 avec la minorité albanaise, régime Gruevski, accord de Prespa et changement de nom, adhésion à l'OTAN, candidature à l'UE bloquée.",
++        "en": "Line of North Macedonia: independence without war, the 2001 conflict with the Albanian minority, the Gruevski regime, the Prespa Agreement and name change, NATO membership, a blocked EU candidacy.",
++        "de": "Linie Nordmazedoniens: Unabhängigkeit ohne Krieg, Konflikt mit der albanischen Minderheit 2001, Gruevski-Regime, Prespa-Abkommen und Namensänderung, NATO-Beitritt, blockierte EU-Kandidatur.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-states", "order": 15}],
++      "places": ["north-macedonia"],
++      "status": "draft",
++      "view": {
++        "color": "#ea580c",
++        "label": {
++          "fr": "Macédoine du Nord",
++          "en": "North Macedonia",
++          "de": "Nordmazedonien",
++          "draft": ["en", "de"]
++        },
++        "default_depth": 1
++      }
++    },
++    {
++      "id": "post-yugoslav-kosovo",
++      "title": {"fr": "Kosovo", "en": "Kosovo", "de": "Kosovo", "draft": ["en", "de"]},
++      "type": "period",
++      "start": {"date": "1991-09", "qualifier": "circa"},
++      "ongoing": true,
++      "summary": {
++        "fr": "Ligne du Kosovo : État parallèle albanais et résistance civile, guerre de 1998-1999, administration de l'ONU, indépendance de 2008 non reconnue par la Serbie, Vetëvendosje au pouvoir.",
++        "en": "Line of Kosovo: the Albanian parallel state and civil resistance, the war of 1998-1999, UN administration, the 2008 independence not recognised by Serbia, Vetëvendosje in power.",
++        "de": "Linie des Kosovo: albanischer Parallelstaat und ziviler Widerstand, Krieg 1998–1999, UN-Verwaltung, 2008 Unabhängigkeit ohne Anerkennung durch Serbien, Vetëvendosje an der Macht.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-states", "order": 16}],
++      "places": ["kosovo"],
++      "status": "draft",
++      "view": {
++        "color": "#7c2d12",
++        "label": {"fr": "Kosovo", "en": "Kosovo", "de": "Kosovo", "draft": ["en", "de"]},
++        "default_depth": 1
++      }
++    },
++    {
++      "id": "post-yugoslav-social-struggles",
++      "title": {
++        "fr": "Luttes sociales et mouvements de masse",
++        "en": "Social struggles and mass movements",
++        "de": "Soziale Kämpfe und Massenbewegungen",
++        "draft": ["en", "de"]
++      },
++      "type": "period",
++      "start": {"date": "1991-06-25"},
++      "ongoing": true,
++      "summary": {
++        "fr": "Ligne transversale : mouvements contre la guerre, grèves contre les privatisations, révoltes de Maribor et de Tuzla, mouvements écologistes et étudiants, jusqu'au soulèvement serbe de 2024-2026.",
++        "en": "Cross-cutting line: anti-war movements, strikes against privatisation, the Maribor and Tuzla revolts, environmental and student movements, up to the Serbian uprising of 2024-2026.",
++        "de": "Querschnittslinie: Antikriegsbewegungen, Streiks gegen Privatisierungen, Revolten in Maribor und Tuzla, Umwelt- und Studentenbewegungen bis zum serbischen Aufstand 2024–2026.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-states", "order": 20}],
++      "status": "draft",
++      "view": {
++        "color": "#be185d",
++        "label": {
++          "fr": "Luttes sociales",
++          "en": "Social struggles",
++          "de": "Soziale Kämpfe",
++          "draft": ["en", "de"]
++        },
++        "default_depth": 1
++      }
++    },
++    {
++      "id": "1992-erasure-of-permanent-residents-in-slovenia",
++      "title": {
++        "fr": "Les « effacés » de Slovénie",
++        "en": "Slovenia's 'erased'",
++        "de": "Die „Ausgelöschten“ Sloweniens",
++        "draft": ["en", "de"]
++      },
++      "aliases": ["Izbrisani"],
++      "type": "repression",
++      "start": {"date": "1992-02-26"},
++      "summary": {
++        "fr": "L'administration raye du registre de la population quelque 25 000 résidents venus des autres républiques qui n'avaient pas demandé la nationalité slovène ; privés de droits, beaucoup perdent travail et logement.",
++        "en": "The administration strikes some 25,000 residents from the other republics who had not applied for Slovenian citizenship off the population register; deprived of rights, many lose their jobs and homes.",
++        "de": "Die Verwaltung streicht rund 25 000 Einwohner aus den anderen Republiken, die keine slowenische Staatsbürgerschaft beantragt hatten, aus dem Melderegister; rechtlos geworden, verlieren viele Arbeit und Wohnung.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-slovenia"}, {"id": "post-yugoslav-social-struggles"}],
++      "places": ["ljubljana"],
++      "status": "draft"
++    },
++    {
++      "id": "2004-slovenia-joins-nato-and-the-eu",
++      "title": {
++        "fr": "Entrée de la Slovénie dans l'OTAN et l'UE",
++        "en": "Slovenia joins NATO and the EU",
++        "de": "Slowenien tritt NATO und EU bei",
++        "draft": ["en", "de"]
++      },
++      "type": "treaty",
++      "start": {"date": "2004-03-29"},
++      "end": {"date": "2004-05-01"},
++      "summary": {
++        "fr": "La Slovénie est la première ex-république yougoslave à rejoindre l'OTAN, fin mars, puis l'Union européenne le 1er mai ; elle adopte l'euro en 2007.",
++        "en": "Slovenia is the first former Yugoslav republic to join NATO, at the end of March, and then the European Union on 1 May; it adopts the euro in 2007.",
++        "de": "Slowenien tritt als erste ehemalige jugoslawische Republik Ende März der NATO und am 1. Mai der Europäischen Union bei; 2007 führt es den Euro ein.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-slovenia"}, {"id": "world-states"}],
++      "organizations": ["nato", "european-union"],
++      "status": "draft"
++    },
++    {
++      "id": "2012-slovenian-protests",
++      "title": {
++        "fr": "Soulèvements de Maribor et révolte slovène",
++        "en": "Maribor uprisings and Slovenian revolt",
++        "de": "Aufstände von Maribor und slowenische Revolte",
++        "draft": ["en", "de"]
++      },
++      "type": "demonstration",
++      "start": {"date": "2012-11-26"},
++      "end": {"date": "2013-03"},
++      "summary": {
++        "fr": "Partie de Maribor contre un maire corrompu et des radars routiers privatisés, la révolte gagne tout le pays contre l'austérité et la classe politique ; le maire démissionne et le gouvernement Janša tombe début 2013.",
++        "en": "Starting in Maribor against a corrupt mayor and privatised speed cameras, the revolt spreads across the country against austerity and the political class; the mayor resigns and the Janša government falls in early 2013.",
++        "de": "Von Maribor ausgehend, gegen einen korrupten Bürgermeister und privatisierte Radarfallen, erfasst die Revolte das ganze Land gegen Sparpolitik und politische Klasse; der Bürgermeister tritt zurück, die Regierung Janša stürzt Anfang 2013.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-slovenia"}, {"id": "post-yugoslav-social-struggles"}],
++      "persons": ["janez-jansa"],
++      "places": ["maribor", "ljubljana"],
++      "status": "draft"
++    },
++    {
++      "id": "2020-slovenian-friday-protests",
++      "title": {
++        "fr": "Manifestations du vendredi contre Janša",
++        "en": "Friday protests against Janša",
++        "de": "Freitagsproteste gegen Janša",
++        "draft": ["en", "de"]
++      },
++      "type": "demonstration",
++      "start": {"date": "2020-04"},
++      "end": {"date": "2022-04-24"},
++      "summary": {
++        "fr": "Pendant la pandémie, des milliers de manifestants à vélo défilent chaque vendredi à Ljubljana contre le gouvernement Janša, accusé d'autoritarisme et de mainmise sur les médias ; il est battu en 2022.",
++        "en": "During the pandemic, thousands of protesters on bicycles march through Ljubljana every Friday against the Janša government, accused of authoritarianism and seizing control of the media; it is defeated in 2022.",
++        "de": "Während der Pandemie ziehen jeden Freitag Tausende Demonstranten auf Fahrrädern durch Ljubljana gegen die Regierung Janša, der Autoritarismus und Medienkontrolle vorgeworfen werden; sie wird 2022 abgewählt.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-slovenia"}, {"id": "post-yugoslav-social-struggles"}],
++      "persons": ["janez-jansa"],
++      "places": ["ljubljana"],
++      "status": "draft"
++    },
++    {
++      "id": "2022-golob-government",
++      "title": {
++        "fr": "Victoire de Robert Golob",
++        "en": "Victory of Robert Golob",
++        "de": "Wahlsieg Robert Golobs",
++        "draft": ["en", "de"]
++      },
++      "type": "election",
++      "start": {"date": "2022-04-24"},
++      "summary": {
++        "fr": "Le Mouvement pour la liberté, parti libéral fondé quelques mois plus tôt, remporte les législatives et chasse Janša ; le gouvernement Golob reconnaît l'État de Palestine en 2024.",
++        "en": "The Freedom Movement, a liberal party founded a few months earlier, wins the parliamentary election and ousts Janša; the Golob government recognises the State of Palestine in 2024.",
++        "de": "Die erst wenige Monate zuvor gegründete liberale Freiheitsbewegung gewinnt die Parlamentswahl und verdrängt Janša; die Regierung Golob erkennt 2024 den Staat Palästina an.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-slovenia"}],
++      "persons": ["robert-golob", "janez-jansa"],
++      "organizations": ["freedom-movement"],
++      "status": "draft"
++    },
++    {
++      "id": "2026-slovenian-election-and-fourth-jansa-government",
++      "title": {
++        "fr": "Élections de 2026 et quatrième gouvernement Janša",
++        "en": "2026 election and fourth Janša government",
++        "de": "Wahl 2026 und vierte Regierung Janša",
++        "draft": ["en", "de"]
++      },
++      "type": "election",
++      "start": {"date": "2026-03-22"},
++      "end": {"date": "2026-06-04"},
++      "summary": {
++        "fr": "Le parti de Golob arrive de justesse en tête mais perd sa majorité ; Janša est élu Premier ministre le 22 mai et forme début juin le premier gouvernement slovène entièrement de droite, pro-israélien et favorable aux baisses d'impôts.",
++        "en": "Golob's party narrowly comes first but loses its majority; Janša is elected prime minister on 22 May and in early June forms Slovenia's first entirely right-wing government, pro-Israel and committed to tax cuts.",
++        "de": "Golobs Partei liegt knapp vorn, verliert aber ihre Mehrheit; Janša wird am 22. Mai zum Ministerpräsidenten gewählt und bildet Anfang Juni die erste rein rechte Regierung Sloweniens, proisraelisch und auf Steuersenkungen ausgerichtet.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-slovenia"}],
++      "persons": ["janez-jansa", "robert-golob"],
++      "organizations": ["slovenian-democratic-party", "freedom-movement"],
++      "sources": [{"ref": "osw-2026-03-24-slovenia-elections"}, {"ref": "osw-2026-05-27-jansa-4"}],
++      "status": "draft"
++    },
++    {
++      "id": "1991-croatian-privatisation",
++      "title": {
++        "fr": "Privatisation et « transformation » de la propriété sociale",
++        "en": "Privatisation and 'transformation' of social property",
++        "de": "Privatisierung und „Umwandlung“ des gesellschaftlichen Eigentums",
++        "draft": ["en", "de"]
++      },
++      "type": "period",
++      "start": {"date": "1991"},
++      "end": {"date": "1999"},
++      "summary": {
++        "fr": "En pleine guerre, la propriété sociale des entreprises est nationalisée puis vendue, souvent à bas prix, à des proches du HDZ : naissance d'une couche de « tycoons » et ruine de nombreuses entreprises et de leurs ouvriers.",
++        "en": "In the middle of the war, the social property of enterprises is nationalised and then sold off, often cheaply, to people close to the HDZ: the birth of a layer of 'tycoons' and the ruin of many enterprises and their workers.",
++        "de": "Mitten im Krieg wird das gesellschaftliche Eigentum der Betriebe verstaatlicht und dann, oft billig, an Vertraute der HDZ verkauft: Entstehung einer Schicht von „Tycoons“ und Ruin vieler Betriebe und ihrer Arbeiter.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-croatia"}, {"id": "post-yugoslav-social-struggles"}],
++      "persons": ["franjo-tudjman"],
++      "organizations": ["hdz"],
++      "status": "draft"
++    },
++    {
++      "id": "1999-death-of-franjo-tudjman",
++      "title": {
++        "fr": "Mort de Franjo Tuđman",
++        "en": "Death of Franjo Tuđman",
++        "de": "Tod Franjo Tuđmans",
++        "draft": ["en", "de"]
++      },
++      "type": "death",
++      "start": {"date": "1999-12-10"},
++      "summary": {
++        "fr": "La mort du président fondateur ouvre la fin du régime HDZ : aux élections de janvier 2000, une coalition de centre gauche menée par Ivica Račan l'emporte.",
++        "en": "The death of the founding president opens the end of the HDZ regime: in the January 2000 elections, a centre-left coalition led by Ivica Račan wins.",
++        "de": "Der Tod des Gründungspräsidenten leitet das Ende des HDZ-Regimes ein: Bei den Wahlen im Januar 2000 siegt eine Mitte-links-Koalition unter Ivica Račan.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-croatia"}],
++      "persons": ["franjo-tudjman", "ivica-racan"],
++      "places": ["zagreb"],
++      "organizations": ["hdz"],
++      "status": "draft"
++    },
++    {
++      "id": "2013-croatia-joins-the-eu",
++      "title": {
++        "fr": "Entrée de la Croatie dans l'UE",
++        "en": "Croatia joins the EU",
++        "de": "Kroatien tritt der EU bei",
++        "draft": ["en", "de"]
++      },
++      "type": "treaty",
++      "start": {"date": "2013-07-01"},
++      "summary": {
++        "fr": "Membre de l'OTAN depuis 2009, la Croatie devient le 28e État de l'Union européenne ; elle adopte l'euro et entre dans l'espace Schengen le 1er janvier 2023.",
++        "en": "A NATO member since 2009, Croatia becomes the 28th state of the European Union; it adopts the euro and joins the Schengen area on 1 January 2023.",
++        "de": "Seit 2009 NATO-Mitglied, wird Kroatien der 28. Staat der Europäischen Union; am 1. Januar 2023 führt es den Euro ein und tritt dem Schengen-Raum bei.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-croatia"}, {"id": "world-states"}],
++      "organizations": ["european-union", "nato"],
++      "status": "draft"
++    },
++    {
++      "id": "2017-agrokor-crisis",
++      "title": {
++        "fr": "Effondrement d'Agrokor",
++        "en": "Collapse of Agrokor",
++        "de": "Zusammenbruch von Agrokor",
++        "draft": ["en", "de"]
++      },
++      "type": "crisis",
++      "start": {"date": "2017-04"},
++      "summary": {
++        "fr": "Le plus grand groupe privé des Balkans, agroalimentaire et grande distribution, s'effondre sous ses dettes ; l'État le place sous administration extraordinaire par une loi spéciale pour éviter une réaction en chaîne.",
++        "en": "The largest private group in the Balkans, in food and retail, collapses under its debts; the state places it under extraordinary administration by a special law to prevent a chain reaction.",
++        "de": "Der größte Privatkonzern des Balkans, in Lebensmittelindustrie und Einzelhandel, bricht unter seinen Schulden zusammen; der Staat stellt ihn per Sondergesetz unter außerordentliche Verwaltung, um eine Kettenreaktion zu verhindern.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-croatia"}, {"id": "world-economy"}],
++      "places": ["zagreb"],
++      "status": "draft"
++    },
++    {
++      "id": "2020-zagreb-earthquake",
++      "title": {
++        "fr": "Séisme de Zagreb",
++        "en": "Zagreb earthquake",
++        "de": "Erdbeben von Zagreb",
++        "draft": ["en", "de"]
++      },
++      "type": "disaster",
++      "start": {"date": "2020-03-22"},
++      "summary": {
++        "fr": "En plein confinement, un séisme endommage gravement le centre historique de Zagreb ; un second, plus violent, frappe Petrinja en décembre.",
++        "en": "In the middle of lockdown, an earthquake seriously damages Zagreb's historic centre; a second, stronger one strikes Petrinja in December.",
++        "de": "Mitten im Lockdown beschädigt ein Erdbeben die Zagreber Altstadt schwer; ein zweites, stärkeres trifft im Dezember Petrinja.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-croatia"}],
++      "places": ["zagreb"],
++      "status": "draft"
++    },
++    {
++      "id": "2024-hdz-homeland-movement-coalition",
++      "title": {
++        "fr": "Le HDZ gouverne avec l'extrême droite",
++        "en": "HDZ governs with the far right",
++        "de": "HDZ regiert mit der extremen Rechten",
++        "draft": ["en", "de"]
++      },
++      "type": "government",
++      "start": {"date": "2024-04-17"},
++      "summary": {
++        "fr": "Après les législatives anticipées, le HDZ d'Andrej Plenković forme une coalition avec le Mouvement patriotique, parti d'extrême droite ; le président Milanović, réélu en janvier 2025, s'oppose au gouvernement.",
++        "en": "After the snap parliamentary election, Andrej Plenković's HDZ forms a coalition with the Homeland Movement, a far-right party; President Milanović, re-elected in January 2025, opposes the government.",
++        "de": "Nach der vorgezogenen Parlamentswahl bildet die HDZ Andrej Plenkovićs eine Koalition mit der rechtsextremen Heimatbewegung; Präsident Milanović, im Januar 2025 wiedergewählt, stellt sich gegen die Regierung.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-croatia"}],
++      "persons": ["zoran-milanovic"],
++      "organizations": ["hdz"],
++      "status": "draft"
++    },
++    {
++      "id": "1997-bonn-powers",
++      "title": {
++        "fr": "Pouvoirs de Bonn du haut représentant",
++        "en": "High Representative's Bonn powers",
++        "de": "Bonner Befugnisse des Hohen Repräsentanten",
++        "draft": ["en", "de"]
++      },
++      "type": "law",
++      "start": {"date": "1997-12"},
++      "summary": {
++        "fr": "Les puissances garantes de Dayton donnent au haut représentant international le droit d'imposer des lois et de révoquer des élus : la Bosnie devient un protectorat de fait.",
++        "en": "The Dayton guarantor powers give the international High Representative the right to impose laws and dismiss elected officials: Bosnia becomes a de facto protectorate.",
++        "de": "Die Garantiemächte von Dayton geben dem internationalen Hohen Repräsentanten das Recht, Gesetze zu erlassen und Gewählte abzusetzen: Bosnien wird faktisch zum Protektorat.",
++        "draft": ["en", "de"]
++      },
++      "parents": [
++        {"id": "post-yugoslav-bosnia-and-herzegovina"},
++        {"id": "yugoslavia-great-powers-and-non-alignment"}
++      ],
++      "status": "draft"
++    },
++    {
++      "id": "2014-bosnian-unrest",
++      "title": {
++        "fr": "Révolte de Tuzla et plénums citoyens",
++        "en": "Tuzla revolt and citizens' plenums",
++        "de": "Revolte von Tuzla und Bürgerplenen",
++        "draft": ["en", "de"]
++      },
++      "type": "insurrection",
++      "start": {"date": "2014-02-05"},
++      "end": {"date": "2014-03"},
++      "summary": {
++        "fr": "Les ouvriers d'usines privatisées puis mises en faillite manifestent à Tuzla ; la révolte gagne Sarajevo, Zenica et Mostar, des sièges de gouvernements cantonaux brûlent, des plénums ouverts à tous débattent et des gouvernements cantonaux démissionnent.",
++        "en": "Workers from privatised and then bankrupt factories demonstrate in Tuzla; the revolt spreads to Sarajevo, Zenica and Mostar, cantonal government buildings burn, plenums open to all hold debates and cantonal governments resign.",
++        "de": "Arbeiter privatisierter und dann bankrotter Fabriken demonstrieren in Tuzla; die Revolte greift auf Sarajevo, Zenica und Mostar über, Kantonsregierungsgebäude brennen, allen offene Plenen debattieren, Kantonsregierungen treten zurück.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-bosnia-and-herzegovina"}, {"id": "post-yugoslav-social-struggles"}],
++      "places": ["tuzla", "sarajevo"],
++      "status": "draft"
++    },
++    {
++      "id": "2018-justice-for-david-protests",
++      "title": {
++        "fr": "Manifestations « Justice pour David »",
++        "en": "'Justice for David' protests",
++        "de": "Proteste „Gerechtigkeit für David“",
++        "draft": ["en", "de"]
++      },
++      "type": "demonstration",
++      "start": {"date": "2018-03"},
++      "end": {"date": "2018-12"},
++      "summary": {
++        "fr": "La mort suspecte d'un jeune homme à Banja Luka, dont le père accuse la police d'étouffer l'affaire, déclenche des mois de rassemblements contre le pouvoir de Dodik, finalement interdits et réprimés.",
++        "en": "The suspicious death of a young man in Banja Luka, whose father accuses the police of a cover-up, triggers months of rallies against Dodik's rule, eventually banned and repressed.",
++        "de": "Der verdächtige Tod eines jungen Mannes in Banja Luka, dessen Vater der Polizei Vertuschung vorwirft, löst monatelange Kundgebungen gegen Dodiks Herrschaft aus, die schließlich verboten und unterdrückt werden.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-bosnia-and-herzegovina"}, {"id": "post-yugoslav-social-struggles"}],
++      "persons": ["milorad-dodik"],
++      "places": ["banja-luka"],
++      "status": "draft"
++    },
++    {
++      "id": "2024-un-srebrenica-resolution",
++      "title": {
++        "fr": "Résolution de l'ONU sur le génocide de Srebrenica",
++        "en": "UN resolution on the Srebrenica genocide",
++        "de": "UN-Resolution zum Völkermord von Srebrenica",
++        "draft": ["en", "de"]
++      },
++      "type": "vote",
++      "start": {"date": "2024-05-23"},
++      "summary": {
++        "fr": "L'Assemblée générale de l'ONU fait du 11 juillet une journée de commémoration du génocide de Srebrenica ; la Serbie et la Republika Srpska s'y opposent avec virulence.",
++        "en": "The UN General Assembly makes 11 July a day of remembrance of the Srebrenica genocide; Serbia and Republika Srpska vehemently oppose it.",
++        "de": "Die UN-Generalversammlung erklärt den 11. Juli zum Gedenktag an den Völkermord von Srebrenica; Serbien und die Republika Srpska lehnen dies vehement ab.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-bosnia-and-herzegovina"}, {"id": "world-states"}],
++      "places": ["srebrenica"],
++      "organizations": ["united-nations"],
++      "status": "draft"
++    },
++    {
++      "id": "2025-conviction-and-removal-of-milorad-dodik",
++      "title": {
++        "fr": "Condamnation et destitution de Milorad Dodik",
++        "en": "Conviction and removal of Milorad Dodik",
++        "de": "Verurteilung und Absetzung Milorad Dodiks",
++        "draft": ["en", "de"]
++      },
++      "type": "trial",
++      "start": {"date": "2025-02-26"},
++      "end": {"date": "2025-08-06"},
++      "summary": {
++        "fr": "Condamné pour avoir défié les décisions du haut représentant, le président séparatiste de la Republika Srpska voit sa condamnation confirmée en appel puis son mandat révoqué en août ; il dénonce un complot et menace de sécession.",
++        "en": "Convicted of defying the High Representative's decisions, the separatist president of Republika Srpska sees his conviction upheld on appeal and his mandate revoked in August; he denounces a conspiracy and threatens secession.",
++        "de": "Wegen Missachtung der Entscheidungen des Hohen Repräsentanten verurteilt, sieht der separatistische Präsident der Republika Srpska sein Urteil in der Berufung bestätigt und im August sein Mandat aberkannt; er spricht von einer Verschwörung und droht mit Abspaltung.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-bosnia-and-herzegovina"}],
++      "persons": ["milorad-dodik"],
++      "places": ["banja-luka", "sarajevo"],
++      "organizations": ["snsd"],
++      "sources": [{"ref": "aljazeera-2025-08-06-dodik-removed"}],
++      "status": "draft"
++    },
++    {
++      "id": "2026-bosnian-general-election",
++      "title": {
++        "fr": "Élections générales de 2026 en Bosnie",
++        "en": "2026 Bosnian general election",
++        "de": "Bosnische Parlamentswahlen 2026",
++        "draft": ["en", "de"]
++      },
++      "type": "election",
++      "start": {"date": "2026-10-04"},
++      "summary": {
++        "fr": "Premier scrutin doté d'identification biométrique et de scanners de bulletins : il se déroule de façon plus crédible mais reconduit les grands partis nationalistes, dont celui de Dodik en Republika Srpska.",
++        "en": "The first vote with biometric identification and ballot scanners: it is conducted more credibly but returns the big nationalist parties, including Dodik's in Republika Srpska.",
++        "de": "Die erste Wahl mit biometrischer Identifizierung und Stimmzettelscannern: Sie verläuft glaubwürdiger, bestätigt aber die großen nationalistischen Parteien, darunter die Dodiks in der Republika Srpska.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-bosnia-and-herzegovina"}],
++      "persons": ["milorad-dodik"],
++      "organizations": ["snsd"],
++      "sources": [{"ref": "freiheit-2026-bosnia-general-elections"}],
++      "status": "draft"
++    },
++    {
++      "id": "2026-death-and-funeral-of-ratko-mladic",
++      "title": {
++        "fr": "Mort et funérailles de Ratko Mladić",
++        "en": "Death and funeral of Ratko Mladić",
++        "de": "Tod und Begräbnis Ratko Mladićs",
++        "draft": ["en", "de"]
++      },
++      "type": "death",
++      "start": {"date": "2026-08"},
++      "end": {"date": "2026-09-07"},
++      "summary": {
++        "fr": "Le chef militaire serbe de Bosnie, condamné pour le génocide de Srebrenica, meurt en détention à La Haye ; le gouvernement serbe rapatrie son corps et des milliers de personnes assistent à ses funérailles à Belgrade, malgré les protestations de l'UE.",
++        "en": "The Bosnian Serb military commander convicted of the Srebrenica genocide dies in detention in The Hague; the Serbian government repatriates his body and thousands attend his funeral in Belgrade, despite EU protests.",
++        "de": "Der wegen des Völkermords von Srebrenica verurteilte bosnisch-serbische Militärführer stirbt in Den Haag in Haft; die serbische Regierung holt seinen Leichnam heim, Tausende nehmen trotz EU-Protesten an seinem Begräbnis in Belgrad teil.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-bosnia-and-herzegovina"}, {"id": "post-yugoslav-serbia"}],
++      "persons": ["ratko-mladic", "aleksandar-vucic"],
++      "places": ["the-hague", "belgrade"],
++      "sources": [{"ref": "aljazeera-2026-09-07-mladic-burial"}],
++      "status": "draft"
++    },
++    {
++      "id": "2003-assassination-of-zoran-djindjic",
++      "title": {
++        "fr": "Assassinat de Zoran Đinđić",
++        "en": "Assassination of Zoran Đinđić",
++        "de": "Ermordung Zoran Đinđićs",
++        "draft": ["en", "de"]
++      },
++      "type": "assassination",
++      "start": {"date": "2003-03-12"},
++      "summary": {
++        "fr": "Le Premier ministre réformateur, artisan de l'extradition de Milošević, est abattu à Belgrade par un tireur lié aux services spéciaux et au crime organisé.",
++        "en": "The reformist prime minister, who engineered Milošević's extradition, is shot dead in Belgrade by a gunman linked to the special services and organised crime.",
++        "de": "Der reformorientierte Ministerpräsident, der Miloševićs Auslieferung betrieben hatte, wird in Belgrad von einem Schützen erschossen, der mit Sondereinheiten und organisierter Kriminalität verbunden ist.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-serbia"}],
++      "persons": ["zoran-djindjic"],
++      "places": ["belgrade"],
++      "status": "draft"
++    },
++    {
++      "id": "2012-rise-of-the-serbian-progressive-party",
++      "title": {
++        "fr": "Arrivée au pouvoir du Parti progressiste serbe",
++        "en": "Serbian Progressive Party comes to power",
++        "de": "Machtübernahme der Serbischen Fortschrittspartei",
++        "draft": ["en", "de"]
++      },
++      "type": "election",
++      "start": {"date": "2012-05-20"},
++      "summary": {
++        "fr": "Le parti issu de l'extrême droite nationaliste, converti au discours pro-européen, gagne la présidence puis le gouvernement ; Aleksandar Vučić devient Premier ministre en 2014 et président en 2017.",
++        "en": "The party born from the nationalist far right, converted to pro-European rhetoric, wins the presidency and then the government; Aleksandar Vučić becomes prime minister in 2014 and president in 2017.",
++        "de": "Die aus der nationalistischen extremen Rechten hervorgegangene, zur proeuropäischen Rhetorik bekehrte Partei gewinnt die Präsidentschaft und dann die Regierung; Aleksandar Vučić wird 2014 Ministerpräsident und 2017 Präsident.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-serbia"}],
++      "persons": ["aleksandar-vucic"],
++      "organizations": ["serbian-progressive-party"],
++      "status": "draft"
++    },
++    {
++      "id": "2016-ne-da-vimo-beograd",
++      "title": {
++        "fr": "« Ne da(vi)mo Beograd »",
++        "en": "'Don't let Belgrade d(r)own'",
++        "de": "„Ne da(vi)mo Beograd“",
++        "draft": ["en", "de"]
++      },
++      "type": "demonstration",
++      "start": {"date": "2016-05"},
++      "summary": {
++        "fr": "La démolition nocturne d'immeubles du quartier de Savamala par des hommes cagoulés, pour le projet immobilier émirien Belgrade Waterfront, lance un mouvement urbain contre la spéculation et la corruption.",
++        "en": "The night-time demolition of buildings in the Savamala district by masked men, for the Emirati Belgrade Waterfront property project, launches an urban movement against speculation and corruption.",
++        "de": "Der nächtliche Abriss von Gebäuden im Viertel Savamala durch maskierte Männer für das emiratische Immobilienprojekt Belgrade Waterfront löst eine städtische Bewegung gegen Spekulation und Korruption aus.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-serbia"}, {"id": "post-yugoslav-social-struggles"}],
++      "places": ["belgrade"],
++      "status": "draft"
++    },
++    {
++      "id": "2018-one-of-five-million-protests",
++      "title": {
++        "fr": "Manifestations « 1 sur 5 millions »",
++        "en": "'One of Five Million' protests",
++        "de": "Proteste „1 von 5 Millionen“",
++        "draft": ["en", "de"]
++      },
++      "type": "demonstration",
++      "start": {"date": "2018-12-08"},
++      "end": {"date": "2020-03"},
++      "summary": {
++        "fr": "Après l'agression d'un opposant, des manifestations hebdomadaires contre Vučić se tiennent dans tout le pays pendant plus d'un an ; leur nom répond au président, qui disait ne pas céder même face à cinq millions de manifestants.",
++        "en": "After an assault on an opposition politician, weekly demonstrations against Vučić are held across the country for more than a year; their name answers the president, who said he would not give in even to five million protesters.",
++        "de": "Nach dem Angriff auf einen Oppositionspolitiker finden über ein Jahr lang landesweit wöchentliche Demonstrationen gegen Vučić statt; ihr Name antwortet dem Präsidenten, der sagte, er würde nicht einmal fünf Millionen Demonstranten nachgeben.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-serbia"}, {"id": "post-yugoslav-social-struggles"}],
++      "persons": ["aleksandar-vucic"],
++      "places": ["belgrade"],
++      "status": "draft"
++    },
++    {
++      "id": "2021-environmental-protests-against-rio-tinto",
++      "title": {
++        "fr": "Blocages contre la mine de lithium de Rio Tinto",
++        "en": "Blockades against the Rio Tinto lithium mine",
++        "de": "Blockaden gegen die Lithiummine von Rio Tinto",
++        "draft": ["en", "de"]
++      },
++      "type": "demonstration",
++      "start": {"date": "2021-11-27"},
++      "end": {"date": "2022-01"},
++      "summary": {
++        "fr": "Des blocages de routes dans tout le pays contre le projet de mine de lithium de Rio Tinto dans la vallée du Jadar forcent le gouvernement à l'annuler en janvier 2022 ; relancé en 2024, il provoque de nouvelles manifestations massives en août.",
++        "en": "Road blockades across the country against Rio Tinto's lithium mine project in the Jadar valley force the government to cancel it in January 2022; revived in 2024, it provokes new mass demonstrations in August.",
++        "de": "Straßenblockaden im ganzen Land gegen das Lithiumminenprojekt von Rio Tinto im Jadar-Tal zwingen die Regierung im Januar 2022 zur Absage; 2024 wiederbelebt, löst es im August neue Massendemonstrationen aus.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-serbia"}, {"id": "post-yugoslav-social-struggles"}],
++      "places": ["jadar-valley", "belgrade"],
++      "status": "draft"
++    },
++    {
++      "id": "2023-serbia-against-violence-protests",
++      "title": {
++        "fr": "« Serbie contre la violence »",
++        "en": "'Serbia Against Violence'",
++        "de": "„Serbien gegen Gewalt“",
++        "draft": ["en", "de"]
++      },
++      "type": "demonstration",
++      "start": {"date": "2023-05-08"},
++      "end": {"date": "2023-12"},
++      "summary": {
++        "fr": "Après deux tueries de masse, dont une dans une école de Belgrade, d'immenses manifestations accusent le pouvoir et ses médias d'entretenir un climat de violence ; elles se prolongent jusqu'aux élections contestées de décembre.",
++        "en": "After two mass shootings, one of them in a Belgrade school, huge demonstrations accuse the government and its media of fostering a climate of violence; they continue until the disputed elections in December.",
++        "de": "Nach zwei Amokläufen, einer davon in einer Belgrader Schule, werfen riesige Demonstrationen der Regierung und ihren Medien vor, ein Klima der Gewalt zu schüren; sie dauern bis zu den umstrittenen Wahlen im Dezember an.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-serbia"}, {"id": "post-yugoslav-social-struggles"}],
++      "places": ["belgrade"],
++      "status": "draft"
++    },
++    {
++      "id": "2024-novi-sad-railway-station-canopy-collapse",
++      "title": {
++        "fr": "Effondrement de l'auvent de la gare de Novi Sad",
++        "en": "Novi Sad railway station canopy collapse",
++        "de": "Einsturz des Bahnhofsvordachs in Novi Sad",
++        "draft": ["en", "de"]
++      },
++      "type": "disaster",
++      "start": {"date": "2024-11-01"},
++      "summary": {
++        "fr": "L'auvent de béton de la gare, rénovée peu avant dans le cadre de contrats avec des entreprises chinoises, s'effondre et tue seize personnes : la catastrophe devient le symbole de la corruption du régime.",
++        "en": "The concrete canopy of the station, recently renovated under contracts with Chinese companies, collapses and kills sixteen people: the disaster becomes the symbol of the regime's corruption.",
++        "de": "Das Betonvordach des kurz zuvor im Rahmen von Verträgen mit chinesischen Firmen renovierten Bahnhofs stürzt ein und tötet sechzehn Menschen: Die Katastrophe wird zum Symbol der Korruption des Regimes.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-serbia"}],
++      "places": ["novi-sad"],
++      "status": "draft"
++    },
++    {
++      "id": "2024-serbian-student-movement",
++      "title": {
++        "fr": "Soulèvement étudiant serbe",
++        "en": "Serbian student uprising",
++        "de": "Serbischer Studentenaufstand",
++        "draft": ["en", "de"]
++      },
++      "type": "period",
++      "start": {"date": "2024-11"},
++      "end": {"date": "2026-10-25"},
++      "summary": {
++        "fr": "Partis de minutes de silence pour les victimes de Novi Sad, les étudiants occupent les universités, s'organisent en assemblées plénières sans chefs et entraînent une grande partie de la population ; en deux ans, ils font tomber le gouvernement puis le régime de Vučić par les urnes.",
++        "en": "Starting with minutes of silence for the Novi Sad victims, students occupy the universities, organise themselves in leaderless plenary assemblies and draw in a large part of the population; within two years they bring down the government and then Vučić's regime at the ballot box.",
++        "de": "Ausgehend von Schweigeminuten für die Opfer von Novi Sad besetzen Studenten die Universitäten, organisieren sich in führerlosen Plenarversammlungen und ziehen einen großen Teil der Bevölkerung mit; binnen zwei Jahren stürzen sie die Regierung und dann das Regime Vučićs an der Wahlurne.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-serbia"}, {"id": "post-yugoslav-social-struggles"}],
++      "places": ["novi-sad", "belgrade"],
++      "organizations": ["student-list"],
++      "sources": [{"ref": "jamnews-serbia-protests-timeline"}],
++      "status": "draft"
++    },
++    {
++      "id": "2025-resignation-of-milos-vucevic",
++      "title": {
++        "fr": "Démission du Premier ministre Vučević",
++        "en": "Resignation of Prime Minister Vučević",
++        "de": "Rücktritt von Ministerpräsident Vučević",
++        "draft": ["en", "de"]
++      },
++      "type": "government",
++      "start": {"date": "2025-01-28"},
++      "summary": {
++        "fr": "Après l'agression d'étudiants par des militants du parti au pouvoir à Novi Sad, le Premier ministre démissionne, première concession majeure du régime.",
++        "en": "After students are assaulted by ruling-party activists in Novi Sad, the prime minister resigns, the regime's first major concession.",
++        "de": "Nach einem Angriff von Aktivisten der Regierungspartei auf Studenten in Novi Sad tritt der Ministerpräsident zurück, das erste große Zugeständnis des Regimes.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "2024-serbian-student-movement"}],
++      "places": ["belgrade"],
++      "organizations": ["serbian-progressive-party"],
++      "status": "draft"
++    },
++    {
++      "id": "2025-march-15-belgrade-rally",
++      "title": {
++        "fr": "Rassemblement du 15 mars 2025 à Belgrade",
++        "en": "15 March 2025 rally in Belgrade",
++        "de": "Großkundgebung vom 15. März 2025 in Belgrad",
++        "draft": ["en", "de"]
++      },
++      "type": "demonstration",
++      "start": {"date": "2025-03-15"},
++      "summary": {
++        "fr": "Venus à pied de tout le pays, des centaines de milliers de manifestants convergent vers Belgrade : la plus grande manifestation de l'histoire de la Serbie.",
++        "en": "Having walked from all over the country, hundreds of thousands of demonstrators converge on Belgrade: the largest demonstration in Serbia's history.",
++        "de": "Zu Fuß aus dem ganzen Land angereist, strömen Hunderttausende Demonstranten nach Belgrad: die größte Demonstration in der Geschichte Serbiens.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "2024-serbian-student-movement"}],
++      "places": ["belgrade"],
++      "sources": [{"ref": "aljazeera-2026-09-28-serbia-snap-election"}],
++      "status": "draft"
++    },
++    {
++      "id": "2026-resignation-of-aleksandar-vucic",
++      "title": {
++        "fr": "Démission de Vučić et élections anticipées",
++        "en": "Vučić's resignation and snap election",
++        "de": "Rücktritt Vučićs und vorgezogene Wahlen",
++        "draft": ["en", "de"]
++      },
++      "type": "government",
++      "start": {"date": "2026-09-27"},
++      "summary": {
++        "fr": "Cédant à la principale revendication du mouvement, Vučić convoque des législatives anticipées puis démissionne de la présidence, à laquelle il ne peut plus se représenter, pour mener la campagne de son parti.",
++        "en": "Yielding to the movement's main demand, Vučić calls snap parliamentary elections and then resigns the presidency, for which he cannot run again, to lead his party's campaign.",
++        "de": "Der Hauptforderung der Bewegung nachgebend, ruft Vučić vorgezogene Parlamentswahlen aus und tritt dann vom Präsidentenamt zurück, für das er nicht mehr kandidieren kann, um den Wahlkampf seiner Partei zu führen.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "2024-serbian-student-movement"}],
++      "persons": ["aleksandar-vucic"],
++      "places": ["belgrade"],
++      "sources": [{"ref": "aljazeera-2026-09-27-vucic-resigns"}],
++      "status": "draft"
++    },
++    {
++      "id": "2026-serbian-parliamentary-election",
++      "title": {
++        "fr": "Victoire de la Liste étudiante",
++        "en": "Victory of the Student List",
++        "de": "Sieg der Studentenliste",
++        "draft": ["en", "de"]
++      },
++      "type": "election",
++      "start": {"date": "2026-10-25"},
++      "summary": {
++        "fr": "La Liste étudiante, sans dirigeants professionnels de la politique, obtient 140 sièges sur 250 ; Vučić reconnaît sa défaite après douze ans de domination de son parti. Le nouveau Parlement se réunit le 17 novembre.",
++        "en": "The Student List, with no professional politicians as leaders, wins 140 of 250 seats; Vučić concedes defeat after twelve years of dominance by his party. The new parliament meets on 17 November.",
++        "de": "Die Studentenliste ohne Berufspolitiker an der Spitze erringt 140 von 250 Sitzen; Vučić räumt nach zwölf Jahren Vorherrschaft seiner Partei die Niederlage ein. Das neue Parlament tritt am 17. November zusammen.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-serbia"}, {"id": "post-yugoslav-social-struggles"}],
++      "persons": ["aleksandar-vucic", "ilija-srdanovic"],
++      "places": ["belgrade"],
++      "organizations": ["student-list", "serbian-progressive-party"],
++      "sources": [
++        {"ref": "jamnews-serbia-protests-timeline"},
++        {"ref": "euobserver-2026-11-serbia-student-movement"}
++      ],
++      "status": "draft"
++    },
++    {
++      "id": "1997-djukanovic-breaks-with-milosevic",
++      "title": {
++        "fr": "Đukanović rompt avec Milošević",
++        "en": "Đukanović breaks with Milošević",
++        "de": "Đukanović bricht mit Milošević",
++        "draft": ["en", "de"]
++      },
++      "type": "split",
++      "start": {"date": "1997"},
++      "summary": {
++        "fr": "Le parti au pouvoir au Monténégro se divise ; Milo Đukanović, qui l'emporte, prend ses distances avec Belgrade, se rapproche de l'Occident et adopte le mark allemand puis l'euro.",
++        "en": "Montenegro's ruling party splits; Milo Đukanović, who prevails, distances himself from Belgrade, moves closer to the West and adopts the German mark and then the euro.",
++        "de": "Montenegros Regierungspartei spaltet sich; Milo Đukanović setzt sich durch, distanziert sich von Belgrad, nähert sich dem Westen an und führt die D-Mark und dann den Euro ein.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-montenegro"}],
++      "persons": ["milo-djukanovic", "slobodan-milosevic"],
++      "places": ["podgorica"],
++      "organizations": ["dps-montenegro"],
++      "status": "draft"
++    },
++    {
++      "id": "2006-montenegrin-independence",
++      "title": {
++        "fr": "Indépendance du Monténégro",
++        "en": "Independence of Montenegro",
++        "de": "Unabhängigkeit Montenegros",
++        "draft": ["en", "de"]
++      },
++      "type": "independence",
++      "start": {"date": "2006-05-21"},
++      "end": {"date": "2006-06-03"},
++      "summary": {
++        "fr": "Au référendum, 55,5 % des votants choisissent l'indépendance, juste au-dessus du seuil fixé par l'UE ; le Monténégro proclame son indépendance le 3 juin et la Serbie devient à son tour un État indépendant.",
++        "en": "In the referendum, 55.5% of voters choose independence, just above the threshold set by the EU; Montenegro proclaims independence on 3 June and Serbia in turn becomes an independent state.",
++        "de": "Beim Referendum stimmen 55,5 % für die Unabhängigkeit, knapp über der von der EU festgelegten Schwelle; Montenegro erklärt am 3. Juni seine Unabhängigkeit, und Serbien wird seinerseits ein unabhängiger Staat.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-montenegro"}, {"id": "post-yugoslav-serbia"}, {"id": "world-states"}],
++      "persons": ["milo-djukanovic"],
++      "places": ["podgorica"],
++      "organizations": ["dps-montenegro"],
++      "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
++      "status": "draft"
++    },
++    {
++      "id": "2017-montenegro-joins-nato",
++      "title": {
++        "fr": "Entrée du Monténégro dans l'OTAN",
++        "en": "Montenegro joins NATO",
++        "de": "Montenegro tritt der NATO bei",
++        "draft": ["en", "de"]
++      },
++      "type": "treaty",
++      "start": {"date": "2017-06-05"},
++      "summary": {
++        "fr": "Malgré l'opposition d'une grande partie de la population, marquée par les bombardements de 1999, et une tentative de coup d'État prorusse présumée en 2016, le Monténégro adhère à l'OTAN.",
++        "en": "Despite opposition from a large part of the population, marked by the 1999 bombing, and an alleged pro-Russian coup attempt in 2016, Montenegro joins NATO.",
++        "de": "Trotz des Widerstands eines großen Teils der von den Bombardierungen von 1999 geprägten Bevölkerung und eines mutmaßlichen prorussischen Putschversuchs 2016 tritt Montenegro der NATO bei.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-montenegro"}, {"id": "world-states"}],
++      "organizations": ["nato"],
++      "status": "draft"
++    },
++    {
++      "id": "2020-fall-of-the-dps",
++      "title": {
++        "fr": "Défaite du DPS après trente ans de pouvoir",
++        "en": "Defeat of the DPS after thirty years in power",
++        "de": "Niederlage der DPS nach dreißig Jahren an der Macht",
++        "draft": ["en", "de"]
++      },
++      "type": "election",
++      "start": {"date": "2020-08-30"},
++      "summary": {
++        "fr": "Après des mois de processions contre une loi sur les biens de l'Église orthodoxe serbe, l'opposition remporte les législatives ; Đukanović perd ensuite la présidence en 2023.",
++        "en": "After months of processions against a law on the property of the Serbian Orthodox Church, the opposition wins the parliamentary election; Đukanović then loses the presidency in 2023.",
++        "de": "Nach monatelangen Prozessionen gegen ein Gesetz über das Eigentum der Serbisch-Orthodoxen Kirche gewinnt die Opposition die Parlamentswahl; Đukanović verliert 2023 auch die Präsidentschaft.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-montenegro"}],
++      "persons": ["milo-djukanovic"],
++      "organizations": ["dps-montenegro"],
++      "status": "draft"
++    },
++    {
++      "id": "2026-montenegro-accession-treaty-working-party",
++      "title": {
++        "fr": "Le Monténégro dans la dernière phase vers l'UE",
++        "en": "Montenegro in the final phase towards the EU",
++        "de": "Montenegro in der Endphase zum EU-Beitritt",
++        "draft": ["en", "de"]
++      },
++      "type": "other",
++      "start": {"date": "2026-04-22"},
++      "summary": {
++        "fr": "Les États membres créent le groupe chargé de rédiger le traité d'adhésion du Monténégro, qui a ouvert tous les chapitres de négociation et vise une entrée dans l'UE en 2028.",
++        "en": "The member states set up the group tasked with drafting Montenegro's accession treaty; Montenegro has opened all negotiating chapters and aims to join the EU in 2028.",
++        "de": "Die Mitgliedstaaten setzen die Arbeitsgruppe zur Ausarbeitung des Beitrittsvertrags Montenegros ein, das alle Verhandlungskapitel eröffnet hat und 2028 der EU beitreten will.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-montenegro"}],
++      "places": ["brussels"],
++      "organizations": ["european-union"],
++      "sources": [{"ref": "consilium-montenegro-accession"}],
++      "status": "draft"
++    },
++    {
++      "id": "2015-macedonian-political-crisis",
++      "title": {
++        "fr": "Crise des écoutes et « révolution colorée »",
++        "en": "Wiretapping crisis and 'Colourful Revolution'",
++        "de": "Abhörskandal und „Bunte Revolution“",
++        "draft": ["en", "de"]
++      },
++      "type": "demonstration",
++      "start": {"date": "2015-02"},
++      "end": {"date": "2017-05"},
++      "summary": {
++        "fr": "L'opposition publie des écoutes révélant la surveillance de masse et la corruption du gouvernement Gruevski ; des manifestations, qui jettent de la peinture sur les monuments du projet Skopje 2014, durent jusqu'à sa chute.",
++        "en": "The opposition publishes wiretaps revealing mass surveillance and corruption by the Gruevski government; demonstrations, throwing paint at the monuments of the Skopje 2014 project, last until its fall.",
++        "de": "Die Opposition veröffentlicht Abhörprotokolle, die Massenüberwachung und Korruption der Regierung Gruevski enthüllen; Demonstrationen, bei denen Farbe auf die Denkmäler des Projekts Skopje 2014 geworfen wird, dauern bis zu ihrem Sturz an.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-north-macedonia"}, {"id": "post-yugoslav-social-struggles"}],
++      "persons": ["nikola-gruevski", "zoran-zaev"],
++      "places": ["skopje"],
++      "organizations": ["vmro-dpmne"],
++      "status": "draft"
++    },
++    {
++      "id": "2017-storming-of-the-macedonian-parliament",
++      "title": {
++        "fr": "Assaut contre le Parlement macédonien",
++        "en": "Storming of the Macedonian parliament",
++        "de": "Sturm auf das mazedonische Parlament",
++        "draft": ["en", "de"]
++      },
++      "type": "other",
++      "start": {"date": "2017-04-27"},
++      "summary": {
++        "fr": "Des partisans nationalistes de l'ancien régime envahissent le Parlement et frappent des députés lors de l'élection d'un Albanais à la présidence du Parlement ; Zoran Zaev forme le gouvernement en mai.",
++        "en": "Nationalist supporters of the old regime invade parliament and beat up deputies during the election of an Albanian speaker; Zoran Zaev forms the government in May.",
++        "de": "Nationalistische Anhänger des alten Regimes dringen ins Parlament ein und verprügeln Abgeordnete bei der Wahl eines albanischen Parlamentspräsidenten; Zoran Zaev bildet im Mai die Regierung.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "2015-macedonian-political-crisis"}],
++      "persons": ["zoran-zaev"],
++      "places": ["skopje"],
++      "status": "draft"
++    },
++    {
++      "id": "2018-prespa-agreement",
++      "title": {
++        "fr": "Accord de Prespa",
++        "en": "Prespa Agreement",
++        "de": "Prespa-Abkommen",
++        "draft": ["en", "de"]
++      },
++      "type": "treaty",
++      "start": {"date": "2018-06-17"},
++      "summary": {
++        "fr": "La Grèce et la Macédoine règlent le conflit sur le nom : le pays devient la Macédoine du Nord en février 2019, ce qui lève le veto grec à son entrée dans l'OTAN, effective en mars 2020.",
++        "en": "Greece and Macedonia settle the name dispute: the country becomes North Macedonia in February 2019, lifting the Greek veto on its entry into NATO, effective in March 2020.",
++        "de": "Griechenland und Mazedonien legen den Namensstreit bei: Das Land heißt ab Februar 2019 Nordmazedonien, womit das griechische Veto gegen seinen NATO-Beitritt im März 2020 entfällt.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-north-macedonia"}, {"id": "world-states"}],
++      "persons": ["zoran-zaev"],
++      "places": ["lake-prespa"],
++      "organizations": ["nato"],
++      "status": "draft"
++    },
++    {
++      "id": "2025-kocani-nightclub-fire",
++      "title": {
++        "fr": "Incendie de la discothèque de Kočani",
++        "en": "Kočani nightclub fire",
++        "de": "Brand in der Diskothek von Kočani",
++        "draft": ["en", "de"]
++      },
++      "type": "disaster",
++      "start": {"date": "2025-03-16"},
++      "summary": {
++        "fr": "L'incendie d'une discothèque sans autorisation valable tue une soixantaine de jeunes lors d'un concert ; des manifestations dénoncent la corruption qui a permis son fonctionnement.",
++        "en": "A fire in a nightclub without a valid licence kills some sixty young people during a concert; demonstrations denounce the corruption that allowed it to operate.",
++        "de": "Ein Brand in einer Diskothek ohne gültige Genehmigung tötet bei einem Konzert rund sechzig junge Menschen; Demonstrationen prangern die Korruption an, die ihren Betrieb ermöglichte.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-north-macedonia"}, {"id": "post-yugoslav-social-struggles"}],
++      "places": ["kocani"],
++      "status": "draft"
++    },
++    {
++      "id": "2026-macedonian-minimum-wage-mobilisation",
++      "title": {
++        "fr": "Mobilisation syndicale pour le salaire minimum",
++        "en": "Union mobilisation for the minimum wage",
++        "de": "Gewerkschaftsmobilisierung für den Mindestlohn",
++        "draft": ["en", "de"]
++      },
++      "type": "demonstration",
++      "start": {"date": "2026-01-28"},
++      "summary": {
++        "fr": "Face à l'inflation, la Fédération des syndicats exige un salaire minimum de 600 euros, manifeste à Skopje et menace de grève générale ; le gouvernement Mickoski n'accorde des hausses qu'aux fonctionnaires.",
++        "en": "Faced with inflation, the Federation of Trade Unions demands a minimum wage of 600 euros, demonstrates in Skopje and threatens a general strike; the Mickoski government grants increases only to civil servants.",
++        "de": "Angesichts der Inflation fordert der Gewerkschaftsbund einen Mindestlohn von 600 Euro, demonstriert in Skopje und droht mit Generalstreik; die Regierung Mickoski gewährt Erhöhungen nur den Staatsbediensteten.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-north-macedonia"}, {"id": "post-yugoslav-social-struggles"}],
++      "persons": ["hristijan-mickoski"],
++      "places": ["skopje"],
++      "sources": [{"ref": "bta-2026-north-macedonia-unions"}],
++      "status": "draft"
++    },
++    {
++      "id": "1991-republic-of-kosova",
++      "title": {
++        "fr": "République du Kosova et résistance civile",
++        "en": "Republic of Kosova and civil resistance",
++        "de": "Republik Kosova und ziviler Widerstand",
++        "draft": ["en", "de"]
++      },
++      "type": "period",
++      "start": {"date": "1991-09", "qualifier": "circa"},
++      "end": {"date": "1999-06"},
++      "summary": {
++        "fr": "Exclus des emplois publics et des écoles, les Albanais organisent, sous la direction d'Ibrahim Rugova, un État parallèle avec ses élections, ses impôts et ses écoles clandestines, dans une stratégie non violente.",
++        "en": "Excluded from public jobs and schools, the Albanians, led by Ibrahim Rugova, organise a parallel state with its own elections, taxes and clandestine schools, in a non-violent strategy.",
++        "de": "Aus öffentlichen Stellen und Schulen ausgeschlossen, organisieren die Albaner unter Ibrahim Rugova einen Parallelstaat mit eigenen Wahlen, Steuern und Untergrundschulen, in einer gewaltfreien Strategie.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-kosovo"}],
++      "persons": ["ibrahim-rugova"],
++      "places": ["pristina"],
++      "organizations": ["league-of-democratic-kosovo"],
++      "status": "draft"
++    },
++    {
++      "id": "1997-pristina-student-protests",
++      "title": {
++        "fr": "Manifestations étudiantes de Pristina",
++        "en": "Pristina student protests",
++        "de": "Studentenproteste in Pristina",
++        "draft": ["en", "de"]
++      },
++      "type": "demonstration",
++      "start": {"date": "1997-10-01"},
++      "summary": {
++        "fr": "Les étudiants albanais manifestent pour récupérer les locaux de l'université ; la répression policière accélère la radicalisation de la jeunesse vers la lutte armée.",
++        "en": "Albanian students demonstrate to recover the university premises; police repression accelerates the radicalisation of young people towards armed struggle.",
++        "de": "Albanische Studenten demonstrieren für die Rückgabe der Universitätsgebäude; die Polizeirepression beschleunigt die Radikalisierung der Jugend hin zum bewaffneten Kampf.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-kosovo"}, {"id": "post-yugoslav-social-struggles"}],
++      "places": ["pristina"],
++      "status": "draft"
++    },
++    {
++      "id": "1999-un-administration-of-kosovo",
++      "title": {
++        "fr": "Administration du Kosovo par l'ONU",
++        "en": "UN administration of Kosovo",
++        "de": "UN-Verwaltung des Kosovo",
++        "draft": ["en", "de"]
++      },
++      "type": "other",
++      "start": {"date": "1999-06-10"},
++      "summary": {
++        "fr": "La résolution 1244 place le Kosovo sous administration internationale et sous la protection de la force de l'OTAN ; des dizaines de milliers de Serbes et de Roms fuient ou sont chassés.",
++        "en": "Resolution 1244 places Kosovo under international administration and the protection of the NATO force; tens of thousands of Serbs and Roma flee or are driven out.",
++        "de": "Die Resolution 1244 stellt das Kosovo unter internationale Verwaltung und den Schutz der NATO-Truppe; Zehntausende Serben und Roma fliehen oder werden vertrieben.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-kosovo"}],
++      "places": ["pristina"],
++      "organizations": ["unmik", "nato", "united-nations"],
++      "status": "draft"
++    },
++    {
++      "id": "2004-kosovo-unrest",
++      "title": {
++        "fr": "Émeutes antiserbes de mars 2004",
++        "en": "March 2004 anti-Serb riots",
++        "de": "Antiserbische Unruhen im März 2004",
++        "draft": ["en", "de"]
++      },
++      "type": "massacre",
++      "start": {"date": "2004-03-17"},
++      "summary": {
++        "fr": "Des émeutes albanaises visent les enclaves serbes, des églises et des maisons ; elles font une vingtaine de morts et des milliers de déplacés.",
++        "en": "Albanian riots target Serbian enclaves, churches and houses; they leave about twenty dead and thousands displaced.",
++        "de": "Albanische Ausschreitungen richten sich gegen serbische Enklaven, Kirchen und Häuser; sie fordern rund zwanzig Tote und Tausende Vertriebene.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-kosovo"}],
++      "places": ["mitrovica"],
++      "status": "draft"
++    },
++    {
++      "id": "2008-kosovo-declaration-of-independence",
++      "title": {
++        "fr": "Déclaration d'indépendance du Kosovo",
++        "en": "Kosovo declaration of independence",
++        "de": "Unabhängigkeitserklärung des Kosovo",
++        "draft": ["en", "de"]
++      },
++      "type": "independence",
++      "start": {"date": "2008-02-17"},
++      "summary": {
++        "fr": "Le Parlement proclame l'indépendance, reconnue par les États-Unis et la plupart des pays de l'UE mais rejetée par la Serbie, la Russie et la Chine ; à Belgrade, des émeutiers incendient l'ambassade américaine.",
++        "en": "Parliament proclaims independence, recognised by the United States and most EU countries but rejected by Serbia, Russia and China; in Belgrade, rioters set fire to the US embassy.",
++        "de": "Das Parlament erklärt die Unabhängigkeit, die von den USA und den meisten EU-Ländern anerkannt, von Serbien, Russland und China aber abgelehnt wird; in Belgrad stecken Randalierer die US-Botschaft in Brand.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-kosovo"}, {"id": "post-yugoslav-serbia"}, {"id": "world-states"}],
++      "places": ["pristina"],
++      "status": "draft"
++    },
++    {
++      "id": "2013-brussels-agreement",
++      "title": {
++        "fr": "Accord de Bruxelles",
++        "en": "Brussels Agreement",
++        "de": "Brüsseler Abkommen",
++        "draft": ["en", "de"]
++      },
++      "type": "treaty",
++      "start": {"date": "2013-04-19"},
++      "summary": {
++        "fr": "Sous l'égide de l'UE, Belgrade et Pristina s'accordent sur l'intégration du nord du Kosovo à majorité serbe dans les institutions kosovares, contre une association de communes serbes jamais créée.",
++        "en": "Under EU auspices, Belgrade and Pristina agree on integrating Serb-majority northern Kosovo into Kosovo's institutions, in exchange for an association of Serb municipalities that is never created.",
++        "de": "Unter EU-Vermittlung einigen sich Belgrad und Pristina auf die Eingliederung des serbisch geprägten Nordkosovo in die kosovarischen Institutionen, im Gegenzug für einen nie gegründeten Verband serbischer Gemeinden.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-kosovo"}, {"id": "post-yugoslav-serbia"}],
++      "places": ["brussels"],
++      "organizations": ["european-union"],
++      "status": "draft"
++    },
++    {
++      "id": "2021-vetevendosje-landslide",
++      "title": {
++        "fr": "Victoire écrasante de Vetëvendosje",
++        "en": "Vetëvendosje landslide",
++        "de": "Erdrutschsieg von Vetëvendosje",
++        "draft": ["en", "de"]
++      },
++      "type": "election",
++      "start": {"date": "2021-02-14"},
++      "summary": {
++        "fr": "Le mouvement de gauche nationaliste d'Albin Kurti, issu des manifestations étudiantes, remporte la moitié des voix contre les partis issus de l'ancienne guérilla, accusés de corruption.",
++        "en": "Albin Kurti's left-nationalist movement, born from student protests, wins half the vote against the parties descended from the former guerrilla, accused of corruption.",
++        "de": "Albin Kurtis linksnationalistische, aus Studentenprotesten hervorgegangene Bewegung gewinnt die Hälfte der Stimmen gegen die korruptionsbelasteten Parteien der früheren Guerilla.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-kosovo"}],
++      "persons": ["albin-kurti"],
++      "organizations": ["vetevendosje"],
++      "status": "draft"
++    },
++    {
++      "id": "2023-banjska-attack",
++      "title": {
++        "fr": "Attaque de Banjska",
++        "en": "Banjska attack",
++        "de": "Angriff von Banjska",
++        "draft": ["en", "de"]
++      },
++      "type": "other",
++      "start": {"date": "2023-09-24"},
++      "summary": {
++        "fr": "Un commando serbe lourdement armé tue un policier kosovar et se retranche dans un monastère avant d'être neutralisé ; Pristina accuse Belgrade d'avoir soutenu l'opération.",
++        "en": "A heavily armed Serbian commando kills a Kosovo police officer and barricades itself in a monastery before being neutralised; Pristina accuses Belgrade of backing the operation.",
++        "de": "Ein schwer bewaffnetes serbisches Kommando tötet einen kosovarischen Polizisten und verschanzt sich in einem Kloster, bevor es ausgeschaltet wird; Pristina wirft Belgrad vor, die Aktion unterstützt zu haben.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-kosovo"}, {"id": "post-yugoslav-serbia"}],
++      "places": ["banjska"],
++      "status": "draft"
++    },
++    {
++      "id": "2025-kosovo-institutional-crisis",
++      "title": {
++        "fr": "Crise institutionnelle au Kosovo",
++        "en": "Institutional crisis in Kosovo",
++        "de": "Institutionelle Krise im Kosovo",
++        "draft": ["en", "de"]
++      },
++      "type": "crisis",
++      "start": {"date": "2025-02-09"},
++      "ongoing": true,
++      "summary": {
++        "fr": "Arrivé en tête en février 2025 sans majorité, Kurti ne forme un gouvernement qu'en février 2026 après des élections anticipées ; faute de majorité des deux tiers pour élire un président, de nouvelles élections en juin aboutissent à un autre gouvernement Kurti en septembre.",
++        "en": "Coming first in February 2025 without a majority, Kurti forms a government only in February 2026 after a snap election; lacking a two-thirds majority to elect a president, new elections in June lead to another Kurti government in September.",
++        "de": "Im Februar 2025 stärkste Kraft ohne Mehrheit, bildet Kurti erst im Februar 2026 nach vorgezogenen Wahlen eine Regierung; mangels Zweidrittelmehrheit für die Präsidentenwahl führen Neuwahlen im Juni im September zu einer weiteren Regierung Kurti.",
++        "draft": ["en", "de"]
++      },
++      "parents": [{"id": "post-yugoslav-kosovo"}],
++      "persons": ["albin-kurti"],
++      "places": ["pristina"],
++      "organizations": ["vetevendosje"],
++      "sources": [{"ref": "aa-2026-02-12-kosovo-government"}, {"ref": "abc-2026-09-kosovo-government-impasse"}],
++      "status": "draft"
++    }
++  ]
++}
+diff --git a/data/nodes/yugoslavia.json b/data/nodes/yugoslavia.json
+index 9912338..8648ea8 100644
+--- a/data/nodes/yugoslavia.json
++++ b/data/nodes/yugoslavia.json
+@@ -2690,7 +2690,9 @@
+       "parents": [
+         {"id": "1991-dissolution-and-wars"},
+         {"id": "yugoslavia-national-question"},
+-        {"id": "world-states"}
++        {"id": "world-states"},
++        {"id": "post-yugoslav-slovenia"},
++        {"id": "post-yugoslav-croatia"}
+       ],
+       "places": ["ljubljana", "zagreb"],
+       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
+@@ -2713,7 +2715,11 @@
+         "de": "Die Jugoslawische Volksarmee greift in Slowenien ein und zieht sich nach dem Abkommen von Brioni zurück; Slowenien ohne nennenswerte serbische Minderheit wird ziehen gelassen.",
+         "draft": ["en", "de"]
+       },
+-      "parents": [{"id": "1991-yugoslav-wars"}, {"id": "1991-dissolution-and-wars"}],
++      "parents": [
++        {"id": "1991-yugoslav-wars"},
++        {"id": "1991-dissolution-and-wars"},
++        {"id": "post-yugoslav-slovenia"}
++      ],
+       "places": ["slovenia"],
+       "organizations": ["jna"],
+       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
+@@ -2736,7 +2742,11 @@
+         "de": "Serbische Milizen in der Krajina erobern mit Unterstützung der Bundesarmee ein Drittel Kroatiens und vertreiben die Kroaten; Zagreb erobert das Gebiet 1995 zurück und vertreibt seinerseits die serbische Bevölkerung.",
+         "draft": ["en", "de"]
+       },
+-      "parents": [{"id": "1991-yugoslav-wars"}, {"id": "yugoslavia-national-question"}],
++      "parents": [
++        {"id": "1991-yugoslav-wars"},
++        {"id": "yugoslavia-national-question"},
++        {"id": "post-yugoslav-croatia", "deep": true}
++      ],
+       "places": ["croatia"],
+       "organizations": ["jna", "hdz"],
+       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
+@@ -2781,7 +2791,11 @@
+         "de": "Nach einem Referendum erklärt Makedonien am 25. September seine Unabhängigkeit; es geht ohne Krieg, doch Griechenland bestreitet fast dreißig Jahre lang seinen Namen.",
+         "draft": ["en", "de"]
+       },
+-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "yugoslavia-national-question"}],
++      "parents": [
++        {"id": "1991-dissolution-and-wars"},
++        {"id": "yugoslavia-national-question"},
++        {"id": "post-yugoslav-north-macedonia"}
++      ],
+       "places": ["north-macedonia"],
+       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
+       "status": "draft"
+@@ -2802,7 +2816,12 @@
+         "de": "Zehntausende Einwohner aller Nationalitäten, viele Arbeiter und Studenten, demonstrieren gegen den Krieg und die nationalistischen Parteien; serbische Heckenschützen eröffnen das Feuer und töten zwei junge Frauen.",
+         "draft": ["en", "de"]
+       },
+-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "yugoslavia-labour-and-left"}],
++      "parents": [
++        {"id": "1991-dissolution-and-wars"},
++        {"id": "yugoslavia-labour-and-left"},
++        {"id": "post-yugoslav-bosnia-and-herzegovina"},
++        {"id": "post-yugoslav-social-struggles"}
++      ],
+       "places": ["sarajevo"],
+       "status": "draft"
+     },
+@@ -2823,7 +2842,11 @@
+         "de": "Nach dem Unabhängigkeitsreferendum führen die von Belgrad unterstützten bosnisch-serbischen Truppen und dann kroatische Nationalisten einen Teilungskrieg mit ethnischen Säuberungen; er fordert etwa 100 000 Tote und mehr als zwei Millionen Vertriebene.",
+         "draft": ["en", "de"]
+       },
+-      "parents": [{"id": "1991-yugoslav-wars"}, {"id": "1991-dissolution-and-wars"}],
++      "parents": [
++        {"id": "1991-yugoslav-wars"},
++        {"id": "1991-dissolution-and-wars"},
++        {"id": "post-yugoslav-bosnia-and-herzegovina", "deep": true}
++      ],
+       "persons": ["alija-izetbegovic", "slobodan-milosevic", "franjo-tudjman"],
+       "places": ["bosnia-and-herzegovina"],
+       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
+@@ -2867,7 +2890,12 @@
+         "de": "Serbien und Montenegro verabschieden die Verfassung einer Bundesrepublik Jugoslawien, die sich als alleinige Nachfolgerin versteht: Die sozialistische Föderation existiert nicht mehr.",
+         "draft": ["en", "de"]
+       },
+-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "world-states"}],
++      "parents": [
++        {"id": "1991-dissolution-and-wars"},
++        {"id": "world-states"},
++        {"id": "post-yugoslav-serbia"},
++        {"id": "post-yugoslav-montenegro"}
++      ],
+       "places": ["belgrade"],
+       "sources": [
+         {"ref": "wp-en-breakup-of-yugoslavia"},
+@@ -2891,7 +2919,12 @@
+         "de": "Der Sicherheitsrat verhängt ein vollständiges Handelsembargo gegen Serbien und Montenegro; die Bevölkerung zahlt den Preis, während Regime und Mafias am Schmuggel verdienen.",
+         "draft": ["en", "de"]
+       },
+-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "yugoslavia-great-powers-and-non-alignment"}],
++      "parents": [
++        {"id": "1991-dissolution-and-wars"},
++        {"id": "yugoslavia-great-powers-and-non-alignment"},
++        {"id": "post-yugoslav-serbia"},
++        {"id": "post-yugoslav-montenegro"}
++      ],
+       "organizations": ["united-nations"],
+       "status": "draft"
+     },
+@@ -2915,7 +2948,9 @@
+       "parents": [
+         {"id": "1991-dissolution-and-wars"},
+         {"id": "yugoslavia-labour-and-left"},
+-        {"id": "world-economy"}
++        {"id": "world-economy"},
++        {"id": "post-yugoslav-serbia"},
++        {"id": "post-yugoslav-social-struggles"}
+       ],
+       "status": "draft"
+     },
+@@ -2935,7 +2970,11 @@
+         "de": "Der Sicherheitsrat richtet in Den Haag ein Tribunal ein, das seit 1991 begangene Kriegsverbrechen, Verbrechen gegen die Menschlichkeit und Völkermord ahndet.",
+         "draft": ["en", "de"]
+       },
+-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "yugoslavia-great-powers-and-non-alignment"}],
++      "parents": [
++        {"id": "1991-dissolution-and-wars"},
++        {"id": "yugoslavia-great-powers-and-non-alignment"},
++        {"id": "post-yugoslav-bosnia-and-herzegovina"}
++      ],
+       "organizations": ["icty", "united-nations"],
+       "status": "draft"
+     },
+@@ -3001,7 +3040,8 @@
+       "parents": [
+         {"id": "1991-dissolution-and-wars"},
+         {"id": "yugoslavia-great-powers-and-non-alignment"},
+-        {"id": "world-states"}
++        {"id": "world-states"},
++        {"id": "post-yugoslav-bosnia-and-herzegovina"}
+       ],
+       "persons": ["slobodan-milosevic", "franjo-tudjman", "alija-izetbegovic"],
+       "places": ["dayton"],
+@@ -3025,7 +3065,12 @@
+         "de": "Die Annullierung von Oppositionssiegen bei den Kommunalwahlen löst drei Monate tägliche Demonstrationen von Studenten und Einwohnern in Belgrad und anderen Städten aus; das Regime erkennt die Ergebnisse schließlich an.",
+         "draft": ["en", "de"]
+       },
+-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "yugoslavia-labour-and-left"}],
++      "parents": [
++        {"id": "1991-dissolution-and-wars"},
++        {"id": "yugoslavia-labour-and-left"},
++        {"id": "post-yugoslav-serbia"},
++        {"id": "post-yugoslav-social-struggles"}
++      ],
+       "persons": ["slobodan-milosevic"],
+       "places": ["belgrade"],
+       "status": "draft"
+@@ -3045,7 +3090,8 @@
+       "parents": [
+         {"id": "1991-yugoslav-wars"},
+         {"id": "1991-dissolution-and-wars"},
+-        {"id": "yugoslavia-national-question"}
++        {"id": "yugoslavia-national-question"},
++        {"id": "post-yugoslav-kosovo", "deep": true}
+       ],
+       "places": ["kosovo"],
+       "organizations": ["kla"],
+@@ -3116,7 +3162,12 @@
+         "de": "Um die Anerkennung des Oppositionssieges zu erzwingen, treten die Bergleute des Kohlereviers Kolubara, das den größten Teil des serbischen Stroms liefert, in den Streik und widerstehen der Polizei: Der Streik ebnet den Weg zum Aufstand.",
+         "draft": ["en", "de"]
+       },
+-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "yugoslavia-labour-and-left"}],
++      "parents": [
++        {"id": "1991-dissolution-and-wars"},
++        {"id": "yugoslavia-labour-and-left"},
++        {"id": "post-yugoslav-serbia"},
++        {"id": "post-yugoslav-social-struggles"}
++      ],
+       "places": ["lazarevac"],
+       "sources": [{"ref": "wp-en-overthrow-of-slobodan-milosevic"}],
+       "status": "draft"
+@@ -3138,7 +3189,12 @@
+         "de": "Nach der Weigerung, Koštunicas Sieg anzuerkennen, stürmen Hunderttausende Demonstranten aus dem ganzen Land in Belgrad Parlament und Staatsfernsehen; Milošević gibt auf. Der Aufstand nützt einer prowestlichen liberalen Opposition.",
+         "draft": ["en", "de"]
+       },
+-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "yugoslavia-labour-and-left"}],
++      "parents": [
++        {"id": "1991-dissolution-and-wars"},
++        {"id": "yugoslavia-labour-and-left"},
++        {"id": "post-yugoslav-serbia"},
++        {"id": "post-yugoslav-social-struggles"}
++      ],
+       "persons": ["slobodan-milosevic", "vojislav-kostunica"],
+       "places": ["belgrade"],
+       "organizations": ["dos", "otpor"],
+@@ -3165,7 +3221,8 @@
+       "parents": [
+         {"id": "1991-yugoslav-wars"},
+         {"id": "1991-dissolution-and-wars"},
+-        {"id": "yugoslavia-national-question"}
++        {"id": "yugoslavia-national-question"},
++        {"id": "post-yugoslav-north-macedonia"}
+       ],
+       "places": ["tetovo", "ohrid"],
+       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
+@@ -3187,7 +3244,7 @@
+         "de": "Am 1. April in Belgrad verhaftet, wird der frühere Präsident dem Internationalen Strafgerichtshof überstellt; er stirbt 2006 in Haft, bevor sein Prozess abgeschlossen ist.",
+         "draft": ["en", "de"]
+       },
+-      "parents": [{"id": "1991-dissolution-and-wars"}],
++      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "post-yugoslav-serbia"}],
+       "persons": ["slobodan-milosevic"],
+       "organizations": ["icty"],
+       "sources": [{"ref": "wp-en-overthrow-of-slobodan-milosevic"}],
+@@ -3209,7 +3266,12 @@
+         "de": "Die Bundesrepublik Jugoslawien wird unter Federführung der Europäischen Union zu einer lockeren Staatenunion Serbien und Montenegro: Der Name Jugoslawien verschwindet. Montenegro trennt sich 2006.",
+         "draft": ["en", "de"]
+       },
+-      "parents": [{"id": "1991-dissolution-and-wars"}, {"id": "world-states"}],
++      "parents": [
++        {"id": "1991-dissolution-and-wars"},
++        {"id": "world-states"},
++        {"id": "post-yugoslav-serbia"},
++        {"id": "post-yugoslav-montenegro"}
++      ],
+       "places": ["belgrade"],
+       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],
+       "status": "draft"
+diff --git a/data/organizations.json b/data/organizations.json
+index 58ed373..0d94016 100644
+--- a/data/organizations.json
++++ b/data/organizations.json
+@@ -9846,6 +9846,115 @@
+       "name": {"fr": "École Praxis", "en": "Praxis School", "de": "Praxis-Gruppe", "draft": ["en", "de"]},
+       "type": "other",
+       "status": "draft"
++    },
++    {
++      "id": "serbian-progressive-party",
++      "name": {
++        "fr": "Parti progressiste serbe",
++        "en": "Serbian Progressive Party",
++        "de": "Serbische Fortschrittspartei",
++        "draft": ["en", "de"]
++      },
++      "aliases": ["SNS"],
++      "type": "party",
++      "status": "draft"
++    },
++    {
++      "id": "vetevendosje",
++      "name": {
++        "fr": "Vetëvendosje (Autodétermination)",
++        "en": "Vetëvendosje (Self-Determination)",
++        "de": "Vetëvendosje (Selbstbestimmung)",
++        "draft": ["en", "de"]
++      },
++      "aliases": ["VV", "Autodétermination"],
++      "type": "party",
++      "status": "draft"
++    },
++    {
++      "id": "unmik",
++      "name": {
++        "fr": "Mission d'administration intérimaire des Nations unies au Kosovo",
++        "en": "United Nations Interim Administration Mission in Kosovo",
++        "de": "Übergangsverwaltungsmission der Vereinten Nationen im Kosovo",
++        "draft": ["en", "de"]
++      },
++      "aliases": ["MINUK", "UNMIK"],
++      "type": "other",
++      "status": "draft"
++    },
++    {
++      "id": "snsd",
++      "name": {
++        "fr": "Alliance des sociaux-démocrates indépendants",
++        "en": "Alliance of Independent Social Democrats",
++        "de": "Bund unabhängiger Sozialdemokraten",
++        "draft": ["en", "de"]
++      },
++      "aliases": ["SNSD"],
++      "type": "party",
++      "status": "draft"
++    },
++    {
++      "id": "student-list",
++      "name": {"fr": "Liste étudiante", "en": "Student List", "de": "Studentenliste", "draft": ["en", "de"]},
++      "aliases": ["Studentska lista"],
++      "type": "other",
++      "status": "draft"
++    },
++    {
++      "id": "slovenian-democratic-party",
++      "name": {
++        "fr": "Parti démocratique slovène",
++        "en": "Slovenian Democratic Party",
++        "de": "Slowenische Demokratische Partei",
++        "draft": ["en", "de"]
++      },
++      "aliases": ["SDS"],
++      "type": "party",
++      "status": "draft"
++    },
++    {
++      "id": "vmro-dpmne",
++      "name": {"fr": "VMRO-DPMNE", "en": "VMRO-DPMNE", "de": "VMRO-DPMNE", "draft": ["en", "de"]},
++      "type": "party",
++      "status": "draft"
++    },
++    {
++      "id": "dps-montenegro",
++      "name": {
++        "fr": "Parti démocratique des socialistes du Monténégro",
++        "en": "Democratic Party of Socialists of Montenegro",
++        "de": "Demokratische Partei der Sozialisten Montenegros",
++        "draft": ["en", "de"]
++      },
++      "aliases": ["DPS"],
++      "type": "party",
++      "status": "draft"
++    },
++    {
++      "id": "freedom-movement",
++      "name": {
++        "fr": "Mouvement pour la liberté",
++        "en": "Freedom Movement",
++        "de": "Freiheitsbewegung",
++        "draft": ["en", "de"]
++      },
++      "aliases": ["Gibanje Svoboda", "GS"],
++      "type": "party",
++      "status": "draft"
++    },
++    {
++      "id": "league-of-democratic-kosovo",
++      "name": {
++        "fr": "Ligue démocratique du Kosovo",
++        "en": "Democratic League of Kosovo",
++        "de": "Demokratische Liga des Kosovo",
++        "draft": ["en", "de"]
++      },
++      "aliases": ["LDK"],
++      "type": "party",
++      "status": "draft"
+     }
+   ]
+ }
+diff --git a/data/persons.json b/data/persons.json
+index 2311b7f..50fe417 100644
+--- a/data/persons.json
++++ b/data/persons.json
+@@ -16001,6 +16001,116 @@
+         "draft": ["en", "de"]
+       },
+       "status": "draft"
++    },
++    {
++      "id": "aleksandar-vucic",
++      "name": {
++        "fr": "Aleksandar Vučić",
++        "en": "Aleksandar Vučić",
++        "de": "Aleksandar Vučić",
++        "draft": ["en", "de"]
++      },
++      "status": "draft"
++    },
++    {
++      "id": "zoran-djindjic",
++      "name": {"fr": "Zoran Đinđić", "en": "Zoran Đinđić", "de": "Zoran Đinđić", "draft": ["en", "de"]},
++      "status": "draft"
++    },
++    {
++      "id": "milo-djukanovic",
++      "name": {
++        "fr": "Milo Đukanović",
++        "en": "Milo Đukanović",
++        "de": "Milo Đukanović",
++        "draft": ["en", "de"]
++      },
++      "status": "draft"
++    },
++    {
++      "id": "albin-kurti",
++      "name": {"fr": "Albin Kurti", "en": "Albin Kurti", "de": "Albin Kurti", "draft": ["en", "de"]},
++      "status": "draft"
++    },
++    {
++      "id": "ibrahim-rugova",
++      "name": {
++        "fr": "Ibrahim Rugova",
++        "en": "Ibrahim Rugova",
++        "de": "Ibrahim Rugova",
++        "draft": ["en", "de"]
++      },
++      "status": "draft"
++    },
++    {
++      "id": "janez-jansa",
++      "name": {"fr": "Janez Janša", "en": "Janez Janša", "de": "Janez Janša", "draft": ["en", "de"]},
++      "status": "draft"
++    },
++    {
++      "id": "robert-golob",
++      "name": {"fr": "Robert Golob", "en": "Robert Golob", "de": "Robert Golob", "draft": ["en", "de"]},
++      "status": "draft"
++    },
++    {
++      "id": "milorad-dodik",
++      "name": {"fr": "Milorad Dodik", "en": "Milorad Dodik", "de": "Milorad Dodik", "draft": ["en", "de"]},
++      "status": "draft"
++    },
++    {
++      "id": "zoran-zaev",
++      "name": {"fr": "Zoran Zaev", "en": "Zoran Zaev", "de": "Zoran Zaev", "draft": ["en", "de"]},
++      "status": "draft"
++    },
++    {
++      "id": "ratko-mladic",
++      "name": {"fr": "Ratko Mladić", "en": "Ratko Mladić", "de": "Ratko Mladić", "draft": ["en", "de"]},
++      "status": "draft"
++    },
++    {
++      "id": "zoran-milanovic",
++      "name": {
++        "fr": "Zoran Milanović",
++        "en": "Zoran Milanović",
++        "de": "Zoran Milanović",
++        "draft": ["en", "de"]
++      },
++      "status": "draft"
++    },
++    {
++      "id": "ivica-racan",
++      "name": {"fr": "Ivica Račan", "en": "Ivica Račan", "de": "Ivica Račan", "draft": ["en", "de"]},
++      "status": "draft"
++    },
++    {
++      "id": "ilija-srdanovic",
++      "name": {
++        "fr": "Ilija Srdanović",
++        "en": "Ilija Srdanović",
++        "de": "Ilija Srdanović",
++        "draft": ["en", "de"]
++      },
++      "status": "draft"
++    },
++    {
++      "id": "nikola-gruevski",
++      "name": {
++        "fr": "Nikola Gruevski",
++        "en": "Nikola Gruevski",
++        "de": "Nikola Gruevski",
++        "draft": ["en", "de"]
++      },
++      "status": "draft"
++    },
++    {
++      "id": "hristijan-mickoski",
++      "name": {
++        "fr": "Hristijan Mickoski",
++        "en": "Hristijan Mickoski",
++        "de": "Hristijan Mickoski",
++        "draft": ["en", "de"]
++      },
++      "status": "draft"
+     }
+   ]
+ }
+diff --git a/data/places.json b/data/places.json
+index 17a9821..3557b1f 100644
+--- a/data/places.json
++++ b/data/places.json
+@@ -10500,6 +10500,78 @@
+       "country": "HR",
+       "coords": {"lat": 46.08, "lon": 15.68},
+       "status": "draft"
++    },
++    {
++      "id": "banja-luka",
++      "name": {"fr": "Banja Luka", "en": "Banja Luka", "de": "Banja Luka", "draft": ["en", "de"]},
++      "kind": "city",
++      "country": "BA",
++      "coords": {"lat": 44.77, "lon": 17.19},
++      "status": "draft"
++    },
++    {
++      "id": "maribor",
++      "name": {"fr": "Maribor", "en": "Maribor", "de": "Maribor", "draft": ["en", "de"]},
++      "kind": "city",
++      "country": "SI",
++      "coords": {"lat": 46.55, "lon": 15.65},
++      "status": "draft"
++    },
++    {
++      "id": "tuzla",
++      "name": {"fr": "Tuzla", "en": "Tuzla", "de": "Tuzla", "draft": ["en", "de"]},
++      "kind": "city",
++      "country": "BA",
++      "coords": {"lat": 44.54, "lon": 18.67},
++      "status": "draft"
++    },
++    {
++      "id": "podgorica",
++      "name": {"fr": "Podgorica", "en": "Podgorica", "de": "Podgorica", "draft": ["en", "de"]},
++      "kind": "city",
++      "country": "ME",
++      "coords": {"lat": 42.44, "lon": 19.26},
++      "status": "draft"
++    },
++    {
++      "id": "kocani",
++      "name": {"fr": "Kočani", "en": "Kočani", "de": "Kočani", "draft": ["en", "de"]},
++      "kind": "city",
++      "country": "MK",
++      "coords": {"lat": 41.92, "lon": 22.41},
++      "status": "draft"
++    },
++    {
++      "id": "banjska",
++      "name": {"fr": "Banjska", "en": "Banjska", "de": "Banjska", "draft": ["en", "de"]},
++      "kind": "city",
++      "country": "XK",
++      "coords": {"lat": 42.98, "lon": 20.78},
++      "status": "draft"
++    },
++    {
++      "id": "mitrovica",
++      "name": {"fr": "Mitrovica", "en": "Mitrovica", "de": "Mitrovica", "draft": ["en", "de"]},
++      "kind": "city",
++      "country": "XK",
++      "coords": {"lat": 42.89, "lon": 20.87},
++      "status": "draft"
++    },
++    {
++      "id": "lake-prespa",
++      "name": {"fr": "Lac Prespa", "en": "Lake Prespa", "de": "Prespasee", "draft": ["en", "de"]},
++      "kind": "water",
++      "country": "MK",
++      "coords": {"lat": 40.92, "lon": 21.03},
++      "status": "draft"
++    },
++    {
++      "id": "jadar-valley",
++      "name": {"fr": "Vallée du Jadar", "en": "Jadar valley", "de": "Jadar-Tal", "draft": ["en", "de"]},
++      "kind": "region",
++      "country": "RS",
++      "coords": {"lat": 44.53, "lon": 19.22},
++      "status": "draft"
+     }
+   ]
+ }
+diff --git a/data/sources.json b/data/sources.json
+index b576e97..d509e9e 100644
+--- a/data/sources.json
++++ b/data/sources.json
+@@ -14353,6 +14353,123 @@
+       "language": "en",
+       "url": "https://en.wikipedia.org/wiki/Josip_Broz_Tito",
+       "status": "draft"
++    },
++    {
++      "id": "aljazeera-2026-09-27-vucic-resigns",
++      "type": "website",
++      "title": "Serbian President Aleksandar Vucic resigns amid prolonged protests",
++      "publisher": "Al Jazeera",
++      "language": "en",
++      "url": "https://aljazeera.com/news/2026/9/27/serbian-president-aleksandar-vucic-resigns-amid-prolonged-protests",
++      "status": "draft"
++    },
++    {
++      "id": "aljazeera-2026-09-28-serbia-snap-election",
++      "type": "website",
++      "title": "Serbia’s snap election: Can Vucic outmanoeuvre the student revolt?",
++      "publisher": "Al Jazeera",
++      "language": "en",
++      "url": "https://aljazeera.com/features/2026/9/28/serbias-snap-election-can-vucic-outmanoeuvre-the-student-revolt",
++      "status": "draft"
++    },
++    {
++      "id": "jamnews-serbia-protests-timeline",
++      "type": "website",
++      "title": "Serbia protests timeline: how students brought Vucic’s 12-year rule to end",
++      "publisher": "JAMnews",
++      "language": "en",
++      "url": "https://jam-news.net/serbia-protests-timeline-how-students-brought-vucics-12-year-rule-to-end/",
++      "status": "draft"
++    },
++    {
++      "id": "euobserver-2026-11-serbia-student-movement",
++      "type": "website",
++      "title": "From protest to power: Serbia’s student movement prepares to dismantle Vučić’s regime",
++      "publisher": "EUobserver",
++      "language": "en",
++      "url": "https://euobserver.com/250655/from-protest-to-power-serbias-student-movement-prepares-to-dismantle-vucics-regime/",
++      "status": "draft"
++    },
++    {
++      "id": "aljazeera-2026-09-07-mladic-burial",
++      "type": "website",
++      "title": "Convicted war criminal Ratko Mladic gets hero’s burial in Serbia",
++      "publisher": "Al Jazeera",
++      "language": "en",
++      "url": "https://aljazeera.com/news/2026/9/7/convicted-war-criminal-ratko-mladic-gets-heros-burial-in-serbia",
++      "status": "draft"
++    },
++    {
++      "id": "freiheit-2026-bosnia-general-elections",
++      "type": "website",
++      "title": "General Elections 2026: New Technology, Familiar Outcomes",
++      "publisher": "Friedrich-Naumann-Stiftung",
++      "language": "en",
++      "url": "https://www.freiheit.org/western-balkans/general-elections-2026-new-technology-familiar-outcomes",
++      "status": "draft"
++    },
++    {
++      "id": "aljazeera-2025-08-06-dodik-removed",
++      "type": "website",
++      "title": "Separatist Bosnian Serb leader Dodik removed from office",
++      "publisher": "Al Jazeera",
++      "language": "en",
++      "url": "https://www.aljazeera.com/news/2025/8/6/separatist-bosnian-serb-leader-dodik-sacked-from-office-by-bosnia-officials",
++      "status": "draft"
++    },
++    {
++      "id": "aa-2026-02-12-kosovo-government",
++      "type": "website",
++      "title": "Kosovo’s parliament approves new government",
++      "publisher": "Anadolu Agency",
++      "language": "en",
++      "url": "https://aa.com.tr/en/europe/kosovo-s-parliament-approves-new-government/3827524",
++      "status": "draft"
++    },
++    {
++      "id": "abc-2026-09-kosovo-government-impasse",
++      "type": "website",
++      "title": "Kosovo gets new government but political impasse persists",
++      "publisher": "ABC News (AP)",
++      "language": "en",
++      "url": "https://abcnews.com/International/wireStory/kosovo-gets-new-government-political-impasse-persists-136404108",
++      "status": "draft"
++    },
++    {
++      "id": "osw-2026-03-24-slovenia-elections",
++      "type": "website",
++      "title": "Parliamentary elections in Slovenia: a close result with a slight advantage for the Freedom Movement",
++      "publisher": "OSW",
++      "language": "en",
++      "url": "https://www.osw.waw.pl/en/publikacja/33915/pdf",
++      "status": "draft"
++    },
++    {
++      "id": "osw-2026-05-27-jansa-4",
++      "type": "website",
++      "title": "Slovenia’s political boomerang: Janez Janša 4.0",
++      "publisher": "OSW",
++      "language": "en",
++      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-05-27/slovenias-political-boomerang-janez-jansa-40",
++      "status": "draft"
++    },
++    {
++      "id": "consilium-montenegro-accession",
++      "type": "website",
++      "title": "Montenegro (EU accession negotiations)",
++      "publisher": "Conseil de l'Union européenne",
++      "language": "en",
++      "url": "https://www.consilium.europa.eu/en/policies/enlargement/montenegro",
++      "status": "draft"
++    },
++    {
++      "id": "bta-2026-north-macedonia-unions",
++      "type": "website",
++      "title": "North Macedonia Trade Unions Demand Pay Rises, Threaten Institutional Blockades and General Strike",
++      "publisher": "BTA",
++      "language": "en",
++      "url": "https://www.bta.bg/en/news/balkans/1054381-north-macedonia-trade-unions-demand-pay-rises-threaten-institu",
++      "status": "draft"
+     }
+   ]
+ }
+diff --git a/notes/post-yugoslav-dates-from-memory-review.md b/notes/post-yugoslav-dates-from-memory-review.md
+new file mode 100644
+index 0000000..073c64d
+--- /dev/null
++++ b/notes/post-yugoslav-dates-from-memory-review.md
+@@ -0,0 +1,54 @@
++---
++id: post-yugoslav-dates-from-memory-review
++about: ['node:1992-erasure-of-permanent-residents-in-slovenia', 'node:2004-slovenia-joins-nato-and-the-eu', 'node:2012-slovenian-protests', 'node:2020-slovenian-friday-protests', 'node:2022-golob-government', 'node:1991-croatian-privatisation', 'node:1999-death-of-franjo-tudjman', 'node:2013-croatia-joins-the-eu', 'node:2017-agrokor-crisis', 'node:2020-zagreb-earthquake', 'node:2024-hdz-homeland-movement-coalition', 'node:1997-bonn-powers', 'node:2014-bosnian-unrest', 'node:2018-justice-for-david-protests', 'node:2024-un-srebrenica-resolution', 'node:2025-conviction-and-removal-of-milorad-dodik', 'node:2003-assassination-of-zoran-djindjic', 'node:2012-rise-of-the-serbian-progressive-party', 'node:2016-ne-da-vimo-beograd', 'node:2018-one-of-five-million-protests', 'node:2021-environmental-protests-against-rio-tinto', 'node:2023-serbia-against-violence-protests', 'node:2024-novi-sad-railway-station-canopy-collapse', 'node:2025-resignation-of-milos-vucevic', 'node:1997-djukanovic-breaks-with-milosevic', 'node:2006-montenegrin-independence', 'node:2017-montenegro-joins-nato', 'node:2020-fall-of-the-dps', 'node:2015-macedonian-political-crisis', 'node:2017-storming-of-the-macedonian-parliament', 'node:2018-prespa-agreement', 'node:2025-kocani-nightclub-fire', 'node:1991-republic-of-kosova', 'node:1997-pristina-student-protests', 'node:1999-un-administration-of-kosovo', 'node:2004-kosovo-unrest', 'node:2008-kosovo-declaration-of-independence', 'node:2013-brussels-agreement', 'node:2021-vetevendosje-landslide', 'node:2023-banjska-attack']
++tags: [verification, date-incertaine, source-non-consultee]
++sources: []
++status: draft
++---
++
++# États post-yougoslaves : dates et chiffres enregistrés de mémoire
++
++**À vérifier :**
++
++1. 1992-erasure-of-permanent-residents-in-slovenia : 26 février 1992 ; environ 25 000 personnes.
++2. 2004-slovenia-joins-nato-and-the-eu : OTAN le 29 mars 2004, UE le 1er mai 2004, euro en 2007.
++3. 2012-slovenian-protests : 26 novembre 2012 → mars 2013 ; chute du gouvernement Janša fin février 2013.
++4. 2020-slovenian-friday-protests : avril 2020 → avril 2022.
++5. 2022-golob-government : 24 avril 2022 ; reconnaissance de la Palestine en juin 2024.
++6. 1991-croatian-privatisation : bornes 1991-1999.
++7. 1999-death-of-franjo-tudjman : 10 décembre 1999 ; élections du 3 janvier 2000.
++8. 2013-croatia-joins-the-eu : UE le 1er juillet 2013 ; OTAN en 2009 ; euro et Schengen le 1er janvier 2023.
++9. 2017-agrokor-crisis : avril 2017.
++10. 2020-zagreb-earthquake : 22 mars 2020 ; Petrinja le 29 décembre 2020.
++11. 2024-hdz-homeland-movement-coalition : élections du 17 avril 2024 (gouvernement formé en mai) ; Milanović réélu en janvier 2025.
++12. 1997-bonn-powers : décembre 1997.
++13. 2014-bosnian-unrest : 5 février 2014 → mars 2014.
++14. 2018-justice-for-david-protests : mars → décembre 2018.
++15. 2024-un-srebrenica-resolution : 23 mai 2024.
++16. 2025-conviction-and-removal-of-milorad-dodik : jugement du 26 février 2025 (la source donne seulement février).
++17. 2003-assassination-of-zoran-djindjic : 12 mars 2003.
++18. 2012-rise-of-the-serbian-progressive-party : 20 mai 2012 (présidentielle) ; Vučić Premier ministre en 2014, président en 2017.
++19. 2016-ne-da-vimo-beograd : démolitions dans la nuit du 24 au 25 avril 2016, manifestations à partir de mai.
++20. 2018-one-of-five-million-protests : 8 décembre 2018 → mars 2020.
++21. 2021-environmental-protests-against-rio-tinto : 27 novembre 2021 → janvier 2022 ; manifestation d'août 2024.
++22. 2023-serbia-against-violence-protests : 8 mai → décembre 2023.
++23. 2024-novi-sad-railway-station-canopy-collapse : 1er novembre 2024 ; seize morts.
++24. 2025-resignation-of-milos-vucevic : 28 janvier 2025.
++25. 1997-djukanovic-breaks-with-milosevic : année 1997 ; adoption du mark puis de l'euro.
++26. 2006-montenegrin-independence : 55,5 % de oui (seuil de 55 %).
++27. 2017-montenegro-joins-nato : 5 juin 2017 ; tentative de coup présumée d'octobre 2016.
++28. 2020-fall-of-the-dps : 30 août 2020 ; présidentielle perdue en avril 2023.
++29. 2015-macedonian-political-crisis : février 2015 → mai 2017.
++30. 2017-storming-of-the-macedonian-parliament : 27 avril 2017.
++31. 2018-prespa-agreement : 17 juin 2018 ; changement de nom en février 2019 ; OTAN le 27 mars 2020.
++32. 2025-kocani-nightclub-fire : 16 mars 2025 ; « une soixantaine » de morts.
++33. 1991-republic-of-kosova : septembre 1991 → juin 1999.
++34. 1997-pristina-student-protests : 1er octobre 1997.
++35. 1999-un-administration-of-kosovo : 10 juin 1999 (résolution 1244).
++36. 2004-kosovo-unrest : 17 mars 2004 ; une vingtaine de morts.
++37. 2008-kosovo-declaration-of-independence : 17 février 2008 ; incendie de l'ambassade américaine le 21 février.
++38. 2013-brussels-agreement : 19 avril 2013.
++39. 2021-vetevendosje-landslide : 14 février 2021 ; environ 50 % des voix.
++40. 2023-banjska-attack : 24 septembre 2023.
++
++**Choix retenu :** dates et chiffres enregistrés tels quels ; nœuds sans source à confirmer.
+diff --git a/notes/post-yugoslav-interpretive-summaries-review.md b/notes/post-yugoslav-interpretive-summaries-review.md
+new file mode 100644
+index 0000000..850af47
+--- /dev/null
++++ b/notes/post-yugoslav-interpretive-summaries-review.md
+@@ -0,0 +1,16 @@
++---
++id: post-yugoslav-interpretive-summaries-review
++about: ['node:post-yugoslav-states', 'node:1991-croatian-privatisation', 'node:post-yugoslav-bosnia-and-herzegovina', 'node:1997-bonn-powers', 'node:2012-rise-of-the-serbian-progressive-party', 'node:2024-serbian-student-movement', 'node:2026-macedonian-minimum-wage-mobilisation']
++tags: [verification, interpretation]
++sources: []
++status: draft
++---
++
++# États post-yougoslaves : résumés à formulation interprétative
++
++**À vérifier :**
++
++1. Ces résumés contiennent une appréciation (restauration du capitalisme, « protectorat de fait », parti « issu de l'extrême droite », chute du « régime ») qui dépasse le simple énoncé factuel.
++2. À relire : garder, déplacer vers une idée ou neutraliser.
++
++**Choix retenu :** formulations conservées en brouillon.
+diff --git a/notes/post-yugoslav-minimal-entities-review.md b/notes/post-yugoslav-minimal-entities-review.md
+new file mode 100644
+index 0000000..a4cf7b1
+--- /dev/null
++++ b/notes/post-yugoslav-minimal-entities-review.md
+@@ -0,0 +1,16 @@
++---
++id: post-yugoslav-minimal-entities-review
++about: ['person:aleksandar-vucic', 'person:albin-kurti', 'person:milorad-dodik', 'person:janez-jansa', 'person:milo-djukanovic', 'org:serbian-progressive-party', 'org:vetevendosje', 'org:student-list', 'org:snsd']
++tags: [verification, a-completer]
++sources: []
++status: draft
++---
++
++# États post-yougoslaves : fiches minimales à compléter
++
++**À vérifier :**
++
++1. Personnes et organisations créées avec leur seul nom : dates, Wikidata et résumés à ajouter.
++2. La Liste étudiante serbe est enregistrée comme organisation de type other, faute de type plus précis.
++
++**Choix retenu :** fiches minimales en brouillon.
+diff --git a/notes/post-yugoslav-places-coords-review.md b/notes/post-yugoslav-places-coords-review.md
+new file mode 100644
+index 0000000..737d076
+--- /dev/null
++++ b/notes/post-yugoslav-places-coords-review.md
+@@ -0,0 +1,16 @@
++---
++id: post-yugoslav-places-coords-review
++about: ['place:banja-luka', 'place:maribor', 'place:tuzla', 'place:podgorica', 'place:kocani', 'place:banjska', 'place:mitrovica', 'place:lake-prespa', 'place:jadar-valley']
++tags: [verification, coordonnees]
++sources: []
++status: draft
++---
++
++# Lieux post-yougoslaves : coordonnées saisies de mémoire
++
++**À vérifier :**
++
++1. Coordonnées saisies de mémoire, sans page consultée ; Banjska, la vallée du Jadar et le lac Prespa sont les plus incertains.
++2. Mitrovica : point placé sur la ville divisée, sans distinguer le nord et le sud.
++
++**Choix retenu :** points approchés à deux décimales.
+diff --git a/notes/post-yugoslav-recent-events-review.md b/notes/post-yugoslav-recent-events-review.md
+new file mode 100644
+index 0000000..430e22a
+--- /dev/null
++++ b/notes/post-yugoslav-recent-events-review.md
+@@ -0,0 +1,21 @@
++---
++id: post-yugoslav-recent-events-review
++about: ['node:2026-death-and-funeral-of-ratko-mladic', 'node:2026-serbian-parliamentary-election', 'node:2025-kosovo-institutional-crisis', 'node:2024-serbian-student-movement']
++tags: [verification, date-imprecise, fait-non-confirme]
++sources:
++- {ref: euobserver-2026-11-serbia-student-movement}
++- {ref: aljazeera-2026-09-07-mladic-burial}
++- {ref: abc-2026-09-kosovo-government-impasse}
++status: draft
++---
++
++# États post-yougoslaves : événements 2025-2026 tirés de la presse
++
++**À vérifier :**
++
++1. Mort de Ratko Mladić : fin août 2026, jour exact non trouvé dans les articles consultés ; funérailles le 7 septembre 2026.
++2. Élections serbes : 140 sièges sur 250 pour la Liste étudiante selon EUobserver ; le soir du vote, Vučić estimait 135 à 140.
++3. Kosovo : élections anticipées de juin 2026 citées par AP, date exacte non relevée ; l'élection du président reste bloquée.
++4. Serbie : le gouvernement issu de la Liste étudiante n'était pas encore formé au 6 décembre 2026 (délai de 90 jours après le 17 novembre).
++
++**Choix retenu :** à compléter par la veille mensuelle.
+diff --git a/notes/post-yugoslav-translations-review.md b/notes/post-yugoslav-translations-review.md
+new file mode 100644
+index 0000000..5deb9b3
+--- /dev/null
++++ b/notes/post-yugoslav-translations-review.md
+@@ -0,0 +1,15 @@
++---
++id: post-yugoslav-translations-review
++about: ['node:post-yugoslav-states']
++tags: [verification, traduction]
++sources: []
++status: draft
++---
++
++# États post-yougoslaves : traductions automatiques du lot
++
++**À vérifier :**
++
++1. Tous les titres, résumés et libellés anglais et allemands du lot du 6 décembre 2026 sont des traductions automatiques, marquées draft.
++
++**Choix retenu :** traductions marquées draft dans chaque champ.
+diff --git a/veille/watch.json b/veille/watch.json
+index 6a424a8..aa4b4f7 100644
+--- a/veille/watch.json
++++ b/veille/watch.json
+@@ -24,6 +24,7 @@
+     {"id": "trotskyism", "group": 3, "last_checked": "2026-10", "checked_on": "2026-12-01"},
+     {"id": "middle-east", "group": 3, "last_checked": "2026-10", "note": "racine créée le 2026-11-26 avec des évènements jusqu'à octobre 2026"},
+     {"id": "turkiye", "group": 3, "last_checked": "2026-10", "note": "racine créée le 2026-12-02 ; actualité turque déjà suivie dans middle-east jusqu'en octobre 2026"},
++    {"id": "post-yugoslav-states", "group": 2, "last_checked": "2026-11", "note": "racine créée le 2026-12-06 ; actualité 2025-2026 couverte par sondage, pas de façon exhaustive"},
+     {"id": "ottoman-empire", "active": false, "note": "période close (1922)"},
+     {"id": "bolshevism", "active": false, "note": "période close (fin 1927)"},
+     {"id": "yugoslavia", "active": false, "note": "période close (2003) ; racine créée le 2026-12-06"},

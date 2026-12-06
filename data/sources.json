@@ -14353,6 +14353,123 @@
       "language": "en",
       "url": "https://en.wikipedia.org/wiki/Josip_Broz_Tito",
       "status": "draft"
+    },
+    {
+      "id": "aljazeera-2026-09-27-vucic-resigns",
+      "type": "website",
+      "title": "Serbian President Aleksandar Vucic resigns amid prolonged protests",
+      "publisher": "Al Jazeera",
+      "language": "en",
+      "url": "https://aljazeera.com/news/2026/9/27/serbian-president-aleksandar-vucic-resigns-amid-prolonged-protests",
+      "status": "draft"
+    },
+    {
+      "id": "aljazeera-2026-09-28-serbia-snap-election",
+      "type": "website",
+      "title": "Serbia’s snap election: Can Vucic outmanoeuvre the student revolt?",
+      "publisher": "Al Jazeera",
+      "language": "en",
+      "url": "https://aljazeera.com/features/2026/9/28/serbias-snap-election-can-vucic-outmanoeuvre-the-student-revolt",
+      "status": "draft"
+    },
+    {
+      "id": "jamnews-serbia-protests-timeline",
+      "type": "website",
+      "title": "Serbia protests timeline: how students brought Vucic’s 12-year rule to end",
+      "publisher": "JAMnews",
+      "language": "en",
+      "url": "https://jam-news.net/serbia-protests-timeline-how-students-brought-vucics-12-year-rule-to-end/",
+      "status": "draft"
+    },
+    {
+      "id": "euobserver-2026-11-serbia-student-movement",
+      "type": "website",
+      "title": "From protest to power: Serbia’s student movement prepares to dismantle Vučić’s regime",
+      "publisher": "EUobserver",
+      "language": "en",
+      "url": "https://euobserver.com/250655/from-protest-to-power-serbias-student-movement-prepares-to-dismantle-vucics-regime/",
+      "status": "draft"
+    },
+    {
+      "id": "aljazeera-2026-09-07-mladic-burial",
+      "type": "website",
+      "title": "Convicted war criminal Ratko Mladic gets hero’s burial in Serbia",
+      "publisher": "Al Jazeera",
+      "language": "en",
+      "url": "https://aljazeera.com/news/2026/9/7/convicted-war-criminal-ratko-mladic-gets-heros-burial-in-serbia",
+      "status": "draft"
+    },
+    {
+      "id": "freiheit-2026-bosnia-general-elections",
+      "type": "website",
+      "title": "General Elections 2026: New Technology, Familiar Outcomes",
+      "publisher": "Friedrich-Naumann-Stiftung",
+      "language": "en",
+      "url": "https://www.freiheit.org/western-balkans/general-elections-2026-new-technology-familiar-outcomes",
+      "status": "draft"
+    },
+    {
+      "id": "aljazeera-2025-08-06-dodik-removed",
+      "type": "website",
+      "title": "Separatist Bosnian Serb leader Dodik removed from office",
+      "publisher": "Al Jazeera",
+      "language": "en",
+      "url": "https://www.aljazeera.com/news/2025/8/6/separatist-bosnian-serb-leader-dodik-sacked-from-office-by-bosnia-officials",
+      "status": "draft"
+    },
+    {
+      "id": "aa-2026-02-12-kosovo-government",
+      "type": "website",
+      "title": "Kosovo’s parliament approves new government",
+      "publisher": "Anadolu Agency",
+      "language": "en",
+      "url": "https://aa.com.tr/en/europe/kosovo-s-parliament-approves-new-government/3827524",
+      "status": "draft"
+    },
+    {
+      "id": "abc-2026-09-kosovo-government-impasse",
+      "type": "website",
+      "title": "Kosovo gets new government but political impasse persists",
+      "publisher": "ABC News (AP)",
+      "language": "en",
+      "url": "https://abcnews.com/International/wireStory/kosovo-gets-new-government-political-impasse-persists-136404108",
+      "status": "draft"
+    },
+    {
+      "id": "osw-2026-03-24-slovenia-elections",
+      "type": "website",
+      "title": "Parliamentary elections in Slovenia: a close result with a slight advantage for the Freedom Movement",
+      "publisher": "OSW",
+      "language": "en",
+      "url": "https://www.osw.waw.pl/en/publikacja/33915/pdf",
+      "status": "draft"
+    },
+    {
+      "id": "osw-2026-05-27-jansa-4",
+      "type": "website",
+      "title": "Slovenia’s political boomerang: Janez Janša 4.0",
+      "publisher": "OSW",
+      "language": "en",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-05-27/slovenias-political-boomerang-janez-jansa-40",
+      "status": "draft"
+    },
+    {
+      "id": "consilium-montenegro-accession",
+      "type": "website",
+      "title": "Montenegro (EU accession negotiations)",
+      "publisher": "Conseil de l'Union européenne",
+      "language": "en",
+      "url": "https://www.consilium.europa.eu/en/policies/enlargement/montenegro",
+      "status": "draft"
+    },
+    {
+      "id": "bta-2026-north-macedonia-unions",
+      "type": "website",
+      "title": "North Macedonia Trade Unions Demand Pay Rises, Threaten Institutional Blockades and General Strike",
+      "publisher": "BTA",
+      "language": "en",
+      "url": "https://www.bta.bg/en/news/balkans/1054381-north-macedonia-trade-unions-demand-pay-rises-threaten-institu",
+      "status": "draft"
     }
   ]
 }

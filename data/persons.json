@@ -16001,6 +16001,116 @@
         "draft": ["en", "de"]
       },
       "status": "draft"
+    },
+    {
+      "id": "aleksandar-vucic",
+      "name": {
+        "fr": "Aleksandar Vučić",
+        "en": "Aleksandar Vučić",
+        "de": "Aleksandar Vučić",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "zoran-djindjic",
+      "name": {"fr": "Zoran Đinđić", "en": "Zoran Đinđić", "de": "Zoran Đinđić", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "milo-djukanovic",
+      "name": {
+        "fr": "Milo Đukanović",
+        "en": "Milo Đukanović",
+        "de": "Milo Đukanović",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "albin-kurti",
+      "name": {"fr": "Albin Kurti", "en": "Albin Kurti", "de": "Albin Kurti", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "ibrahim-rugova",
+      "name": {
+        "fr": "Ibrahim Rugova",
+        "en": "Ibrahim Rugova",
+        "de": "Ibrahim Rugova",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "janez-jansa",
+      "name": {"fr": "Janez Janša", "en": "Janez Janša", "de": "Janez Janša", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "robert-golob",
+      "name": {"fr": "Robert Golob", "en": "Robert Golob", "de": "Robert Golob", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "milorad-dodik",
+      "name": {"fr": "Milorad Dodik", "en": "Milorad Dodik", "de": "Milorad Dodik", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "zoran-zaev",
+      "name": {"fr": "Zoran Zaev", "en": "Zoran Zaev", "de": "Zoran Zaev", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "ratko-mladic",
+      "name": {"fr": "Ratko Mladić", "en": "Ratko Mladić", "de": "Ratko Mladić", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "zoran-milanovic",
+      "name": {
+        "fr": "Zoran Milanović",
+        "en": "Zoran Milanović",
+        "de": "Zoran Milanović",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "ivica-racan",
+      "name": {"fr": "Ivica Račan", "en": "Ivica Račan", "de": "Ivica Račan", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "ilija-srdanovic",
+      "name": {
+        "fr": "Ilija Srdanović",
+        "en": "Ilija Srdanović",
+        "de": "Ilija Srdanović",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nikola-gruevski",
+      "name": {
+        "fr": "Nikola Gruevski",
+        "en": "Nikola Gruevski",
+        "de": "Nikola Gruevski",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "hristijan-mickoski",
+      "name": {
+        "fr": "Hristijan Mickoski",
+        "en": "Hristijan Mickoski",
+        "de": "Hristijan Mickoski",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
     }
   ]
 }

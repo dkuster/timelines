@@ -4743,6 +4743,78 @@
       "status": "draft",
       "provenance": {"by": "claude", "date": "2026-12-06"},
       "justification": "La grève des mines qui fournissent l'électricité du pays paralyse le régime et ouvre la voie à la marche sur Belgrade."
+    },
+    {
+      "id": "2024-novi-sad-railway-station-canopy-collapse-causes-2024-serbian-student-movement",
+      "from": "node:2024-novi-sad-railway-station-canopy-collapse",
+      "to": "node:2024-serbian-student-movement",
+      "type": "causes",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Les hommages aux victimes de l'effondrement sont le point de départ du mouvement étudiant."
+    },
+    {
+      "id": "1968-june-student-demonstrations-comparable-to-2024-serbian-student-movement",
+      "from": "node:1968-june-student-demonstrations",
+      "to": "node:2024-serbian-student-movement",
+      "type": "comparable_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Deux révoltes nées dans l'université de Belgrade contre la corruption et les privilèges du pouvoir, à plus d'un demi-siècle d'écart."
+    },
+    {
+      "id": "2000-overthrow-of-slobodan-milosevic-comparable-to-2024-serbian-student-movement",
+      "from": "node:2000-overthrow-of-slobodan-milosevic",
+      "to": "node:2024-serbian-student-movement",
+      "type": "comparable_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Deux mouvements de masse qui renversent un régime serbe, l'un par un soulèvement en 2000, l'autre par une campagne électorale portée par la rue."
+    },
+    {
+      "id": "2012-slovenian-protests-comparable-to-2014-bosnian-unrest",
+      "from": "node:2012-slovenian-protests",
+      "to": "node:2014-bosnian-unrest",
+      "type": "comparable_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Deux révoltes contre l'austérité, la corruption et la classe politique post-yougoslave, organisées en dehors des partis."
+    },
+    {
+      "id": "1999-nato-bombing-of-yugoslavia-leads-to-1999-un-administration-of-kosovo",
+      "from": "node:1999-nato-bombing-of-yugoslavia",
+      "to": "node:1999-un-administration-of-kosovo",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Le retrait serbe obtenu par les bombardements ouvre la voie à l'administration internationale du Kosovo."
+    },
+    {
+      "id": "2008-kosovo-declaration-of-independence-leads-to-2013-brussels-agreement",
+      "from": "node:2008-kosovo-declaration-of-independence",
+      "to": "node:2013-brussels-agreement",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Le refus serbe de reconnaître l'indépendance conduit au dialogue sous égide de l'UE et à l'accord sur le nord du Kosovo."
+    },
+    {
+      "id": "2015-macedonian-political-crisis-leads-to-2018-prespa-agreement",
+      "from": "node:2015-macedonian-political-crisis",
+      "to": "node:2018-prespa-agreement",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "La chute de Gruevski porte au pouvoir Zoran Zaev, qui négocie l'accord avec la Grèce."
+    },
+    {
+      "id": "1991-croatian-privatisation-comparable-to-2014-bosnian-unrest",
+      "from": "node:1991-croatian-privatisation",
+      "to": "node:2014-bosnian-unrest",
+      "type": "comparable_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "La révolte de Tuzla est d'abord celle des ouvriers d'usines ruinées par des privatisations du même type qu'en Croatie."
     }
   ]
 }

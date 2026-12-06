@@ -10500,6 +10500,78 @@
       "country": "HR",
       "coords": {"lat": 46.08, "lon": 15.68},
       "status": "draft"
+    },
+    {
+      "id": "banja-luka",
+      "name": {"fr": "Banja Luka", "en": "Banja Luka", "de": "Banja Luka", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "BA",
+      "coords": {"lat": 44.77, "lon": 17.19},
+      "status": "draft"
+    },
+    {
+      "id": "maribor",
+      "name": {"fr": "Maribor", "en": "Maribor", "de": "Maribor", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "SI",
+      "coords": {"lat": 46.55, "lon": 15.65},
+      "status": "draft"
+    },
+    {
+      "id": "tuzla",
+      "name": {"fr": "Tuzla", "en": "Tuzla", "de": "Tuzla", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "BA",
+      "coords": {"lat": 44.54, "lon": 18.67},
+      "status": "draft"
+    },
+    {
+      "id": "podgorica",
+      "name": {"fr": "Podgorica", "en": "Podgorica", "de": "Podgorica", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "ME",
+      "coords": {"lat": 42.44, "lon": 19.26},
+      "status": "draft"
+    },
+    {
+      "id": "kocani",
+      "name": {"fr": "Kočani", "en": "Kočani", "de": "Kočani", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "MK",
+      "coords": {"lat": 41.92, "lon": 22.41},
+      "status": "draft"
+    },
+    {
+      "id": "banjska",
+      "name": {"fr": "Banjska", "en": "Banjska", "de": "Banjska", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "XK",
+      "coords": {"lat": 42.98, "lon": 20.78},
+      "status": "draft"
+    },
+    {
+      "id": "mitrovica",
+      "name": {"fr": "Mitrovica", "en": "Mitrovica", "de": "Mitrovica", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "XK",
+      "coords": {"lat": 42.89, "lon": 20.87},
+      "status": "draft"
+    },
+    {
+      "id": "lake-prespa",
+      "name": {"fr": "Lac Prespa", "en": "Lake Prespa", "de": "Prespasee", "draft": ["en", "de"]},
+      "kind": "water",
+      "country": "MK",
+      "coords": {"lat": 40.92, "lon": 21.03},
+      "status": "draft"
+    },
+    {
+      "id": "jadar-valley",
+      "name": {"fr": "Vallée du Jadar", "en": "Jadar valley", "de": "Jadar-Tal", "draft": ["en", "de"]},
+      "kind": "region",
+      "country": "RS",
+      "coords": {"lat": 44.53, "lon": 19.22},
+      "status": "draft"
     }
   ]
 }
