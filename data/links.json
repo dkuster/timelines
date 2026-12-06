@@ -4815,6 +4815,78 @@
       "status": "draft",
       "provenance": {"by": "claude", "date": "2026-12-06"},
       "justification": "La révolte de Tuzla est d'abord celle des ouvriers d'usines ruinées par des privatisations du même type qu'en Croatie."
+    },
+    {
+      "id": "1948-tito-stalin-split-causes-1948-albania-breaks-with-yugoslavia",
+      "from": "node:1948-tito-stalin-split",
+      "to": "node:1948-albania-breaks-with-yugoslavia",
+      "type": "causes",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "La condamnation de Tito par le Kominform donne à Hoxha l'occasion d'expulser les conseillers yougoslaves."
+    },
+    {
+      "id": "1960-sino-soviet-split-leads-to-1960-albania-breaks-with-the-ussr",
+      "from": "node:1960-sino-soviet-split",
+      "to": "node:1960-albania-breaks-with-the-ussr",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Dans la rupture sino-soviétique, Hoxha se range du côté de Pékin, ce qui conduit Moscou à rompre avec Tirana."
+    },
+    {
+      "id": "1968-invasion-of-czechoslovakia-causes-1968-albania-leaves-the-warsaw-pact",
+      "from": "node:1968-invasion-of-czechoslovakia",
+      "to": "node:1968-albania-leaves-the-warsaw-pact",
+      "type": "causes",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "L'invasion de la Tchécoslovaquie décide Tirana à quitter officiellement le pacte."
+    },
+    {
+      "id": "1992-albanian-shock-therapy-causes-1997-albanian-rebellion",
+      "from": "node:1992-albanian-shock-therapy",
+      "to": "node:1997-albanian-rebellion",
+      "type": "causes",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "La destruction de l'économie et la prolifération des pyramides financières préparent l'effondrement de 1997."
+    },
+    {
+      "id": "1990-december-student-movement-comparable-to-2018-albanian-student-protests",
+      "from": "node:1990-december-student-movement",
+      "to": "node:2018-albanian-student-protests",
+      "type": "comparable_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Deux mouvements partis de la cité universitaire de Tirana, l'un contre le parti unique, l'autre contre la marchandisation de l'enseignement."
+    },
+    {
+      "id": "2024-serbian-student-movement-comparable-to-2026-flamingo-revolution",
+      "from": "node:2024-serbian-student-movement",
+      "to": "node:2026-flamingo-revolution",
+      "type": "comparable_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Deux mouvements de jeunesse sans chefs contre la corruption et l'accaparement de l'État dans les Balkans, nés d'un scandale local."
+    },
+    {
+      "id": "1997-operation-alba-reaction-to-1997-albanian-rebellion",
+      "from": "node:1997-operation-alba",
+      "to": "node:1997-albanian-rebellion",
+      "type": "reaction_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "La force multinationale est envoyée pour rétablir l'autorité de l'État face à l'insurrection."
+    },
+    {
+      "id": "1941-founding-of-the-communist-party-of-albania-comparable-to-1919-founding-of-the-communist-party-of-yugoslavia",
+      "from": "node:1941-founding-of-the-communist-party-of-albania",
+      "to": "node:1919-founding-of-the-communist-party-of-yugoslavia",
+      "type": "comparable_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Le parti albanais est fondé sous la tutelle des communistes yougoslaves, qui lui transmettent leur modèle d'organisation."
     }
   ]
 }

@@ -472,7 +472,8 @@
       "parents": [
         {"id": "1804-south-slavs-between-empires"},
         {"id": "yugoslavia-labour-and-left"},
-        {"id": "yugoslavia-national-question"}
+        {"id": "yugoslavia-national-question"},
+        {"id": "albania-national-question"}
       ],
       "persons": ["dimitrije-tucovic"],
       "works": ["serbia-and-albania"],
@@ -1630,7 +1631,11 @@
         "de": "Tito und Georgi Dimitrow bereiten eine Union Jugoslawiens und Bulgariens vor, offen für Albanien; Stalin, der nicht gefragt wurde, sieht darin eine Gefahr für seine Kontrolle über den Block.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1945-peoples-republic"}, {"id": "yugoslavia-great-powers-and-non-alignment"}],
+      "parents": [
+        {"id": "1945-peoples-republic"},
+        {"id": "yugoslavia-great-powers-and-non-alignment"},
+        {"id": "albania-great-powers"}
+      ],
       "persons": ["tito", "georgi-dimitrov", "stalin"],
       "status": "draft"
     },
@@ -2123,7 +2128,8 @@
       },
       "parents": [
         {"id": "1948-titoism-self-management-and-non-alignment"},
-        {"id": "yugoslavia-national-question"}
+        {"id": "yugoslavia-national-question"},
+        {"id": "albania-national-question"}
       ],
       "places": ["pristina", "kosovo"],
       "status": "draft"
@@ -2297,7 +2303,11 @@
         "de": "Aus einem Studentenprotest gegen die Lebensbedingungen in Pristina entsteht eine Revolte, die das ganze Kosovo erfasst und eine Republik fordert; Ausnahmezustand, Armee und Tausende Verhaftungen sind die Antwort.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1980-debt-crisis-and-rise-of-nationalism"}, {"id": "yugoslavia-national-question"}],
+      "parents": [
+        {"id": "1980-debt-crisis-and-rise-of-nationalism"},
+        {"id": "yugoslavia-national-question"},
+        {"id": "albania-national-question"}
+      ],
       "places": ["pristina", "kosovo"],
       "sources": [{"ref": "wp-en-1981-protests-in-kosovo"}],
       "status": "draft"
@@ -3222,7 +3232,8 @@
         {"id": "1991-yugoslav-wars"},
         {"id": "1991-dissolution-and-wars"},
         {"id": "yugoslavia-national-question"},
-        {"id": "post-yugoslav-north-macedonia"}
+        {"id": "post-yugoslav-north-macedonia"},
+        {"id": "albania-national-question"}
       ],
       "places": ["tetovo", "ohrid"],
       "sources": [{"ref": "wp-en-breakup-of-yugoslavia"}],

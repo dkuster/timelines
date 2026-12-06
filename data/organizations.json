@@ -9955,6 +9955,72 @@
       "aliases": ["LDK"],
       "type": "party",
       "status": "draft"
+    },
+    {
+      "id": "party-of-labour-of-albania",
+      "name": {
+        "fr": "Parti du travail d'Albanie",
+        "en": "Party of Labour of Albania",
+        "de": "Partei der Arbeit Albaniens",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Parti communiste d'Albanie", "PKSh", "PPSh"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "national-liberation-movement-albania",
+      "name": {
+        "fr": "Mouvement de libération nationale (Albanie)",
+        "en": "National Liberation Movement (Albania)",
+        "de": "Nationale Befreiungsbewegung (Albanien)",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["LNC", "Front de libération nationale"],
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "balli-kombetar",
+      "name": {
+        "fr": "Balli Kombëtar (Front national)",
+        "en": "Balli Kombëtar (National Front)",
+        "de": "Balli Kombëtar (Nationale Front)",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "socialist-party-of-albania",
+      "name": {
+        "fr": "Parti socialiste d'Albanie",
+        "en": "Socialist Party of Albania",
+        "de": "Sozialistische Partei Albaniens",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["PS"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "democratic-party-of-albania",
+      "name": {
+        "fr": "Parti démocrate d'Albanie",
+        "en": "Democratic Party of Albania",
+        "de": "Demokratische Partei Albaniens",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["PD"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "sigurimi",
+      "name": {"fr": "Sigurimi", "en": "Sigurimi", "de": "Sigurimi", "draft": ["en", "de"]},
+      "aliases": ["Direction de la sécurité de l'État"],
+      "type": "other",
+      "status": "draft"
     }
   ]
 }

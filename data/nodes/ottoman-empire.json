@@ -327,7 +327,8 @@
         {"id": "1876-hamidian-autocracy"},
         {"id": "world-states"},
         {"id": "1804-south-slavs-between-empires"},
-        {"id": "yugoslavia-great-powers-and-non-alignment"}
+        {"id": "yugoslavia-great-powers-and-non-alignment"},
+        {"id": "albania-national-question"}
       ],
       "places": ["berlin"],
       "status": "draft"
@@ -814,7 +815,8 @@
         {"id": "ottoman-empire-subject-peoples"},
         {"id": "middle-east-states-and-wars"},
         {"id": "1908-young-turk-era"},
-        {"id": "1804-south-slavs-between-empires"}
+        {"id": "1804-south-slavs-between-empires"},
+        {"id": "albania-national-question"}
       ],
       "places": ["thessaloniki"],
       "status": "draft"

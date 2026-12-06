@@ -1212,7 +1212,12 @@
         "de": "Das Parlament erklärt die Unabhängigkeit, die von den USA und den meisten EU-Ländern anerkannt, von Serbien, Russland und China aber abgelehnt wird; in Belgrad stecken Randalierer die US-Botschaft in Brand.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "post-yugoslav-kosovo"}, {"id": "post-yugoslav-serbia"}, {"id": "world-states"}],
+      "parents": [
+        {"id": "post-yugoslav-kosovo"},
+        {"id": "post-yugoslav-serbia"},
+        {"id": "world-states"},
+        {"id": "albania-national-question"}
+      ],
       "places": ["pristina"],
       "status": "draft"
     },

@@ -4549,7 +4549,12 @@
         "de": "Italien besetzt und annektiert Albanien, dessen Krone an Viktor Emanuel III. übergeht.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "italy-colonial-empire"}, {"id": "1922-fascist-regime"}],
+      "parents": [
+        {"id": "italy-colonial-empire"},
+        {"id": "1922-fascist-regime"},
+        {"id": "1939-occupation-and-national-liberation-war"},
+        {"id": "albania-great-powers"}
+      ],
       "persons": ["benito-mussolini", "galeazzo-ciano", "victor-emmanuel-iii"],
       "sources": [
         {"ref": "wp-en-military-history-of-italy-during-world-war-ii"},

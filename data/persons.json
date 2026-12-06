@@ -16111,6 +16111,105 @@
         "draft": ["en", "de"]
       },
       "status": "draft"
+    },
+    {
+      "id": "enver-hoxha",
+      "name": {"fr": "Enver Hoxha", "en": "Enver Hoxha", "de": "Enver Hoxha", "draft": ["en", "de"]},
+      "born": {"date": "1908-10-16"},
+      "died": {"date": "1985-04-11"},
+      "status": "draft"
+    },
+    {
+      "id": "ramiz-alia",
+      "name": {"fr": "Ramiz Alia", "en": "Ramiz Alia", "de": "Ramiz Alia", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "mehmet-shehu",
+      "name": {"fr": "Mehmet Shehu", "en": "Mehmet Shehu", "de": "Mehmet Shehu", "draft": ["en", "de"]},
+      "died": {"date": "1981-12-17"},
+      "status": "draft"
+    },
+    {
+      "id": "koci-xoxe",
+      "name": {"fr": "Koçi Xoxe", "en": "Koçi Xoxe", "de": "Koçi Xoxe", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "fan-noli",
+      "name": {"fr": "Fan Noli", "en": "Fan Noli", "de": "Fan Noli", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "ahmet-zogu",
+      "name": {
+        "fr": "Ahmet Zogu (Zog Ier)",
+        "en": "Ahmet Zogu (Zog I)",
+        "de": "Ahmet Zogu (Zogu I.)",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "avni-rustemi",
+      "name": {"fr": "Avni Rustemi", "en": "Avni Rustemi", "de": "Avni Rustemi", "draft": ["en", "de"]},
+      "died": {"date": "1924-04-20"},
+      "status": "draft"
+    },
+    {
+      "id": "ismail-qemali",
+      "name": {"fr": "Ismail Qemali", "en": "Ismail Qemali", "de": "Ismail Qemali", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "haxhi-qamili",
+      "name": {"fr": "Haxhi Qamili", "en": "Haxhi Qamili", "de": "Haxhi Qamili", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "sali-berisha",
+      "name": {"fr": "Sali Berisha", "en": "Sali Berisha", "de": "Sali Berisha", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "fatos-nano",
+      "name": {"fr": "Fatos Nano", "en": "Fatos Nano", "de": "Fatos Nano", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "edi-rama",
+      "name": {"fr": "Edi Rama", "en": "Edi Rama", "de": "Edi Rama", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "miladin-popovic",
+      "name": {
+        "fr": "Miladin Popović",
+        "en": "Miladin Popović",
+        "de": "Miladin Popović",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "dusan-mugosa",
+      "name": {"fr": "Dušan Mugoša", "en": "Dušan Mugoša", "de": "Dušan Mugoša", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "belinda-balluku",
+      "name": {
+        "fr": "Belinda Balluku",
+        "en": "Belinda Balluku",
+        "de": "Belinda Balluku",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "jared-kushner",
+      "name": {"fr": "Jared Kushner", "en": "Jared Kushner", "de": "Jared Kushner", "draft": ["en", "de"]},
+      "status": "draft"
     }
   ]
 }

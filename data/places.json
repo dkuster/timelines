@@ -10572,6 +10572,143 @@
       "country": "RS",
       "coords": {"lat": 44.53, "lon": 19.22},
       "status": "draft"
+    },
+    {
+      "id": "albania",
+      "name": {"fr": "Albanie", "en": "Albania", "de": "Albanien", "draft": ["en", "de"]},
+      "kind": "country",
+      "country": "AL",
+      "coords": {"lat": 41.15, "lon": 20.17},
+      "status": "draft"
+    },
+    {
+      "id": "tirana",
+      "name": {"fr": "Tirana", "en": "Tirana", "de": "Tirana", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "AL",
+      "coords": {"lat": 41.33, "lon": 19.82},
+      "status": "draft"
+    },
+    {
+      "id": "vlore",
+      "name": {
+        "orig": "sq",
+        "sq": "Vlorë",
+        "fr": "Vlora",
+        "en": "Vlorë",
+        "de": "Vlora",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "country": "AL",
+      "coords": {"lat": 40.47, "lon": 19.49},
+      "status": "draft"
+    },
+    {
+      "id": "shkoder",
+      "name": {
+        "orig": "sq",
+        "sq": "Shkodër",
+        "fr": "Shkodra",
+        "en": "Shkodër",
+        "de": "Shkodra",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "country": "AL",
+      "coords": {"lat": 42.07, "lon": 19.51},
+      "status": "draft"
+    },
+    {
+      "id": "korce",
+      "name": {
+        "orig": "sq",
+        "sq": "Korçë",
+        "fr": "Korça",
+        "en": "Korçë",
+        "de": "Korça",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "country": "AL",
+      "coords": {"lat": 40.62, "lon": 20.78},
+      "status": "draft"
+    },
+    {
+      "id": "durres",
+      "name": {"fr": "Durrës", "en": "Durrës", "de": "Durrës", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "AL",
+      "coords": {"lat": 41.32, "lon": 19.45},
+      "status": "draft"
+    },
+    {
+      "id": "prizren",
+      "name": {"fr": "Prizren", "en": "Prizren", "de": "Prizren", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "XK",
+      "coords": {"lat": 42.21, "lon": 20.74},
+      "status": "draft"
+    },
+    {
+      "id": "fier",
+      "name": {"fr": "Fier", "en": "Fier", "de": "Fier", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "AL",
+      "coords": {"lat": 40.72, "lon": 19.56},
+      "status": "draft"
+    },
+    {
+      "id": "lushnje",
+      "name": {
+        "orig": "sq",
+        "sq": "Lushnjë",
+        "fr": "Lushnja",
+        "en": "Lushnjë",
+        "de": "Lushnja",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "country": "AL",
+      "coords": {"lat": 40.94, "lon": 19.7},
+      "status": "draft"
+    },
+    {
+      "id": "permet",
+      "name": {"fr": "Përmet", "en": "Përmet", "de": "Përmet", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "AL",
+      "coords": {"lat": 40.23, "lon": 20.35},
+      "status": "draft"
+    },
+    {
+      "id": "peze",
+      "name": {"fr": "Pezë", "en": "Pezë", "de": "Pezë", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "AL",
+      "coords": {"lat": 41.23, "lon": 19.69},
+      "status": "draft"
+    },
+    {
+      "id": "bitola",
+      "name": {
+        "fr": "Bitola (Monastir)",
+        "en": "Bitola (Monastir)",
+        "de": "Bitola (Monastir)",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "country": "MK",
+      "coords": {"lat": 41.03, "lon": 21.33},
+      "status": "draft"
+    },
+    {
+      "id": "zvernec",
+      "name": {"fr": "Zvërnec", "en": "Zvërnec", "de": "Zvërnec", "draft": ["en", "de"]},
+      "kind": "site",
+      "country": "AL",
+      "coords": {"lat": 40.52, "lon": 19.39},
+      "status": "draft"
     }
   ]
 }

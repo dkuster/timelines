@@ -3651,6 +3651,60 @@
         {"stage": "revival", "node": "2018-great-march-of-return"}
       ],
       "status": "draft"
+    },
+    {
+      "id": "hoxhaism",
+      "name": {"fr": "Hoxhaïsme", "en": "Hoxhaism", "de": "Hoxhaismus", "draft": ["en", "de"]},
+      "aliases": ["Marxisme-léninisme antirévisionniste albanais"],
+      "type": "current",
+      "tradition": "marxist",
+      "broader": ["stalinism"],
+      "summary": {
+        "fr": "Variante albanaise du stalinisme qui rejette successivement Tito, Khrouchtchev et Deng Xiaoping au nom d'un marxisme-léninisme « pur ».",
+        "en": "The Albanian variant of Stalinism, which rejects Tito, Khrushchev and Deng Xiaoping in turn in the name of a 'pure' Marxism-Leninism.",
+        "de": "Albanische Variante des Stalinismus, die nacheinander Tito, Chruschtschow und Deng Xiaoping im Namen eines „reinen“ Marxismus-Leninismus verwirft.",
+        "draft": ["en", "de"]
+      },
+      "definition": {
+        "fr": "Le terme désigne la doctrine du Parti du travail d'Albanie sous Enver Hoxha, systématisée à la fin des années 1970 après la rupture avec la Chine. Elle défend l'héritage de Staline contre le « révisionnisme » yougoslave, soviétique puis chinois, considère l'Albanie comme le seul pays socialiste au monde et prône l'autarcie, l'industrialisation par ses propres forces et la lutte permanente contre les ennemis intérieurs. Elle inspire de petits partis « marxistes-léninistes » dans plusieurs pays, regroupés après 1978."
+      },
+      "appraisal": {
+        "fr": "Du point de vue du marxisme révolutionnaire, le hoxhaïsme pousse jusqu'à l'absurde la théorie stalinienne du socialisme dans un seul pays : un petit pays pauvre et isolé ne peut construire le socialisme en autarcie, et la défense de l'indépendance nationale y a servi de justification à une dictature bureaucratique parmi les plus répressives d'Europe. Sa rhétorique antirévisionniste n'a jamais remis en cause le pouvoir de la bureaucratie elle-même."
+      },
+      "milestones": [
+        {
+          "stage": "precursor",
+          "node": "1948-albania-breaks-with-yugoslavia",
+          "note": {"fr": "Hoxha se retourne contre Tito en s'alignant sur Staline."}
+        },
+        {
+          "stage": "emergence",
+          "node": "1960-albania-breaks-with-the-ussr",
+          "persons": ["enver-hoxha"],
+          "note": {"fr": "Rejet de la déstalinisation khrouchtchévienne et alliance avec la Chine."}
+        },
+        {
+          "stage": "formulation",
+          "node": "1978-albania-breaks-with-china",
+          "persons": ["enver-hoxha"],
+          "note": {
+            "fr": "Après la rupture avec Pékin, l'Albanie se présente comme le seul pays socialiste et sa doctrine devient un courant distinct."
+          }
+        },
+        {
+          "stage": "test",
+          "node": "1990-december-student-movement",
+          "note": {
+            "fr": "La révolte étudiante et ouvrière fait tomber le monopole du parti en quelques jours."
+          }
+        },
+        {
+          "stage": "abandonment",
+          "node": "1991-party-of-labour-becomes-socialist-party",
+          "note": {"fr": "Le parti de Hoxha se convertit à la social-démocratie."}
+        }
+      ],
+      "status": "draft"
     }
   ]
 }

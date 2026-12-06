@@ -1,0 +1,1557 @@
+{
+  "$schema": "../../schema/nodes.schema.json",
+  "collection": "nodes",
+  "version": 1,
+  "items": [
+    {
+      "id": "albania",
+      "title": {
+        "orig": "sq",
+        "sq": "Shqipëria",
+        "fr": "Albanie",
+        "en": "Albania",
+        "de": "Albanien",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Shqipëri"],
+      "type": "era",
+      "start": {"date": "1878-06-10"},
+      "ongoing": true,
+      "summary": {
+        "fr": "L'Albanie depuis la ligue de Prizren : indépendance de 1912, monarchie de Zog sous tutelle italienne, occupation et guerre de libération, régime stalinien d'Enver Hoxha, chute du régime, restauration du capitalisme et insurrection de 1997, ère Rama et révolte de 2026.",
+        "en": "Albania since the League of Prizren: the 1912 independence, Zog's monarchy under Italian tutelage, occupation and the war of liberation, Enver Hoxha's Stalinist regime, the regime's fall, capitalist restoration and the 1997 insurrection, the Rama era and the 2026 revolt.",
+        "de": "Albanien seit der Liga von Prizren: Unabhängigkeit 1912, Zogus Monarchie unter italienischer Vormundschaft, Besatzung und Befreiungskrieg, stalinistisches Regime Enver Hoxhas, Sturz des Regimes, Restauration des Kapitalismus und Aufstand von 1997, Ära Rama und Revolte von 2026.",
+        "draft": ["en", "de"]
+      },
+      "parents": [],
+      "places": ["albania"],
+      "status": "draft",
+      "view": {
+        "color": "#e11d48",
+        "label": {"fr": "Albanie", "en": "Albania", "de": "Albanien", "draft": ["en", "de"]},
+        "default_depth": 1
+      }
+    },
+    {
+      "id": "1878-albanian-national-awakening",
+      "title": {
+        "fr": "Éveil national albanais",
+        "en": "Albanian national awakening",
+        "de": "Albanisches nationales Erwachen",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1878-06-10"},
+      "end": {"date": "1912-11-28"},
+      "summary": {
+        "fr": "Prélude : sous domination ottomane, la ligue de Prizren s'oppose au dépeçage des terres albanaises ; un mouvement culturel et des révoltes contre les Jeunes-Turcs préparent l'indépendance.",
+        "en": "Prelude: under Ottoman rule, the League of Prizren opposes the carving-up of Albanian lands; a cultural movement and revolts against the Young Turks prepare independence.",
+        "de": "Vorspiel: Unter osmanischer Herrschaft wehrt sich die Liga von Prizren gegen die Aufteilung der albanischen Gebiete; eine kulturelle Bewegung und Aufstände gegen die Jungtürken bereiten die Unabhängigkeit vor.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "albania", "order": 0}],
+      "status": "draft"
+    },
+    {
+      "id": "1912-independence-and-zogist-albania",
+      "title": {
+        "fr": "Indépendance et Albanie de Zog",
+        "en": "Independence and Zogist Albania",
+        "de": "Unabhängigkeit und Albanien unter Zogu",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1912-11-28"},
+      "end": {"date": "1939-04-07"},
+      "summary": {
+        "fr": "État indépendant amputé du Kosovo, occupé pendant la guerre mondiale, brève révolution démocratique de 1924 écrasée par Zog, qui devient roi en 1928 et livre le pays à l'emprise italienne.",
+        "en": "An independent state cut off from Kosovo, occupied during the world war, a brief democratic revolution in 1924 crushed by Zog, who becomes king in 1928 and hands the country over to Italian influence.",
+        "de": "Ein vom Kosovo abgetrennter unabhängiger Staat, im Weltkrieg besetzt, eine kurze demokratische Revolution 1924, von Zogu niedergeschlagen, der 1928 König wird und das Land dem italienischen Einfluss ausliefert.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "albania", "order": 1}],
+      "sources": [{"ref": "wp-en-june-revolution"}],
+      "status": "draft"
+    },
+    {
+      "id": "1939-occupation-and-national-liberation-war",
+      "title": {
+        "fr": "Occupation et guerre de libération nationale",
+        "en": "Occupation and national liberation war",
+        "de": "Besatzung und nationaler Befreiungskrieg",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1939-04-07"},
+      "end": {"date": "1944-11-29"},
+      "summary": {
+        "fr": "Annexée par l'Italie puis occupée par l'Allemagne, l'Albanie se libère par la lutte des partisans du Mouvement de libération nationale, dirigé par le Parti communiste fondé en 1941.",
+        "en": "Annexed by Italy and then occupied by Germany, Albania liberates itself through the partisan struggle of the National Liberation Movement, led by the Communist Party founded in 1941.",
+        "de": "Von Italien annektiert und dann von Deutschland besetzt, befreit sich Albanien durch den Partisanenkampf der Nationalen Befreiungsbewegung unter Führung der 1941 gegründeten Kommunistischen Partei.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "albania", "order": 2}],
+      "sources": [{"ref": "wp-en-party-of-labour-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1944-hoxha-regime",
+      "title": {
+        "fr": "Le régime d'Enver Hoxha",
+        "en": "Enver Hoxha's regime",
+        "de": "Das Regime Enver Hoxhas",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1944-11-29"},
+      "end": {"date": "1985-04-11"},
+      "summary": {
+        "fr": "Un régime stalinien parmi les plus fermés du monde : rupture successive avec la Yougoslavie, l'URSS et la Chine, autarcie, interdiction de la religion, terreur policière et camps de travail.",
+        "en": "One of the most closed Stalinist regimes in the world: successive breaks with Yugoslavia, the USSR and China, autarky, a ban on religion, police terror and labour camps.",
+        "de": "Eines der abgeschottetsten stalinistischen Regime der Welt: aufeinanderfolgende Brüche mit Jugoslawien, der UdSSR und China, Autarkie, Religionsverbot, Polizeiterror und Arbeitslager.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "albania", "order": 3}],
+      "sources": [{"ref": "wp-en-peoples-socialist-republic-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1985-alia-and-fall-of-the-regime",
+      "title": {
+        "fr": "Ramiz Alia et chute du régime",
+        "en": "Ramiz Alia and the fall of the regime",
+        "de": "Ramiz Alia und Sturz des Regimes",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1985-04-11"},
+      "end": {"date": "1992-03-22"},
+      "summary": {
+        "fr": "Sous le successeur de Hoxha, la crise économique, les fuites massives vers les ambassades et l'étranger, la révolte étudiante de décembre 1990 et la grève générale de 1991 font tomber le régime du parti unique.",
+        "en": "Under Hoxha's successor, the economic crisis, mass flights to embassies and abroad, the student revolt of December 1990 and the general strike of 1991 bring down the single-party regime.",
+        "de": "Unter Hoxhas Nachfolger bringen Wirtschaftskrise, Massenflucht in Botschaften und ins Ausland, die Studentenrevolte vom Dezember 1990 und der Generalstreik von 1991 das Einparteienregime zu Fall.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "albania", "order": 4}],
+      "sources": [{"ref": "wp-en-fall-of-communism-in-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1992-berisha-and-the-1997-rebellion",
+      "title": {
+        "fr": "Berisha, thérapie de choc et insurrection de 1997",
+        "en": "Berisha, shock therapy and the 1997 insurrection",
+        "de": "Berisha, Schocktherapie und Aufstand von 1997",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1992-03-22"},
+      "end": {"date": "1997-07-24"},
+      "summary": {
+        "fr": "Le Parti démocrate privatise à marche forcée et laisse prospérer des pyramides financières ; leur effondrement en 1997 provoque une insurrection qui disloque l'État dans le sud.",
+        "en": "The Democratic Party privatises at breakneck speed and lets financial pyramid schemes flourish; their collapse in 1997 provokes an insurrection that breaks up the state in the south.",
+        "de": "Die Demokratische Partei privatisiert im Eiltempo und lässt Pyramidensysteme gedeihen; deren Zusammenbruch 1997 löst einen Aufstand aus, der den Staat im Süden zerfallen lässt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "albania", "order": 5}],
+      "sources": [{"ref": "wp-en-1997-albanian-civil-unrest"}],
+      "status": "draft"
+    },
+    {
+      "id": "1997-alternation-and-nato",
+      "title": {
+        "fr": "Alternance, émigration et OTAN",
+        "en": "Alternation, emigration and NATO",
+        "de": "Machtwechsel, Auswanderung und NATO",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1997-07-24"},
+      "end": {"date": "2013-09-15"},
+      "summary": {
+        "fr": "Socialistes et démocrates alternent au pouvoir dans un système clientéliste ; l'émigration de masse se poursuit, l'Albanie accueille les réfugiés du Kosovo et entre dans l'OTAN en 2009.",
+        "en": "Socialists and Democrats alternate in power within a clientelist system; mass emigration continues, Albania takes in refugees from Kosovo and joins NATO in 2009.",
+        "de": "Sozialisten und Demokraten wechseln sich in einem klientelistischen System an der Macht ab; die Massenauswanderung geht weiter, Albanien nimmt Flüchtlinge aus dem Kosovo auf und tritt 2009 der NATO bei.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "albania", "order": 6}],
+      "status": "draft"
+    },
+    {
+      "id": "2013-rama-era",
+      "title": {"fr": "Ère Rama", "en": "Rama era", "de": "Ära Rama", "draft": ["en", "de"]},
+      "type": "period",
+      "start": {"date": "2013-09-15"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Edi Rama gouverne sans interruption, promettant l'entrée dans l'UE ; tourisme et construction prospèrent sur fond de corruption et d'émigration de la jeunesse, jusqu'à la révolte de 2026.",
+        "en": "Edi Rama governs without interruption, promising EU entry; tourism and construction boom amid corruption and youth emigration, up to the revolt of 2026.",
+        "de": "Edi Rama regiert ununterbrochen und verspricht den EU-Beitritt; Tourismus und Bauwirtschaft boomen inmitten von Korruption und Auswanderung der Jugend, bis zur Revolte von 2026.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "albania", "order": 7}],
+      "status": "draft"
+    },
+    {
+      "id": "albania-national-question",
+      "title": {
+        "fr": "Question nationale albanaise",
+        "en": "Albanian national question",
+        "de": "Albanische nationale Frage",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1878-06-10"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Ligne transversale : les Albanais partagés entre plusieurs États depuis 1913 (Kosovo, Macédoine, Monténégro, Grèce), les revendications de « Grande Albanie » et les migrations.",
+        "en": "Cross-cutting line: the Albanians divided between several states since 1913 (Kosovo, Macedonia, Montenegro, Greece), 'Greater Albania' claims and migrations.",
+        "de": "Querschnittslinie: die seit 1913 auf mehrere Staaten verteilten Albaner (Kosovo, Mazedonien, Montenegro, Griechenland), „großalbanische“ Ansprüche und Migrationen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "albania", "order": 20}],
+      "status": "draft",
+      "view": {
+        "color": "#ca8a04",
+        "label": {
+          "fr": "Question nationale",
+          "en": "National question",
+          "de": "Nationale Frage",
+          "draft": ["en", "de"]
+        },
+        "default_depth": 1
+      }
+    },
+    {
+      "id": "albania-labour-and-left",
+      "title": {
+        "fr": "Mouvement ouvrier, gauche et révoltes",
+        "en": "Labour movement, left and revolts",
+        "de": "Arbeiterbewegung, Linke und Revolten",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1878-06-10"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Ligne transversale : groupes communistes de l'entre-deux-guerres, Parti du travail et hoxhaïsme, répression, grèves et révoltes de 1990-1991, insurrection de 1997 et mouvements étudiants et sociaux.",
+        "en": "Cross-cutting line: interwar communist groups, the Party of Labour and Hoxhaism, repression, the strikes and revolts of 1990-1991, the 1997 insurrection and student and social movements.",
+        "de": "Querschnittslinie: kommunistische Gruppen der Zwischenkriegszeit, Partei der Arbeit und Hoxhaismus, Repression, Streiks und Revolten 1990–1991, Aufstand von 1997 sowie Studenten- und Sozialbewegungen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "albania", "order": 21}],
+      "status": "draft",
+      "view": {
+        "color": "#be185d",
+        "label": {
+          "fr": "Ouvriers et révoltes",
+          "en": "Labour and revolts",
+          "de": "Arbeiter und Revolten",
+          "draft": ["en", "de"]
+        },
+        "default_depth": 1
+      }
+    },
+    {
+      "id": "albania-great-powers",
+      "title": {"fr": "Grandes puissances", "en": "Great powers", "de": "Großmächte", "draft": ["en", "de"]},
+      "type": "period",
+      "start": {"date": "1878-06-10"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Ligne transversale : l'Albanie objet des puissances, de l'Autriche et de l'Italie aux protecteurs successifs du régime (Yougoslavie, URSS, Chine), puis l'OTAN, l'UE et les capitaux étrangers.",
+        "en": "Cross-cutting line: Albania as an object of the powers, from Austria and Italy to the regime's successive protectors (Yugoslavia, the USSR, China), then NATO, the EU and foreign capital.",
+        "de": "Querschnittslinie: Albanien als Objekt der Mächte, von Österreich und Italien bis zu den wechselnden Schutzmächten des Regimes (Jugoslawien, UdSSR, China), dann NATO, EU und ausländisches Kapital.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "albania", "order": 22}],
+      "status": "draft",
+      "view": {
+        "color": "#92400e",
+        "label": {"fr": "Puissances", "en": "Powers", "de": "Mächte", "draft": ["en", "de"]},
+        "default_depth": 1
+      }
+    },
+    {
+      "id": "1878-league-of-prizren",
+      "title": {
+        "fr": "Ligue de Prizren",
+        "en": "League of Prizren",
+        "de": "Liga von Prizren",
+        "draft": ["en", "de"]
+      },
+      "type": "founding",
+      "start": {"date": "1878-06-10"},
+      "end": {"date": "1881"},
+      "summary": {
+        "fr": "Des notables albanais se réunissent à Prizren pour s'opposer à l'attribution de terres albanaises au Monténégro et à la Serbie par les grandes puissances ; d'abord tolérée, la ligue est écrasée par l'armée ottomane en 1881.",
+        "en": "Albanian notables meet in Prizren to oppose the great powers' award of Albanian lands to Montenegro and Serbia; tolerated at first, the league is crushed by the Ottoman army in 1881.",
+        "de": "Albanische Notabeln versammeln sich in Prizren gegen die Zuteilung albanischer Gebiete an Montenegro und Serbien durch die Großmächte; zunächst geduldet, wird die Liga 1881 von der osmanischen Armee zerschlagen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1878-albanian-national-awakening"},
+        {"id": "albania-national-question"},
+        {"id": "ottoman-empire-subject-peoples"}
+      ],
+      "places": ["prizren"],
+      "status": "draft"
+    },
+    {
+      "id": "1908-congress-of-manastir",
+      "title": {
+        "fr": "Congrès de Monastir",
+        "en": "Congress of Manastir",
+        "de": "Kongress von Monastir",
+        "draft": ["en", "de"]
+      },
+      "type": "congress",
+      "start": {"date": "1908-11-14"},
+      "summary": {
+        "fr": "Des délégués albanais de toutes confessions adoptent un alphabet latin commun, étape décisive du mouvement national.",
+        "en": "Albanian delegates of all faiths adopt a common Latin alphabet, a decisive step for the national movement.",
+        "de": "Albanische Delegierte aller Konfessionen beschließen ein gemeinsames lateinisches Alphabet, ein entscheidender Schritt der Nationalbewegung.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1878-albanian-national-awakening"}, {"id": "albania-national-question"}],
+      "places": ["bitola"],
+      "status": "draft"
+    },
+    {
+      "id": "1910-albanian-revolts",
+      "title": {
+        "fr": "Révoltes albanaises contre les Jeunes-Turcs",
+        "en": "Albanian revolts against the Young Turks",
+        "de": "Albanische Aufstände gegen die Jungtürken",
+        "draft": ["en", "de"]
+      },
+      "type": "insurrection",
+      "start": {"date": "1910-04"},
+      "end": {"date": "1912-08"},
+      "summary": {
+        "fr": "Contre la centralisation, les impôts et le désarmement imposés par les Jeunes-Turcs, des révoltes successives au Kosovo et dans le nord arrachent en 1912 des promesses d'autonomie.",
+        "en": "Against the centralisation, taxes and disarmament imposed by the Young Turks, successive revolts in Kosovo and the north wrest promises of autonomy in 1912.",
+        "de": "Gegen die von den Jungtürken verordnete Zentralisierung, Steuern und Entwaffnung erzwingen aufeinanderfolgende Aufstände im Kosovo und im Norden 1912 Autonomieversprechen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1878-albanian-national-awakening"},
+        {"id": "albania-national-question"},
+        {"id": "1908-young-turk-era"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "1912-albanian-declaration-of-independence",
+      "title": {
+        "fr": "Proclamation de l'indépendance à Vlora",
+        "en": "Proclamation of independence in Vlorë",
+        "de": "Unabhängigkeitserklärung in Vlora",
+        "draft": ["en", "de"]
+      },
+      "type": "independence",
+      "start": {"date": "1912-11-28"},
+      "summary": {
+        "fr": "En pleine guerre balkanique, une assemblée réunie autour d'Ismail Qemali proclame l'indépendance ; la conférence des ambassadeurs de Londres reconnaît l'État en 1913 mais en laisse le Kosovo hors de ses frontières.",
+        "en": "In the middle of the Balkan War, an assembly gathered around Ismail Qemali proclaims independence; the London Conference of Ambassadors recognises the state in 1913 but leaves Kosovo outside its borders.",
+        "de": "Mitten im Balkankrieg ruft eine Versammlung um Ismail Qemali die Unabhängigkeit aus; die Londoner Botschafterkonferenz erkennt den Staat 1913 an, lässt das Kosovo aber außerhalb seiner Grenzen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1912-independence-and-zogist-albania"},
+        {"id": "albania-national-question"},
+        {"id": "world-states"}
+      ],
+      "persons": ["ismail-qemali"],
+      "places": ["vlore"],
+      "status": "draft"
+    },
+    {
+      "id": "1914-peasant-revolt-in-central-albania",
+      "title": {
+        "fr": "Révolte paysanne de 1914",
+        "en": "Peasant revolt of 1914",
+        "de": "Bauernaufstand von 1914",
+        "draft": ["en", "de"]
+      },
+      "type": "insurrection",
+      "start": {"date": "1914-05"},
+      "end": {"date": "1915"},
+      "summary": {
+        "fr": "Des paysans musulmans du centre, menés par Haxhi Qamili, se soulèvent contre les grands propriétaires et le prince Guillaume de Wied, imposé par les puissances, qui quitte le pays en septembre.",
+        "en": "Muslim peasants of central Albania, led by Haxhi Qamili, rise up against the big landowners and Prince William of Wied, imposed by the powers, who leaves the country in September.",
+        "de": "Muslimische Bauern Mittelalbaniens unter Haxhi Qamili erheben sich gegen die Großgrundbesitzer und den von den Mächten eingesetzten Fürsten Wilhelm zu Wied, der das Land im September verlässt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1912-independence-and-zogist-albania"}, {"id": "albania-labour-and-left"}],
+      "persons": ["haxhi-qamili"],
+      "places": ["durres"],
+      "status": "draft"
+    },
+    {
+      "id": "1920-congress-of-lushnje",
+      "title": {
+        "fr": "Congrès de Lushnjë",
+        "en": "Congress of Lushnjë",
+        "de": "Kongress von Lushnja",
+        "draft": ["en", "de"]
+      },
+      "type": "congress",
+      "start": {"date": "1920-01-28"},
+      "summary": {
+        "fr": "Après l'occupation par les belligérants de la guerre mondiale, le congrès rejette le partage du pays, forme un gouvernement national et fait de Tirana la capitale.",
+        "en": "After occupation by the belligerents of the world war, the congress rejects the partition of the country, forms a national government and makes Tirana the capital.",
+        "de": "Nach der Besetzung durch die Kriegsparteien des Weltkriegs lehnt der Kongress die Teilung des Landes ab, bildet eine nationale Regierung und macht Tirana zur Hauptstadt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1912-independence-and-zogist-albania"}, {"id": "albania-national-question"}],
+      "places": ["lushnje"],
+      "sources": [{"ref": "wp-en-june-revolution"}],
+      "status": "draft"
+    },
+    {
+      "id": "1920-vlora-war",
+      "title": {"fr": "Guerre de Vlora", "en": "Vlora War", "de": "Krieg von Vlora", "draft": ["en", "de"]},
+      "type": "war",
+      "start": {"date": "1920-06"},
+      "end": {"date": "1920-08"},
+      "summary": {
+        "fr": "Des volontaires albanais assiègent les troupes italiennes qui occupent Vlora ; affaiblie par les mutineries de ses soldats qui refusent de partir, l'Italie évacue la ville et reconnaît l'indépendance albanaise.",
+        "en": "Albanian volunteers besiege the Italian troops occupying Vlorë; weakened by mutinies of soldiers refusing to embark, Italy evacuates the city and recognises Albanian independence.",
+        "de": "Albanische Freiwillige belagern die italienischen Truppen, die Vlora besetzt halten; geschwächt durch Meutereien von Soldaten, die sich weigern auszuschiffen, räumt Italien die Stadt und erkennt die albanische Unabhängigkeit an.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1912-independence-and-zogist-albania"}, {"id": "albania-great-powers"}],
+      "places": ["vlore"],
+      "status": "draft"
+    },
+    {
+      "id": "1924-june-revolution",
+      "title": {
+        "fr": "Révolution de Juin",
+        "en": "June Revolution",
+        "de": "Junirevolution",
+        "draft": ["en", "de"]
+      },
+      "type": "revolution",
+      "start": {"date": "1924-06-10"},
+      "end": {"date": "1924-12-24"},
+      "summary": {
+        "fr": "Après l'assassinat du démocrate Avni Rustemi, attribué à Zogu, des forces insurgées prennent Tirana ; le gouvernement de Fan Noli promet réforme agraire et modernisation, mais n'a ni moyens ni reconnaissance occidentale. Zogu le renverse le 24 décembre avec l'aide yougoslave.",
+        "en": "After the murder of the democrat Avni Rustemi, attributed to Zogu, insurgent forces take Tirana; Fan Noli's government promises land reform and modernisation but has neither resources nor Western recognition. Zogu overthrows it on 24 December with Yugoslav help.",
+        "de": "Nach der Ermordung des Demokraten Avni Rustemi, die Zogu zugeschrieben wird, nehmen Aufständische Tirana ein; die Regierung Fan Nolis verspricht Agrarreform und Modernisierung, hat aber weder Mittel noch westliche Anerkennung. Zogu stürzt sie am 24. Dezember mit jugoslawischer Hilfe.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1912-independence-and-zogist-albania"}, {"id": "albania-labour-and-left"}],
+      "persons": ["fan-noli", "avni-rustemi", "ahmet-zogu"],
+      "places": ["tirana", "vlore"],
+      "sources": [{"ref": "wp-en-june-revolution"}],
+      "status": "draft"
+    },
+    {
+      "id": "1926-pacts-of-tirana",
+      "title": {
+        "fr": "Pactes de Tirana avec l'Italie",
+        "en": "Pacts of Tirana with Italy",
+        "de": "Verträge von Tirana mit Italien",
+        "draft": ["en", "de"]
+      },
+      "type": "treaty",
+      "start": {"date": "1926-11-27"},
+      "end": {"date": "1927-11-22"},
+      "summary": {
+        "fr": "Par deux traités, Zogu place l'Albanie sous protection italienne : prêts, contrôle de l'armée et des ressources par Rome, en échange du soutien de Mussolini à son pouvoir.",
+        "en": "Through two treaties, Zogu places Albania under Italian protection: loans and Roman control of the army and resources, in exchange for Mussolini's support for his rule.",
+        "de": "Mit zwei Verträgen stellt Zogu Albanien unter italienischen Schutz: Kredite und römische Kontrolle über Armee und Ressourcen gegen Mussolinis Unterstützung seiner Herrschaft.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1912-independence-and-zogist-albania"}, {"id": "albania-great-powers"}],
+      "persons": ["ahmet-zogu", "benito-mussolini"],
+      "places": ["tirana"],
+      "status": "draft"
+    },
+    {
+      "id": "1928-zog-proclaimed-king",
+      "title": {
+        "fr": "Zogu se proclame roi",
+        "en": "Zogu proclaims himself king",
+        "de": "Zogu ruft sich zum König aus",
+        "draft": ["en", "de"]
+      },
+      "type": "coup",
+      "start": {"date": "1928-09-01"},
+      "summary": {
+        "fr": "Président depuis 1925, Ahmet Zogu se fait proclamer roi des Albanais sous le nom de Zog Ier ; il gouverne en autocrate appuyé sur les chefs de clans et l'Italie.",
+        "en": "President since 1925, Ahmet Zogu has himself proclaimed King of the Albanians as Zog I; he rules as an autocrat backed by clan chiefs and Italy.",
+        "de": "Seit 1925 Präsident, lässt sich Ahmet Zogu als Zogu I. zum König der Albaner ausrufen; er regiert als Autokrat, gestützt auf Clanführer und Italien.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1912-independence-and-zogist-albania"}],
+      "persons": ["ahmet-zogu"],
+      "places": ["tirana"],
+      "sources": [{"ref": "wp-en-june-revolution"}],
+      "status": "draft"
+    },
+    {
+      "id": "1935-fier-uprising",
+      "title": {
+        "fr": "Soulèvement de Fier",
+        "en": "Fier uprising",
+        "de": "Aufstand von Fier",
+        "draft": ["en", "de"]
+      },
+      "type": "insurrection",
+      "start": {"date": "1935-08-14"},
+      "summary": {
+        "fr": "Des officiers et des démocrates se soulèvent contre la dictature de Zog dans la région de Fier ; la révolte est écrasée et suivie de condamnations à mort.",
+        "en": "Officers and democrats rise against Zog's dictatorship in the Fier region; the revolt is crushed and followed by death sentences.",
+        "de": "Offiziere und Demokraten erheben sich in der Region Fier gegen Zogus Diktatur; der Aufstand wird niedergeschlagen, es folgen Todesurteile.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1912-independence-and-zogist-albania"}, {"id": "albania-labour-and-left"}],
+      "persons": ["ahmet-zogu"],
+      "places": ["fier"],
+      "status": "draft"
+    },
+    {
+      "id": "1936-korca-bread-demonstration",
+      "title": {
+        "fr": "Manifestation du pain à Korça",
+        "en": "Bread demonstration in Korçë",
+        "de": "Brotdemonstration in Korça",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "1936-02"},
+      "summary": {
+        "fr": "Organisée par le groupe communiste de Korça, une manifestation contre la faim et le chômage affronte la police : premier acte public du mouvement communiste albanais.",
+        "en": "Organised by the Korçë communist group, a demonstration against hunger and unemployment clashes with the police: the first public action of the Albanian communist movement.",
+        "de": "Eine von der kommunistischen Gruppe in Korça organisierte Demonstration gegen Hunger und Arbeitslosigkeit stößt mit der Polizei zusammen: die erste öffentliche Aktion der albanischen kommunistischen Bewegung.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1912-independence-and-zogist-albania"}, {"id": "albania-labour-and-left"}],
+      "places": ["korce"],
+      "status": "draft"
+    },
+    {
+      "id": "1941-founding-of-the-communist-party-of-albania",
+      "title": {
+        "fr": "Fondation du Parti communiste d'Albanie",
+        "en": "Founding of the Communist Party of Albania",
+        "de": "Gründung der Kommunistischen Partei Albaniens",
+        "draft": ["en", "de"]
+      },
+      "type": "founding",
+      "start": {"date": "1941-11-08"},
+      "summary": {
+        "fr": "Sous l'égide de deux émissaires envoyés par Tito, les groupes communistes rivaux fusionnent en un parti dirigé par Enver Hoxha, du groupe de Korça ; il devient le Parti du travail en 1948.",
+        "en": "Under the aegis of two emissaries sent by Tito, the rival communist groups merge into a party led by Enver Hoxha of the Korçë group; it becomes the Party of Labour in 1948.",
+        "de": "Unter der Anleitung zweier von Tito entsandter Emissäre vereinigen sich die rivalisierenden kommunistischen Gruppen zu einer Partei unter Enver Hoxha aus der Gruppe von Korça; 1948 wird sie zur Partei der Arbeit.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1939-occupation-and-national-liberation-war"},
+        {"id": "albania-labour-and-left"},
+        {"id": "yugoslavia-great-powers-and-non-alignment"}
+      ],
+      "persons": ["enver-hoxha", "miladin-popovic", "dusan-mugosa", "tito"],
+      "places": ["tirana"],
+      "organizations": ["party-of-labour-of-albania", "kpj"],
+      "sources": [{"ref": "wp-en-party-of-labour-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1942-peza-conference",
+      "title": {
+        "fr": "Conférence de Peza",
+        "en": "Peza Conference",
+        "de": "Konferenz von Peza",
+        "draft": ["en", "de"]
+      },
+      "type": "conference",
+      "start": {"date": "1942-09-16"},
+      "summary": {
+        "fr": "Communistes et nationalistes fondent le Mouvement de libération nationale, front de résistance qui organise les conseils de libération et les bataillons de partisans.",
+        "en": "Communists and nationalists found the National Liberation Movement, a resistance front that organises liberation councils and partisan battalions.",
+        "de": "Kommunisten und Nationalisten gründen die Nationale Befreiungsbewegung, eine Widerstandsfront, die Befreiungsräte und Partisanenbataillone organisiert.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1939-occupation-and-national-liberation-war"}, {"id": "albania-labour-and-left"}],
+      "persons": ["enver-hoxha"],
+      "places": ["peze"],
+      "organizations": ["national-liberation-movement-albania"],
+      "status": "draft"
+    },
+    {
+      "id": "1943-mukje-agreement",
+      "title": {
+        "fr": "Accord de Mukje",
+        "en": "Mukje Agreement",
+        "de": "Abkommen von Mukje",
+        "draft": ["en", "de"]
+      },
+      "type": "treaty",
+      "start": {"date": "1943-08"},
+      "summary": {
+        "fr": "Le Mouvement de libération nationale et le Balli Kombëtar s'accordent sur une lutte commune pour une Albanie incluant le Kosovo ; sous la pression yougoslave, les communistes le désavouent et la guerre civile éclate.",
+        "en": "The National Liberation Movement and the Balli Kombëtar agree on a joint struggle for an Albania including Kosovo; under Yugoslav pressure, the communists disown it and civil war breaks out.",
+        "de": "Die Nationale Befreiungsbewegung und der Balli Kombëtar vereinbaren einen gemeinsamen Kampf für ein Albanien einschließlich des Kosovo; auf jugoslawischen Druck widerrufen die Kommunisten es, und der Bürgerkrieg bricht aus.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1939-occupation-and-national-liberation-war"}, {"id": "albania-national-question"}],
+      "organizations": ["national-liberation-movement-albania", "balli-kombetar"],
+      "status": "draft"
+    },
+    {
+      "id": "1944-permet-congress",
+      "title": {
+        "fr": "Congrès de Përmet",
+        "en": "Congress of Përmet",
+        "de": "Kongress von Përmet",
+        "draft": ["en", "de"]
+      },
+      "type": "congress",
+      "start": {"date": "1944-05-24"},
+      "summary": {
+        "fr": "Le congrès crée un conseil antifasciste qui fait office de gouvernement provisoire dirigé par Hoxha et interdit le retour du roi Zog.",
+        "en": "The congress creates an anti-fascist council acting as a provisional government led by Hoxha and bars the return of King Zog.",
+        "de": "Der Kongress schafft einen antifaschistischen Rat, der als provisorische Regierung unter Hoxha fungiert, und verbietet die Rückkehr König Zogus.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1939-occupation-and-national-liberation-war"}, {"id": "albania-labour-and-left"}],
+      "persons": ["enver-hoxha"],
+      "places": ["permet"],
+      "organizations": ["national-liberation-movement-albania"],
+      "status": "draft"
+    },
+    {
+      "id": "1944-liberation-of-albania",
+      "title": {
+        "fr": "Libération de l'Albanie",
+        "en": "Liberation of Albania",
+        "de": "Befreiung Albaniens",
+        "draft": ["en", "de"]
+      },
+      "type": "battle",
+      "start": {"date": "1944-11-29"},
+      "summary": {
+        "fr": "Les partisans chassent les dernières troupes allemandes : l'Albanie est libérée sans intervention directe des armées alliées, et le parti communiste s'empare de tout le pouvoir.",
+        "en": "The partisans drive out the last German troops: Albania is liberated without direct intervention by Allied armies, and the Communist Party seizes all power.",
+        "de": "Die Partisanen vertreiben die letzten deutschen Truppen: Albanien wird ohne direktes Eingreifen alliierter Armeen befreit, und die Kommunistische Partei reißt die gesamte Macht an sich.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1939-occupation-and-national-liberation-war"}, {"id": "1939-second-world-war"}],
+      "places": ["tirana"],
+      "organizations": ["national-liberation-movement-albania"],
+      "sources": [{"ref": "wp-en-peoples-socialist-republic-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1945-land-reform-and-nationalisations",
+      "title": {
+        "fr": "Réforme agraire et nationalisations",
+        "en": "Land reform and nationalisations",
+        "de": "Bodenreform und Verstaatlichungen",
+        "draft": ["en", "de"]
+      },
+      "type": "law",
+      "start": {"date": "1945-08"},
+      "summary": {
+        "fr": "Les terres des beys et des grands propriétaires sont distribuées aux paysans, l'industrie, les banques et le commerce sont nationalisés ; la collectivisation de l'agriculture suit dans les années 1950.",
+        "en": "The lands of the beys and big landowners are distributed to the peasants; industry, banks and trade are nationalised; the collectivisation of agriculture follows in the 1950s.",
+        "de": "Das Land der Beys und Großgrundbesitzer wird an die Bauern verteilt, Industrie, Banken und Handel werden verstaatlicht; in den 1950er-Jahren folgt die Kollektivierung der Landwirtschaft.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1944-hoxha-regime"}, {"id": "albania-labour-and-left"}],
+      "organizations": ["party-of-labour-of-albania"],
+      "status": "draft"
+    },
+    {
+      "id": "1946-proclamation-of-the-peoples-republic-of-albania",
+      "title": {
+        "fr": "Proclamation de la République populaire",
+        "en": "Proclamation of the People's Republic",
+        "de": "Ausrufung der Volksrepublik",
+        "draft": ["en", "de"]
+      },
+      "type": "founding",
+      "start": {"date": "1946-01-11"},
+      "summary": {
+        "fr": "L'Assemblée constituante, élue sur une liste unique, abolit la monarchie et proclame la République populaire d'Albanie.",
+        "en": "The Constituent Assembly, elected on a single list, abolishes the monarchy and proclaims the People's Republic of Albania.",
+        "de": "Die auf einer Einheitsliste gewählte Verfassunggebende Versammlung schafft die Monarchie ab und ruft die Volksrepublik Albanien aus.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1944-hoxha-regime"}, {"id": "world-states"}],
+      "persons": ["enver-hoxha"],
+      "places": ["tirana"],
+      "organizations": ["party-of-labour-of-albania"],
+      "sources": [{"ref": "wp-en-peoples-socialist-republic-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1945-political-repression-under-hoxha",
+      "title": {
+        "fr": "Terreur politique et camps de travail",
+        "en": "Political terror and labour camps",
+        "de": "Politischer Terror und Arbeitslager",
+        "draft": ["en", "de"]
+      },
+      "type": "repression",
+      "start": {"date": "1945"},
+      "end": {"date": "1990"},
+      "summary": {
+        "fr": "Pendant plus de quarante ans, la police politique Sigurimi traque opposants, croyants et cadres tombés en disgrâce ; des familles entières sont internées et des milliers de personnes exécutées ou mortes en détention, dans les camps et les mines comme Spaç.",
+        "en": "For more than forty years, the Sigurimi political police hunts down opponents, believers and disgraced cadres; whole families are interned and thousands of people executed or die in detention, in camps and mines such as Spaç.",
+        "de": "Über vierzig Jahre lang verfolgt die Geheimpolizei Sigurimi Gegner, Gläubige und in Ungnade gefallene Kader; ganze Familien werden interniert, Tausende hingerichtet oder sterben in Haft, in Lagern und Bergwerken wie Spaç.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "albania-labour-and-left"}, {"id": "stalinism-international"}],
+      "organizations": ["sigurimi", "party-of-labour-of-albania"],
+      "sources": [{"ref": "wp-en-peoples-socialist-republic-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1948-albania-breaks-with-yugoslavia",
+      "title": {
+        "fr": "Rupture avec la Yougoslavie",
+        "en": "Break with Yugoslavia",
+        "de": "Bruch mit Jugoslawien",
+        "draft": ["en", "de"]
+      },
+      "type": "split",
+      "start": {"date": "1948-07"},
+      "end": {"date": "1949"},
+      "summary": {
+        "fr": "Profitant de la condamnation de Tito par le Kominform, Hoxha expulse les conseillers yougoslaves, qui préparaient l'absorption de l'Albanie ; son rival pro-yougoslave Koçi Xoxe est exécuté en 1949.",
+        "en": "Taking advantage of the Cominform's condemnation of Tito, Hoxha expels the Yugoslav advisers, who were preparing Albania's absorption; his pro-Yugoslav rival Koçi Xoxe is executed in 1949.",
+        "de": "Die Verurteilung Titos durch das Kominform nutzend, weist Hoxha die jugoslawischen Berater aus, die die Eingliederung Albaniens vorbereiteten; sein projugoslawischer Rivale Koçi Xoxe wird 1949 hingerichtet.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1944-hoxha-regime"},
+        {"id": "albania-great-powers"},
+        {"id": "1948-titoism-self-management-and-non-alignment"}
+      ],
+      "persons": ["enver-hoxha", "koci-xoxe", "tito"],
+      "organizations": ["party-of-labour-of-albania"],
+      "sources": [{"ref": "wp-en-peoples-socialist-republic-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1960-albania-breaks-with-the-ussr",
+      "title": {
+        "fr": "Rupture avec l'URSS",
+        "en": "Break with the USSR",
+        "de": "Bruch mit der UdSSR",
+        "draft": ["en", "de"]
+      },
+      "type": "split",
+      "start": {"date": "1960-06"},
+      "end": {"date": "1961-12"},
+      "summary": {
+        "fr": "Hostile à la déstalinisation, Hoxha se range aux côtés de la Chine contre Khrouchtchev ; Moscou coupe son aide puis rompt les relations diplomatiques en décembre 1961.",
+        "en": "Hostile to de-Stalinisation, Hoxha sides with China against Khrushchev; Moscow cuts off its aid and then breaks off diplomatic relations in December 1961.",
+        "de": "Als Gegner der Entstalinisierung stellt sich Hoxha an die Seite Chinas gegen Chruschtschow; Moskau stellt seine Hilfe ein und bricht im Dezember 1961 die diplomatischen Beziehungen ab.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1944-hoxha-regime"},
+        {"id": "albania-great-powers"},
+        {"id": "1956-crisis-of-stalinism"}
+      ],
+      "persons": ["enver-hoxha", "khrushchev"],
+      "sources": [{"ref": "wp-en-peoples-socialist-republic-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1967-albania-bans-religion",
+      "title": {
+        "fr": "Interdiction de la religion",
+        "en": "Ban on religion",
+        "de": "Religionsverbot",
+        "draft": ["en", "de"]
+      },
+      "type": "repression",
+      "start": {"date": "1967-02-06"},
+      "summary": {
+        "fr": "Lancée par un discours de Hoxha et menée par des jeunes sur le modèle de la révolution culturelle chinoise, une campagne ferme toutes les mosquées et églises : l'Albanie se proclame premier État athée du monde.",
+        "en": "Launched by a Hoxha speech and carried out by young people on the model of the Chinese Cultural Revolution, a campaign closes all mosques and churches: Albania proclaims itself the world's first atheist state.",
+        "de": "Durch eine Rede Hoxhas ausgelöst und von Jugendlichen nach dem Vorbild der chinesischen Kulturrevolution durchgeführt, schließt eine Kampagne alle Moscheen und Kirchen: Albanien erklärt sich zum ersten atheistischen Staat der Welt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1944-hoxha-regime"}],
+      "persons": ["enver-hoxha"],
+      "sources": [{"ref": "wp-en-peoples-socialist-republic-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1968-albania-leaves-the-warsaw-pact",
+      "title": {
+        "fr": "Retrait du pacte de Varsovie",
+        "en": "Withdrawal from the Warsaw Pact",
+        "de": "Austritt aus dem Warschauer Pakt",
+        "draft": ["en", "de"]
+      },
+      "type": "treaty",
+      "start": {"date": "1968-09"},
+      "summary": {
+        "fr": "Moins d'un mois après l'invasion de la Tchécoslovaquie, l'Albanie, qui ne participait plus au pacte depuis 1961, s'en retire officiellement.",
+        "en": "Less than a month after the invasion of Czechoslovakia, Albania, which had stopped taking part in the pact in 1961, formally withdraws from it.",
+        "de": "Weniger als einen Monat nach dem Einmarsch in die Tschechoslowakei tritt Albanien, das seit 1961 nicht mehr am Pakt teilnahm, offiziell aus.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1944-hoxha-regime"}, {"id": "albania-great-powers"}],
+      "organizations": ["warsaw-pact"],
+      "sources": [{"ref": "wp-en-peoples-socialist-republic-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1972-bunkerisation-of-albania",
+      "title": {
+        "fr": "Bunkérisation du pays",
+        "en": "Bunkerisation of the country",
+        "de": "Bunkerisierung des Landes",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "1972"},
+      "end": {"date": "1984"},
+      "summary": {
+        "fr": "Par crainte d'une invasion par l'OTAN ou le pacte de Varsovie, le régime fait couvrir le pays de dizaines de milliers de bunkers de béton, au prix d'énormes ressources.",
+        "en": "Fearing an invasion by NATO or the Warsaw Pact, the regime has the country covered with tens of thousands of concrete bunkers, at enormous cost.",
+        "de": "Aus Angst vor einer Invasion durch die NATO oder den Warschauer Pakt lässt das Regime das Land mit Zehntausenden Betonbunkern überziehen, unter enormem Ressourcenaufwand.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1944-hoxha-regime"}],
+      "status": "draft"
+    },
+    {
+      "id": "1976-albanian-constitution",
+      "title": {
+        "fr": "Constitution de 1976",
+        "en": "1976 Constitution",
+        "de": "Verfassung von 1976",
+        "draft": ["en", "de"]
+      },
+      "type": "law",
+      "start": {"date": "1976-12-28"},
+      "summary": {
+        "fr": "La nouvelle constitution fait du pays la République populaire socialiste d'Albanie, consacre le rôle dirigeant du parti et interdit les crédits et investissements étrangers.",
+        "en": "The new constitution makes the country the People's Socialist Republic of Albania, enshrines the party's leading role and prohibits foreign loans and investment.",
+        "de": "Die neue Verfassung macht das Land zur Sozialistischen Volksrepublik Albanien, verankert die führende Rolle der Partei und verbietet ausländische Kredite und Investitionen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1944-hoxha-regime"}],
+      "organizations": ["party-of-labour-of-albania"],
+      "sources": [{"ref": "wp-en-peoples-socialist-republic-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1978-albania-breaks-with-china",
+      "title": {
+        "fr": "Rupture avec la Chine",
+        "en": "Break with China",
+        "de": "Bruch mit China",
+        "draft": ["en", "de"]
+      },
+      "type": "split",
+      "start": {"date": "1978-07"},
+      "summary": {
+        "fr": "Hostile au rapprochement sino-américain et à la ligne de Deng Xiaoping, Hoxha rompt avec Pékin, qui met fin à son aide : l'Albanie s'enferme dans une autarcie totale et le hoxhaïsme se présente comme le seul marxisme-léninisme orthodoxe.",
+        "en": "Hostile to the Sino-American rapprochement and to Deng Xiaoping's line, Hoxha breaks with Beijing, which ends its aid: Albania shuts itself into total autarky and Hoxhaism presents itself as the only orthodox Marxism-Leninism.",
+        "de": "Als Gegner der chinesisch-amerikanischen Annäherung und der Linie Deng Xiaopings bricht Hoxha mit Peking, das seine Hilfe einstellt: Albanien schließt sich in völliger Autarkie ab, und der Hoxhaismus gibt sich als einzig rechtgläubiger Marxismus-Leninismus.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1944-hoxha-regime"}, {"id": "albania-great-powers"}],
+      "persons": ["enver-hoxha", "mao-zedong"],
+      "sources": [
+        {"ref": "wp-en-peoples-socialist-republic-of-albania"},
+        {"ref": "wp-en-party-of-labour-of-albania"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "1981-death-of-mehmet-shehu",
+      "title": {
+        "fr": "Mort de Mehmet Shehu",
+        "en": "Death of Mehmet Shehu",
+        "de": "Tod Mehmet Shehus",
+        "draft": ["en", "de"]
+      },
+      "type": "death",
+      "start": {"date": "1981-12-17"},
+      "summary": {
+        "fr": "Le Premier ministre, numéro deux du régime depuis des décennies, meurt officiellement par suicide ; il est ensuite dénoncé comme agent étranger et sa famille est persécutée.",
+        "en": "The prime minister, the regime's number two for decades, officially dies by suicide; he is then denounced as a foreign agent and his family persecuted.",
+        "de": "Der Ministerpräsident, seit Jahrzehnten die Nummer zwei des Regimes, stirbt offiziell durch Suizid; danach wird er als ausländischer Agent angeprangert und seine Familie verfolgt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1944-hoxha-regime"}],
+      "persons": ["mehmet-shehu", "enver-hoxha"],
+      "places": ["tirana"],
+      "sources": [{"ref": "wp-en-peoples-socialist-republic-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1985-death-of-enver-hoxha",
+      "title": {
+        "fr": "Mort d'Enver Hoxha",
+        "en": "Death of Enver Hoxha",
+        "de": "Tod Enver Hoxhas",
+        "draft": ["en", "de"]
+      },
+      "type": "death",
+      "start": {"date": "1985-04-11"},
+      "summary": {
+        "fr": "Le dirigeant qui a gouverné l'Albanie pendant plus de quarante ans meurt ; Ramiz Alia lui succède deux jours plus tard à la tête du parti.",
+        "en": "The leader who ruled Albania for more than forty years dies; Ramiz Alia succeeds him two days later at the head of the party.",
+        "de": "Der Führer, der Albanien über vierzig Jahre regierte, stirbt; Ramiz Alia folgt ihm zwei Tage später an der Parteispitze.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1944-hoxha-regime"}],
+      "persons": ["enver-hoxha", "ramiz-alia"],
+      "places": ["tirana"],
+      "sources": [{"ref": "wp-en-peoples-socialist-republic-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1990-shkoder-protests",
+      "title": {
+        "fr": "Révolte de Shkodra",
+        "en": "Shkodër protests",
+        "de": "Proteste in Shkodra",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "1990-01"},
+      "summary": {
+        "fr": "Quelques centaines de jeunes tentent d'abattre la statue de Staline à Shkodra ; la contestation gagne d'autres villes, premier signe de la crise du régime après la chute des régimes d'Europe de l'Est.",
+        "en": "A few hundred young people try to topple the Stalin statue in Shkodër; protest spreads to other towns, the first sign of the regime's crisis after the fall of the Eastern European regimes.",
+        "de": "Einige Hundert Jugendliche versuchen, die Stalin-Statue in Shkodra zu stürzen; der Protest greift auf andere Städte über, erstes Zeichen der Krise des Regimes nach dem Sturz der osteuropäischen Regime.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1985-alia-and-fall-of-the-regime"}, {"id": "albania-labour-and-left"}],
+      "places": ["shkoder"],
+      "sources": [{"ref": "wp-en-fall-of-communism-in-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1990-embassy-crisis",
+      "title": {
+        "fr": "Crise des ambassades",
+        "en": "Embassy crisis",
+        "de": "Botschaftskrise",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "1990-07-02"},
+      "summary": {
+        "fr": "Des milliers d'Albanais forcent l'entrée des ambassades étrangères de Tirana pour fuir le pays ; le régime doit les laisser partir vers l'Italie et l'Allemagne.",
+        "en": "Thousands of Albanians force their way into the foreign embassies in Tirana to flee the country; the regime has to let them leave for Italy and Germany.",
+        "de": "Tausende Albaner dringen in die ausländischen Botschaften in Tirana ein, um das Land zu verlassen; das Regime muss sie nach Italien und Deutschland ausreisen lassen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1985-alia-and-fall-of-the-regime"}],
+      "places": ["tirana"],
+      "status": "draft"
+    },
+    {
+      "id": "1990-december-student-movement",
+      "title": {
+        "fr": "Mouvement étudiant de décembre 1990",
+        "en": "December 1990 student movement",
+        "de": "Studentenbewegung vom Dezember 1990",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "1990-12-08"},
+      "end": {"date": "1990-12-12"},
+      "summary": {
+        "fr": "Partie des foyers de la cité universitaire de Tirana, la protestation étudiante, rejointe par des ouvriers, contraint le parti à renoncer à son monopole le 11 décembre ; le Parti démocrate naît le lendemain.",
+        "en": "Starting in the dormitories of Tirana's student city, the student protest, joined by workers, forces the party to give up its monopoly on 11 December; the Democratic Party is founded the next day.",
+        "de": "Ausgehend von den Wohnheimen der Tiranaer Studentenstadt zwingt der von Arbeitern unterstützte Studentenprotest die Partei am 11. Dezember, auf ihr Monopol zu verzichten; am Tag darauf entsteht die Demokratische Partei.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1985-alia-and-fall-of-the-regime"}, {"id": "albania-labour-and-left"}],
+      "persons": ["ramiz-alia", "sali-berisha"],
+      "places": ["tirana"],
+      "organizations": ["party-of-labour-of-albania", "democratic-party-of-albania"],
+      "sources": [{"ref": "wp-en-fall-of-communism-in-albania"}, {"ref": "wp-en-party-of-labour-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1991-toppling-of-the-hoxha-statue",
+      "title": {
+        "fr": "Chute de la statue de Hoxha",
+        "en": "Toppling of the Hoxha statue",
+        "de": "Sturz der Hoxha-Statue",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "1991-02-20"},
+      "summary": {
+        "fr": "Une foule d'étudiants et d'habitants abat la statue géante d'Enver Hoxha sur la place Skanderbeg de Tirana.",
+        "en": "A crowd of students and residents topples the giant statue of Enver Hoxha in Tirana's Skanderbeg Square.",
+        "de": "Eine Menge aus Studenten und Einwohnern stürzt die riesige Statue Enver Hoxhas auf dem Skanderbeg-Platz in Tirana.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1985-alia-and-fall-of-the-regime"}, {"id": "albania-labour-and-left"}],
+      "persons": ["enver-hoxha"],
+      "places": ["tirana"],
+      "sources": [{"ref": "wp-en-fall-of-communism-in-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1991-mass-exodus-to-italy",
+      "title": {
+        "fr": "Exode massif vers l'Italie",
+        "en": "Mass exodus to Italy",
+        "de": "Massenexodus nach Italien",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "1991-03"},
+      "end": {"date": "1991-08"},
+      "summary": {
+        "fr": "Des dizaines de milliers d'Albanais s'emparent de navires pour traverser l'Adriatique ; en août, le cargo Vlora débarque environ 20 000 personnes à Bari, que l'Italie renvoie en grande partie.",
+        "en": "Tens of thousands of Albanians seize ships to cross the Adriatic; in August, the freighter Vlora lands some 20,000 people in Bari, most of whom Italy sends back.",
+        "de": "Zehntausende Albaner bemächtigen sich Schiffen, um die Adria zu überqueren; im August landet der Frachter Vlora rund 20 000 Menschen in Bari an, die Italien größtenteils zurückschickt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1985-alia-and-fall-of-the-regime"}, {"id": "albania-great-powers"}],
+      "places": ["durres", "brindisi", "bari"],
+      "status": "draft"
+    },
+    {
+      "id": "1991-albanian-parliamentary-election",
+      "title": {
+        "fr": "Premières élections pluralistes",
+        "en": "First multi-party elections",
+        "de": "Erste Mehrparteienwahlen",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "1991-03-31"},
+      "summary": {
+        "fr": "Le Parti du travail l'emporte grâce aux campagnes, tandis que les villes votent pour l'opposition ; à Shkodra, la police tue des manifestants qui contestent le résultat.",
+        "en": "The Party of Labour wins thanks to the countryside, while the towns vote for the opposition; in Shkodër, police kill demonstrators contesting the result.",
+        "de": "Die Partei der Arbeit siegt dank der Landbevölkerung, während die Städte für die Opposition stimmen; in Shkodra tötet die Polizei Demonstranten, die das Ergebnis anfechten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1985-alia-and-fall-of-the-regime"}],
+      "places": ["shkoder", "tirana"],
+      "organizations": ["party-of-labour-of-albania", "democratic-party-of-albania"],
+      "sources": [{"ref": "wp-en-fall-of-communism-in-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1991-albanian-general-strike",
+      "title": {
+        "fr": "Grève générale de 1991",
+        "en": "1991 general strike",
+        "de": "Generalstreik von 1991",
+        "draft": ["en", "de"]
+      },
+      "type": "strike",
+      "start": {"date": "1991-05"},
+      "end": {"date": "1991-06"},
+      "summary": {
+        "fr": "Lancée par les syndicats indépendants, une grève générale paralyse le pays et fait tomber le gouvernement communiste issu des élections ; un gouvernement de « stabilité » avec l'opposition lui succède.",
+        "en": "Launched by the independent unions, a general strike paralyses the country and brings down the communist government that emerged from the elections; a 'stability' government including the opposition replaces it.",
+        "de": "Von den unabhängigen Gewerkschaften ausgerufen, legt ein Generalstreik das Land lahm und stürzt die aus den Wahlen hervorgegangene kommunistische Regierung; ihr folgt eine „Stabilitätsregierung“ mit der Opposition.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1985-alia-and-fall-of-the-regime"}, {"id": "albania-labour-and-left"}],
+      "persons": ["fatos-nano"],
+      "sources": [{"ref": "wp-en-fall-of-communism-in-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1991-party-of-labour-becomes-socialist-party",
+      "title": {
+        "fr": "Le Parti du travail devient Parti socialiste",
+        "en": "Party of Labour becomes the Socialist Party",
+        "de": "Die Partei der Arbeit wird zur Sozialistischen Partei",
+        "draft": ["en", "de"]
+      },
+      "type": "founding",
+      "start": {"date": "1991-06-13"},
+      "summary": {
+        "fr": "Le parti de Hoxha se dissout et se refonde en Parti socialiste d'orientation sociale-démocrate, dirigé par Fatos Nano.",
+        "en": "Hoxha's party dissolves itself and is refounded as a social-democratic Socialist Party, led by Fatos Nano.",
+        "de": "Hoxhas Partei löst sich auf und gründet sich als sozialdemokratisch ausgerichtete Sozialistische Partei unter Fatos Nano neu.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1985-alia-and-fall-of-the-regime"}, {"id": "albania-labour-and-left"}],
+      "persons": ["fatos-nano"],
+      "organizations": ["party-of-labour-of-albania", "socialist-party-of-albania"],
+      "sources": [{"ref": "wp-en-party-of-labour-of-albania"}],
+      "status": "draft"
+    },
+    {
+      "id": "1992-democratic-party-victory",
+      "title": {
+        "fr": "Victoire du Parti démocrate",
+        "en": "Democratic Party victory",
+        "de": "Sieg der Demokratischen Partei",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "1992-03-22"},
+      "summary": {
+        "fr": "Dans un pays en ruine, le Parti démocrate écrase les anciens communistes ; Sali Berisha devient président et engage une thérapie de choc libérale.",
+        "en": "In a country in ruins, the Democratic Party crushes the former communists; Sali Berisha becomes president and launches liberal shock therapy.",
+        "de": "In einem zerrütteten Land besiegt die Demokratische Partei die früheren Kommunisten deutlich; Sali Berisha wird Präsident und leitet eine liberale Schocktherapie ein.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1992-berisha-and-the-1997-rebellion"}],
+      "persons": ["sali-berisha"],
+      "organizations": ["democratic-party-of-albania"],
+      "sources": [
+        {"ref": "wp-en-fall-of-communism-in-albania"},
+        {"ref": "wp-en-peoples-socialist-republic-of-albania"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "1992-albanian-shock-therapy",
+      "title": {
+        "fr": "Thérapie de choc et privatisations",
+        "en": "Shock therapy and privatisation",
+        "de": "Schocktherapie und Privatisierung",
+        "draft": ["en", "de"]
+      },
+      "type": "period",
+      "start": {"date": "1992"},
+      "end": {"date": "1996"},
+      "summary": {
+        "fr": "Libéralisation des prix, fermeture de la plupart des entreprises d'État et partage des terres des coopératives : le chômage de masse et l'émigration deviennent la norme, pendant que fleurissent pyramides financières et trafics.",
+        "en": "Price liberalisation, closure of most state enterprises and division of cooperative land: mass unemployment and emigration become the norm, while financial pyramids and trafficking flourish.",
+        "de": "Preisfreigabe, Schließung der meisten Staatsbetriebe und Aufteilung des Genossenschaftslands: Massenarbeitslosigkeit und Auswanderung werden zur Regel, während Pyramidensysteme und Schmuggel blühen.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1992-berisha-and-the-1997-rebellion"}, {"id": "albania-labour-and-left"}],
+      "persons": ["sali-berisha"],
+      "organizations": ["democratic-party-of-albania"],
+      "status": "draft"
+    },
+    {
+      "id": "1997-albanian-rebellion",
+      "title": {
+        "fr": "Insurrection de 1997",
+        "en": "1997 insurrection",
+        "de": "Aufstand von 1997",
+        "draft": ["en", "de"]
+      },
+      "type": "insurrection",
+      "start": {"date": "1997-01-16"},
+      "end": {"date": "1997-07-24"},
+      "summary": {
+        "fr": "L'effondrement de pyramides financières, dont les dettes atteignent près de la moitié du PIB, ruine des centaines de milliers de familles ; partie de Vlora, la révolte chasse l'État du sud, pille environ 656 000 armes et fait quelque 2 000 morts.",
+        "en": "The collapse of financial pyramid schemes, with liabilities of almost half of GDP, ruins hundreds of thousands of families; starting in Vlorë, the revolt drives the state out of the south, loots some 656,000 weapons and leaves about 2,000 dead.",
+        "de": "Der Zusammenbruch von Pyramidensystemen, deren Verbindlichkeiten fast die Hälfte des BIP erreichen, ruiniert Hunderttausende Familien; von Vlora ausgehend vertreibt die Revolte den Staat aus dem Süden, erbeutet rund 656 000 Waffen und fordert etwa 2000 Tote.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1992-berisha-and-the-1997-rebellion"}, {"id": "albania-labour-and-left"}],
+      "persons": ["sali-berisha"],
+      "places": ["vlore"],
+      "sources": [{"ref": "wp-en-1997-albanian-civil-unrest"}],
+      "status": "draft"
+    },
+    {
+      "id": "1997-vlora-salvation-committee",
+      "title": {
+        "fr": "Comité de salut public de Vlora",
+        "en": "Vlorë Committee of Public Salvation",
+        "de": "Komitee der öffentlichen Rettung in Vlora",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "1997-03-04"},
+      "summary": {
+        "fr": "Les insurgés forment à Vlora un comité qui fait office de gouvernement parallèle ; les comités du sud se fédèrent en un comité national qui exige le départ de Berisha.",
+        "en": "The insurgents form a committee in Vlorë that acts as a parallel government; the southern committees federate into a national committee demanding Berisha's departure.",
+        "de": "Die Aufständischen bilden in Vlora ein Komitee, das als Parallelregierung wirkt; die Komitees des Südens schließen sich zu einem nationalen Komitee zusammen, das Berishas Abgang fordert.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1997-albanian-rebellion"}],
+      "places": ["vlore"],
+      "sources": [{"ref": "wp-en-1997-albanian-civil-unrest"}],
+      "status": "draft"
+    },
+    {
+      "id": "1997-operation-alba",
+      "title": {
+        "fr": "Opération Alba",
+        "en": "Operation Alba",
+        "de": "Operation Alba",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "1997-04-15"},
+      "end": {"date": "1997-08-11"},
+      "summary": {
+        "fr": "Sous mandat de l'ONU, une force multinationale d'environ 7 000 soldats sous commandement italien se déploie pour rétablir l'ordre et encadrer les élections.",
+        "en": "Under a UN mandate, a multinational force of about 7,000 troops under Italian command deploys to restore order and oversee the elections.",
+        "de": "Mit UN-Mandat wird eine multinationale Truppe von etwa 7000 Soldaten unter italienischem Kommando entsandt, um die Ordnung wiederherzustellen und die Wahlen abzusichern.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "albania-great-powers"}],
+      "organizations": ["united-nations"],
+      "sources": [{"ref": "wp-en-1997-albanian-civil-unrest"}],
+      "status": "draft"
+    },
+    {
+      "id": "1997-albanian-parliamentary-election",
+      "title": {
+        "fr": "Élections de juin 1997",
+        "en": "June 1997 election",
+        "de": "Wahl vom Juni 1997",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "1997-06-29"},
+      "summary": {
+        "fr": "Le Parti socialiste remporte 100 sièges sur 151 ; Berisha démissionne le 24 juillet et un référendum rejette le retour de la monarchie.",
+        "en": "The Socialist Party wins 100 of 151 seats; Berisha resigns on 24 July and a referendum rejects restoring the monarchy.",
+        "de": "Die Sozialistische Partei gewinnt 100 von 151 Sitzen; Berisha tritt am 24. Juli zurück, und ein Referendum lehnt die Wiederherstellung der Monarchie ab.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1997-albanian-rebellion"}],
+      "persons": ["sali-berisha", "fatos-nano"],
+      "organizations": ["socialist-party-of-albania"],
+      "sources": [{"ref": "wp-en-1997-albanian-civil-unrest"}],
+      "status": "draft"
+    },
+    {
+      "id": "1999-kosovo-refugees-in-albania",
+      "title": {
+        "fr": "Les réfugiés du Kosovo en Albanie",
+        "en": "Kosovo refugees in Albania",
+        "de": "Kosovo-Flüchtlinge in Albanien",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "start": {"date": "1999-03"},
+      "end": {"date": "1999-06"},
+      "summary": {
+        "fr": "Pendant la guerre du Kosovo, des centaines de milliers d'Albanais chassés par les forces serbes trouvent refuge en Albanie, souvent chez l'habitant.",
+        "en": "During the Kosovo war, hundreds of thousands of Albanians driven out by Serbian forces take refuge in Albania, often in private homes.",
+        "de": "Während des Kosovokriegs finden Hunderttausende von serbischen Kräften vertriebene Albaner in Albanien Zuflucht, oft bei Privatleuten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [
+        {"id": "1997-alternation-and-nato"},
+        {"id": "albania-national-question"},
+        {"id": "1998-kosovo-war"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2009-albania-joins-nato",
+      "title": {
+        "fr": "Entrée de l'Albanie dans l'OTAN",
+        "en": "Albania joins NATO",
+        "de": "Albanien tritt der NATO bei",
+        "draft": ["en", "de"]
+      },
+      "type": "treaty",
+      "start": {"date": "2009-04-01"},
+      "summary": {
+        "fr": "L'Albanie adhère à l'OTAN le même jour que la Croatie et dépose sa demande d'adhésion à l'Union européenne quelques semaines plus tard.",
+        "en": "Albania joins NATO on the same day as Croatia and applies for European Union membership a few weeks later.",
+        "de": "Albanien tritt am selben Tag wie Kroatien der NATO bei und beantragt wenige Wochen später die Mitgliedschaft in der Europäischen Union.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1997-alternation-and-nato"}, {"id": "albania-great-powers"}, {"id": "world-states"}],
+      "organizations": ["nato"],
+      "status": "draft"
+    },
+    {
+      "id": "2011-january-21-protests",
+      "title": {
+        "fr": "Manifestation du 21 janvier 2011",
+        "en": "21 January 2011 protest",
+        "de": "Demonstration vom 21. Januar 2011",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2011-01-21"},
+      "summary": {
+        "fr": "Lors d'une manifestation de l'opposition contre la corruption du gouvernement Berisha, la Garde républicaine tire sur la foule devant le siège du gouvernement et tue quatre manifestants.",
+        "en": "During an opposition demonstration against the corruption of the Berisha government, the Republican Guard fires on the crowd outside the government building and kills four protesters.",
+        "de": "Bei einer Oppositionsdemonstration gegen die Korruption der Regierung Berisha schießt die Republikanische Garde vor dem Regierungssitz in die Menge und tötet vier Demonstranten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1997-alternation-and-nato"}, {"id": "albania-labour-and-left"}],
+      "persons": ["sali-berisha", "edi-rama"],
+      "places": ["tirana"],
+      "status": "draft"
+    },
+    {
+      "id": "2013-rama-wins-election",
+      "title": {
+        "fr": "Victoire d'Edi Rama",
+        "en": "Edi Rama wins the election",
+        "de": "Wahlsieg Edi Ramas",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2013-06-23"},
+      "summary": {
+        "fr": "La coalition du Parti socialiste d'Edi Rama, ancien maire de Tirana, bat largement Berisha ; Rama sera reconduit en 2017, 2021 et 2025.",
+        "en": "The coalition of Edi Rama's Socialist Party, the former mayor of Tirana, decisively defeats Berisha; Rama will be re-elected in 2017, 2021 and 2025.",
+        "de": "Die Koalition der Sozialistischen Partei Edi Ramas, des früheren Bürgermeisters von Tirana, schlägt Berisha deutlich; Rama wird 2017, 2021 und 2025 wiedergewählt.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "1997-alternation-and-nato"}],
+      "persons": ["edi-rama", "sali-berisha"],
+      "organizations": ["socialist-party-of-albania"],
+      "status": "draft"
+    },
+    {
+      "id": "2013-protests-against-chemical-weapons",
+      "title": {
+        "fr": "Mobilisation contre les armes chimiques syriennes",
+        "en": "Protests against Syrian chemical weapons",
+        "de": "Proteste gegen syrische Chemiewaffen",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2013-11"},
+      "summary": {
+        "fr": "Des milliers d'étudiants assiègent le siège du gouvernement contre le projet de détruire en Albanie les armes chimiques syriennes à la demande de Washington ; Rama renonce.",
+        "en": "Thousands of students besiege the government building against the plan, requested by Washington, to destroy Syrian chemical weapons in Albania; Rama backs down.",
+        "de": "Tausende Studenten belagern den Regierungssitz gegen den von Washington gewünschten Plan, syrische Chemiewaffen in Albanien zu vernichten; Rama gibt nach.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2013-rama-era"}, {"id": "albania-labour-and-left"}, {"id": "albania-great-powers"}],
+      "persons": ["edi-rama"],
+      "places": ["tirana"],
+      "status": "draft"
+    },
+    {
+      "id": "2018-albanian-student-protests",
+      "title": {
+        "fr": "Mouvement étudiant de décembre 2018",
+        "en": "December 2018 student movement",
+        "de": "Studentenbewegung vom Dezember 2018",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2018-12-04"},
+      "end": {"date": "2019-01"},
+      "summary": {
+        "fr": "Contre la hausse des frais universitaires et la marchandisation de l'enseignement, les étudiants boycottent les cours et manifestent par dizaines de milliers ; Rama remanie son gouvernement sans céder sur l'essentiel.",
+        "en": "Against rising university fees and the commodification of education, students boycott classes and demonstrate in their tens of thousands; Rama reshuffles his government without yielding on the essentials.",
+        "de": "Gegen steigende Studiengebühren und die Kommerzialisierung der Bildung boykottieren Studenten die Vorlesungen und demonstrieren zu Zehntausenden; Rama bildet seine Regierung um, ohne im Kern nachzugeben.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2013-rama-era"}, {"id": "albania-labour-and-left"}],
+      "persons": ["edi-rama"],
+      "places": ["tirana"],
+      "sources": [{"ref": "rosalux-albanian-student-protests-2018"}],
+      "status": "draft"
+    },
+    {
+      "id": "2019-durres-earthquake",
+      "title": {
+        "fr": "Séisme de Durrës",
+        "en": "Durrës earthquake",
+        "de": "Erdbeben von Durrës",
+        "draft": ["en", "de"]
+      },
+      "type": "disaster",
+      "start": {"date": "2019-11-26"},
+      "summary": {
+        "fr": "Un séisme frappe la région de Durrës et de Tirana, fait 51 morts et révèle l'ampleur des constructions illégales ou bâclées.",
+        "en": "An earthquake strikes the Durrës and Tirana region, kills 51 people and reveals the extent of illegal or shoddy construction.",
+        "de": "Ein Erdbeben trifft die Region Durrës und Tirana, tötet 51 Menschen und offenbart das Ausmaß illegaler oder schlampiger Bauten.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2013-rama-era"}, {"id": "world-disasters"}],
+      "places": ["durres"],
+      "status": "draft"
+    },
+    {
+      "id": "2022-albanian-cost-of-living-protests",
+      "title": {
+        "fr": "Manifestations contre la vie chère",
+        "en": "Cost-of-living protests",
+        "de": "Proteste gegen die Teuerung",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2022-03-12"},
+      "summary": {
+        "fr": "Après une hausse de plus de 40 % du prix des carburants en une semaine, des manifestations spontanées contre la vie chère et la corruption se répètent à Tirana pendant des mois.",
+        "en": "After fuel prices rise by more than 40% in a week, spontaneous demonstrations against the cost of living and corruption recur in Tirana for months.",
+        "de": "Nachdem die Treibstoffpreise binnen einer Woche um über 40 % gestiegen sind, wiederholen sich in Tirana monatelang spontane Demonstrationen gegen Teuerung und Korruption.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2013-rama-era"}, {"id": "albania-labour-and-left"}],
+      "places": ["tirana"],
+      "sources": [{"ref": "wp-en-2022-albanian-protests"}],
+      "status": "draft"
+    },
+    {
+      "id": "2023-italy-albania-migration-protocol",
+      "title": {
+        "fr": "Protocole migratoire Italie-Albanie",
+        "en": "Italy–Albania migration protocol",
+        "de": "Migrationsabkommen Italien–Albanien",
+        "draft": ["en", "de"]
+      },
+      "type": "treaty",
+      "start": {"date": "2023-11-06"},
+      "summary": {
+        "fr": "Rama accepte que l'Italie de Meloni construise et gère en Albanie des centres où sont détenus des migrants interceptés en mer ; ouverts en 2024, ils sont bloqués à plusieurs reprises par la justice italienne.",
+        "en": "Rama agrees to let Meloni's Italy build and run centres in Albania where migrants intercepted at sea are detained; opened in 2024, they are repeatedly blocked by the Italian courts.",
+        "de": "Rama gestattet Melonis Italien, in Albanien Zentren zu bauen und zu betreiben, in denen auf See aufgegriffene Migranten festgehalten werden; 2024 eröffnet, werden sie wiederholt von italienischen Gerichten blockiert.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2013-rama-era"}, {"id": "albania-great-powers"}],
+      "persons": ["edi-rama"],
+      "status": "draft"
+    },
+    {
+      "id": "2025-albanian-parliamentary-election",
+      "title": {
+        "fr": "Quatrième victoire de Rama",
+        "en": "Rama's fourth victory",
+        "de": "Ramas vierter Wahlsieg",
+        "draft": ["en", "de"]
+      },
+      "type": "election",
+      "start": {"date": "2025-05-11"},
+      "summary": {
+        "fr": "Le Parti socialiste obtient 52 % des voix et 82 sièges sur 140, sur la promesse d'une entrée dans l'UE d'ici 2030 ; le parquet spécial enquête sur des achats de voix.",
+        "en": "The Socialist Party wins 52% of the vote and 82 of 140 seats, on the promise of EU entry by 2030; the special prosecutor investigates vote-buying.",
+        "de": "Die Sozialistische Partei erhält 52 % der Stimmen und 82 von 140 Sitzen mit dem Versprechen eines EU-Beitritts bis 2030; die Sonderstaatsanwaltschaft ermittelt wegen Stimmenkaufs.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2013-rama-era"}],
+      "persons": ["edi-rama", "sali-berisha"],
+      "organizations": ["socialist-party-of-albania", "democratic-party-of-albania"],
+      "sources": [{"ref": "aljazeera-2025-05-13-albania-election"}],
+      "status": "draft"
+    },
+    {
+      "id": "2025-balluku-affair-and-opposition-protests",
+      "title": {
+        "fr": "Affaire Balluku et manifestations contre le gouvernement",
+        "en": "Balluku affair and anti-government protests",
+        "de": "Balluku-Affäre und Proteste gegen die Regierung",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2025-12-08"},
+      "end": {"date": "2026-02"},
+      "summary": {
+        "fr": "L'inculpation pour corruption de la vice-Première ministre Belinda Balluku déclenche des manifestations répétées : sit-in permanent devant le siège du gouvernement et rassemblements de la droite de Berisha, parfois violents.",
+        "en": "The corruption indictment of Deputy Prime Minister Belinda Balluku triggers repeated protests: a permanent sit-in outside the government building and rallies by Berisha's right, sometimes violent.",
+        "de": "Die Korruptionsanklage gegen die stellvertretende Ministerpräsidentin Belinda Balluku löst wiederholte Proteste aus: ein dauerhaftes Sit-in vor dem Regierungssitz und teils gewaltsame Kundgebungen der Rechten um Berisha.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2013-rama-era"}],
+      "persons": ["belinda-balluku", "sali-berisha", "edi-rama"],
+      "places": ["tirana"],
+      "organizations": ["democratic-party-of-albania"],
+      "sources": [{"ref": "balcanicaucaso-2026-02-albania-protests"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-flamingo-revolution",
+      "title": {
+        "fr": "Révolution des flamants",
+        "en": "Flamingo Revolution",
+        "de": "Flamingo-Revolution",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Mouvement Flamingo"],
+      "type": "period",
+      "start": {"date": "2026-05-23"},
+      "ongoing": true,
+      "summary": {
+        "fr": "Partie de Zvërnec contre un complexe de luxe lié au fonds de Jared Kushner dans une zone protégée, la mobilisation devient un mouvement national sans chefs contre la corruption, le bradage des biens publics et l'émigration forcée de la jeunesse, qui exige la démission de Rama.",
+        "en": "Starting in Zvërnec against a luxury complex linked to Jared Kushner's fund in a protected area, the mobilisation becomes a leaderless national movement against corruption, the selling-off of public assets and the forced emigration of young people, demanding Rama's resignation.",
+        "de": "Von Zvërnec ausgehend, gegen einen mit dem Fonds von Jared Kushner verbundenen Luxuskomplex in einem Schutzgebiet, wird die Mobilisierung zu einer führerlosen landesweiten Bewegung gegen Korruption, Ausverkauf öffentlicher Güter und erzwungene Auswanderung der Jugend, die Ramas Rücktritt fordert.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2013-rama-era"}, {"id": "albania-labour-and-left"}],
+      "persons": ["edi-rama", "jared-kushner"],
+      "places": ["zvernec", "vlore", "tirana"],
+      "sources": [{"ref": "wp-en-flamingo-revolution"}, {"ref": "rosalux-understanding-flamingo-revolution"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-june-tirana-rally",
+      "title": {
+        "fr": "Premières grandes manifestations à Tirana",
+        "en": "First mass rallies in Tirana",
+        "de": "Erste Großkundgebungen in Tirana",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2026-06-10"},
+      "summary": {
+        "fr": "Aux cris de « L'Albanie n'est pas à vendre », des milliers de manifestants se rassemblent à Tirana contre le projet de Zvërnec, la plus grande mobilisation depuis le début du mouvement.",
+        "en": "Chanting 'Albania is not for sale', thousands of protesters rally in Tirana against the Zvërnec project, the biggest mobilisation since the movement began.",
+        "de": "Unter Rufen wie „Albanien ist nicht zu verkaufen“ versammeln sich Tausende Demonstranten in Tirana gegen das Zvërnec-Projekt, die größte Mobilisierung seit Beginn der Bewegung.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2026-flamingo-revolution"}],
+      "places": ["tirana"],
+      "sources": [{"ref": "aljazeera-2026-06-11-albania-largest-protest"}],
+      "status": "draft"
+    },
+    {
+      "id": "2026-october-student-uprising",
+      "title": {
+        "fr": "Soulèvement étudiant d'octobre 2026",
+        "en": "October 2026 student uprising",
+        "de": "Studentenaufstand im Oktober 2026",
+        "draft": ["en", "de"]
+      },
+      "type": "insurrection",
+      "start": {"date": "2026-10"},
+      "summary": {
+        "fr": "Lycéens et étudiants rejoignent massivement le mouvement contre la hausse des frais et l'état des écoles, boycottent les cours et affrontent la police devant le siège du gouvernement pendant des jours ; Rama refuse de démissionner et dénonce des « mains étrangères ».",
+        "en": "School and university students join the movement en masse against rising fees and the state of the schools, boycott classes and clash with police outside the government building for days; Rama refuses to resign and denounces 'foreign hands'.",
+        "de": "Schüler und Studenten schließen sich in Massen der Bewegung gegen steigende Gebühren und den Zustand der Schulen an, boykottieren den Unterricht und liefern sich tagelang Straßenschlachten mit der Polizei vor dem Regierungssitz; Rama lehnt einen Rücktritt ab und spricht von „ausländischen Händen“.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2026-flamingo-revolution"}],
+      "persons": ["edi-rama"],
+      "places": ["tirana"],
+      "sources": [
+        {"ref": "aljazeera-2026-10-20-albania-horizontal-revolt"},
+        {"ref": "aljazeera-2026-10-18-tirana-sixth-day"}
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "2026-independence-day-clashes",
+      "title": {
+        "fr": "Affrontements du jour de l'Indépendance",
+        "en": "Independence Day clashes",
+        "de": "Zusammenstöße am Unabhängigkeitstag",
+        "draft": ["en", "de"]
+      },
+      "type": "demonstration",
+      "start": {"date": "2026-11-28"},
+      "summary": {
+        "fr": "Le jour de la fête nationale, des milliers de manifestants réclament la démission de Rama à Tirana ; la police fait usage de balles en caoutchouc et les affrontements reprennent le lendemain.",
+        "en": "On the national holiday, thousands of protesters demand Rama's resignation in Tirana; police use rubber bullets and clashes resume the next day.",
+        "de": "Am Nationalfeiertag fordern Tausende Demonstranten in Tirana Ramas Rücktritt; die Polizei setzt Gummigeschosse ein, am nächsten Tag gehen die Zusammenstöße weiter.",
+        "draft": ["en", "de"]
+      },
+      "parents": [{"id": "2026-flamingo-revolution"}],
+      "persons": ["edi-rama"],
+      "places": ["tirana"],
+      "sources": [{"ref": "aljazeera-2026-11-28-albania-clashes"}],
+      "status": "draft"
+    }
+  ]
+}
