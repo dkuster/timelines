@@ -10,7 +10,7 @@ import { loadBase } from "../../core/data.js";
 import { link, crumbs } from "../../ui/html.js";
 
 /* =====================================================================
-   Viewer mobile de timeline-db — spécification : docs/specs/viewer-mobile.md
+   Viewer mobile de timelines — spécification : docs/specs/viewer-mobile.md
    Canvas 2D + DOM, sans dépendance. Données : window.TLDB (data/base.js),
    produites par « py -m tldb build ». Code commun : web/core/ et web/ui/.
    ===================================================================== */

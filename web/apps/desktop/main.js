@@ -9,7 +9,7 @@ import { imagesOf, mediaSrc, primaryPortrait } from "../../core/media.js";
 import { link, crumbs } from "../../ui/html.js";
 
 /* =====================================================================
-   Frise — visualiseur de timeline-db (v0)
+   Frise — visualiseur de timelines (v0)
    Canvas 2D, sans dépendance. Données : window.TLDB (data/base.js) et window.TLDB_NOTES (data/notes.js),
    produites par « py -m tldb build ». Code commun : web/core/ et web/ui/.
    ===================================================================== */

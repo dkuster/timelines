@@ -100,7 +100,7 @@ fr: {
   "group.node": "Évènements", "group.person": "Personnes", "group.org": "Organisations", "group.place": "Lieux", "group.work": "Œuvres",
 
   // bureau (desktop.html)
-  "d.title": "Frise — timeline-db",
+  "d.title": "Timelines - Frise",
   "d.brand": "Frise",
   "d.sideToggle": "Lignes et légende",
   "d.search": "Chercher un évènement, une personne, une organisation…",
@@ -345,7 +345,7 @@ en: {
   "kindl.work": "work", "kindl.source": "source",
   "group.node": "Events", "group.person": "People", "group.org": "Organisations", "group.place": "Places", "group.work": "Works",
 
-  "d.title": "Timeline — timeline-db",
+  "d.title": "Timelines",
   "d.brand": "Timeline",
   "d.sideToggle": "Lanes and legend",
   "d.search": "Search for an event, a person, an organisation…",
@@ -589,7 +589,7 @@ de: {
   "kindl.work": "Werk", "kindl.source": "Quelle",
   "group.node": "Ereignisse", "group.person": "Personen", "group.org": "Organisationen", "group.place": "Orte", "group.work": "Werke",
 
-  "d.title": "Zeitleiste — timeline-db",
+  "d.title": "Timelines - Zeitleiste",
   "d.brand": "Zeitleiste",
   "d.sideToggle": "Zeilen und Legende",
   "d.search": "Ereignis, Person, Organisation suchen…",
