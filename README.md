@@ -18,7 +18,7 @@ Vous pouvez participer à son développement, faire des remarques ou des suggest
 
 ## Arborescence
 
-```
+```text
 data/nodes/*.json        nœuds, un fichier par timeline racine
 data/<collection>.json   persons, places, organizations, works, ideas, sources, links, media
 veille/watch.json        curseur de la veille mensuelle (docs/veille.md)
@@ -40,7 +40,7 @@ dist/                    site construit (généré, non versionné)
 
 Python 3.9 ou plus récent et Node.js 18 ou plus récent, puis, à la racine du dépôt :
 
-```
+```bash
 py -m pip install -r requirements.txt
 npm install
 ```
@@ -49,7 +49,7 @@ npm install
 
 Depuis la racine du dépôt (`python -m tldb` hors Windows) :
 
-```
+```text
 py -m tldb validate                 vérifier toute la base (code 1 s'il y a des erreurs)
 py -m tldb validate --quiet         erreurs seulement
 py -m tldb watch                    veille : timelines à mettre à jour ce mois-ci
