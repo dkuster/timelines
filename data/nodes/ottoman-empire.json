@@ -172,7 +172,12 @@
         "de": "In Orašac versammelt, erheben sich serbische Notabeln gegen die Janitscharen von Belgrad; der Aufstand wird zum Befreiungskrieg, stützt sich auf Russland und hält Belgrad bis zu seiner Niederschlagung 1813.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "ottoman-empire-subject-peoples"}, {"id": "1789-selim-iii-to-mahmud-ii"}],
+      "parents": [
+        {"id": "ottoman-empire-subject-peoples"},
+        {"id": "1789-selim-iii-to-mahmud-ii"},
+        {"id": "1804-south-slavs-between-empires"},
+        {"id": "yugoslavia-national-question"}
+      ],
       "places": ["orasac"],
       "sources": [{"ref": "wp-en-orasac"}],
       "status": "draft"
@@ -320,7 +325,9 @@
       "parents": [
         {"id": "ottoman-empire-subject-peoples"},
         {"id": "1876-hamidian-autocracy"},
-        {"id": "world-states"}
+        {"id": "world-states"},
+        {"id": "1804-south-slavs-between-empires"},
+        {"id": "yugoslavia-great-powers-and-non-alignment"}
       ],
       "places": ["berlin"],
       "status": "draft"
@@ -806,7 +813,8 @@
       "parents": [
         {"id": "ottoman-empire-subject-peoples"},
         {"id": "middle-east-states-and-wars"},
-        {"id": "1908-young-turk-era"}
+        {"id": "1908-young-turk-era"},
+        {"id": "1804-south-slavs-between-empires"}
       ],
       "places": ["thessaloniki"],
       "status": "draft"

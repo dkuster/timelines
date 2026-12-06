@@ -239,29 +239,6 @@
       "status": "draft"
     },
     {
-      "id": "1948-tito-stalin-split",
-      "title": {
-        "fr": "Rupture Tito-Staline",
-        "en": "Tito–Stalin split",
-        "de": "Bruch zwischen Tito und Stalin",
-        "draft": ["en", "de"]
-      },
-      "type": "split",
-      "start": {"date": "1948-06-28"},
-      "summary": {
-        "fr": "Le Kominform exclut le parti yougoslave, qui refuse de se soumettre à Moscou : première rupture au sein du bloc stalinien.",
-        "en": "The Cominform expels the Yugoslav party, which refuses to submit to Moscow: the first break within the Stalinist bloc.",
-        "de": "Das Kominform schließt die jugoslawische Partei aus, die sich Moskau nicht unterwerfen will: der erste Bruch im stalinistischen Block.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "1945-peoples-democracies"}],
-      "persons": ["tito", "stalin"],
-      "places": ["bucharest", "belgrade"],
-      "organizations": ["cominform"],
-      "sources": [{"ref": "wp-en-tito-stalin-split"}],
-      "status": "draft"
-    },
-    {
       "id": "1956-crisis-of-stalinism",
       "title": {
         "fr": "Déstalinisation et crises du bloc",

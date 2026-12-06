@@ -6422,7 +6422,11 @@
         "de": "NATO-Bomben treffen die chinesische Botschaft und töten drei Journalisten; in China brechen heftige antiamerikanische Demonstrationen aus.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1989-capitalist-restoration"}, {"id": "china-imperialism-and-world-power"}],
+      "parents": [
+        {"id": "1989-capitalist-restoration"},
+        {"id": "china-imperialism-and-world-power"},
+        {"id": "1999-nato-bombing-of-yugoslavia"}
+      ],
       "places": ["belgrade"],
       "sources": [{"ref": "wp-en-history-of-china-1989-2002"}],
       "status": "draft"

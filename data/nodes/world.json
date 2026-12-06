@@ -1554,46 +1554,6 @@
       "status": "draft"
     },
     {
-      "id": "1991-yugoslav-wars",
-      "title": {
-        "fr": "Guerres de Yougoslavie",
-        "en": "Yugoslav Wars",
-        "de": "Jugoslawienkriege",
-        "draft": ["en", "de"]
-      },
-      "type": "war",
-      "start": {"date": "1991"},
-      "end": {"date": "2001"},
-      "summary": {
-        "fr": "L'éclatement de la Yougoslavie entraîne des guerres en Slovénie, Croatie, Bosnie-Herzégovine et au Kosovo, marquées par le nettoyage ethnique.",
-        "en": "The break-up of Yugoslavia leads to wars in Slovenia, Croatia, Bosnia and Herzegovina and Kosovo, marked by ethnic cleansing.",
-        "de": "Der Zerfall Jugoslawiens führt zu Kriegen in Slowenien, Kroatien, Bosnien-Herzegowina und im Kosovo, geprägt von ethnischen Säuberungen.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "world-wars"}],
-      "status": "draft"
-    },
-    {
-      "id": "1995-srebrenica-genocide",
-      "title": {
-        "fr": "Génocide de Srebrenica",
-        "en": "Srebrenica genocide",
-        "de": "Völkermord von Srebrenica",
-        "draft": ["en", "de"]
-      },
-      "type": "genocide",
-      "start": {"date": "1995-07-11"},
-      "summary": {
-        "fr": "Les forces serbes de Bosnie s'emparent de l'enclave protégée par l'ONU et tuent plus de 8 000 hommes et garçons bosniaques.",
-        "en": "Bosnian Serb forces seize the UN-protected enclave and kill more than 8,000 Bosniak men and boys.",
-        "de": "Bosnisch-serbische Truppen nehmen die von der UNO geschützte Enklave ein und töten mehr als 8000 bosniakische Männer und Jungen.",
-        "draft": ["en", "de"]
-      },
-      "parents": [{"id": "1991-yugoslav-wars"}],
-      "places": ["srebrenica"],
-      "status": "draft"
-    },
-    {
       "id": "1994-rwandan-genocide",
       "title": {
         "fr": "Génocide des Tutsi au Rwanda",
@@ -1942,7 +1902,8 @@
       "parents": [
         {"id": "world-states"},
         {"id": "1914-world-war-and-collapse-of-the-empire"},
-        {"id": "1918-aster-revolution-and-soviet-republic"}
+        {"id": "1918-aster-revolution-and-soviet-republic"},
+        {"id": "1804-south-slavs-between-empires"}
       ],
       "status": "draft"
     },

@@ -9660,6 +9660,192 @@
       "aliases": ["Bozkurtlar", "Ülkücüler"],
       "type": "other",
       "status": "draft"
+    },
+    {
+      "id": "serbian-social-democratic-party",
+      "name": {
+        "fr": "Parti social-démocrate serbe",
+        "en": "Serbian Social Democratic Party",
+        "de": "Serbische Sozialdemokratische Partei",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["SSDP"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "kpj",
+      "name": {
+        "fr": "Parti communiste de Yougoslavie",
+        "en": "Communist Party of Yugoslavia",
+        "de": "Kommunistische Partei Jugoslawiens",
+        "draft": ["en", "de"]
+      },
+      "aliases": [
+        "KPJ",
+        "Ligue des communistes de Yougoslavie",
+        "SKJ",
+        "Parti ouvrier socialiste de Yougoslavie (communistes)"
+      ],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "croatian-peasant-party",
+      "name": {
+        "fr": "Parti paysan croate",
+        "en": "Croatian Peasant Party",
+        "de": "Kroatische Bauernpartei",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["HSS"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "ustase",
+      "name": {"fr": "Oustachis", "en": "Ustaše", "de": "Ustascha", "draft": ["en", "de"]},
+      "aliases": ["Ustaša"],
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "chetniks",
+      "name": {"fr": "Tchetniks", "en": "Chetniks", "de": "Tschetniks", "draft": ["en", "de"]},
+      "aliases": ["Armée yougoslave dans la patrie"],
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "yugoslav-partisans",
+      "name": {
+        "fr": "Partisans yougoslaves",
+        "en": "Yugoslav Partisans",
+        "de": "Jugoslawische Partisanen",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["Armée populaire de libération de la Yougoslavie", "NOVJ"],
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "avnoj",
+      "name": {
+        "fr": "Conseil antifasciste de libération nationale de la Yougoslavie",
+        "en": "Anti-Fascist Council for the National Liberation of Yugoslavia",
+        "de": "Antifaschistischer Rat der Volksbefreiung Jugoslawiens",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["AVNOJ"],
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "jna",
+      "name": {
+        "fr": "Armée populaire yougoslave",
+        "en": "Yugoslav People's Army",
+        "de": "Jugoslawische Volksarmee",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["JNA"],
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "non-aligned-movement",
+      "name": {
+        "fr": "Mouvement des non-alignés",
+        "en": "Non-Aligned Movement",
+        "de": "Bewegung der Blockfreien Staaten",
+        "draft": ["en", "de"]
+      },
+      "type": "international",
+      "status": "draft"
+    },
+    {
+      "id": "socialist-party-of-serbia",
+      "name": {
+        "fr": "Parti socialiste de Serbie",
+        "en": "Socialist Party of Serbia",
+        "de": "Sozialistische Partei Serbiens",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["SPS"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "hdz",
+      "name": {
+        "fr": "Union démocratique croate",
+        "en": "Croatian Democratic Union",
+        "de": "Kroatische Demokratische Gemeinschaft",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["HDZ"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "kla",
+      "name": {
+        "fr": "Armée de libération du Kosovo",
+        "en": "Kosovo Liberation Army",
+        "de": "Befreiungsarmee des Kosovo",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["UÇK"],
+      "type": "army",
+      "status": "draft"
+    },
+    {
+      "id": "icty",
+      "name": {
+        "fr": "Tribunal pénal international pour l'ex-Yougoslavie",
+        "en": "International Criminal Tribunal for the former Yugoslavia",
+        "de": "Internationaler Strafgerichtshof für das ehemalige Jugoslawien",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["TPIY", "ICTY"],
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "otpor",
+      "name": {"fr": "Otpor", "en": "Otpor", "de": "Otpor", "draft": ["en", "de"]},
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "dos",
+      "name": {
+        "fr": "Opposition démocratique de Serbie",
+        "en": "Democratic Opposition of Serbia",
+        "de": "Demokratische Opposition Serbiens",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["DOS"],
+      "type": "party",
+      "status": "draft"
+    },
+    {
+      "id": "sanu",
+      "name": {
+        "fr": "Académie serbe des sciences et des arts",
+        "en": "Serbian Academy of Sciences and Arts",
+        "de": "Serbische Akademie der Wissenschaften und Künste",
+        "draft": ["en", "de"]
+      },
+      "aliases": ["SANU"],
+      "type": "other",
+      "status": "draft"
+    },
+    {
+      "id": "praxis-school",
+      "name": {"fr": "École Praxis", "en": "Praxis School", "de": "Praxis-Gruppe", "draft": ["en", "de"]},
+      "type": "other",
+      "status": "draft"
     }
   ]
 }

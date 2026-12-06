@@ -5360,6 +5360,66 @@
         "de": "Josip Broz Tito",
         "draft": ["en", "de"]
       },
+      "full_name": {"orig": "hr", "hr": "Josip Broz", "fr": "Josip Broz", "en": "Josip Broz", "de": "Josip Broz"},
+      "aliases": ["Tito", "Maréchal Tito", "Walter"],
+      "occupation": {
+        "fr": "révolutionnaire communiste, chef des partisans, président de la Yougoslavie (1953-1980)",
+        "en": "communist revolutionary, Partisan leader, President of Yugoslavia (1953–1980)",
+        "de": "kommunistischer Revolutionär, Partisanenführer, Präsident Jugoslawiens (1953–1980)",
+        "draft": ["en", "de"]
+      },
+      "born": {"date": "1892-05-07"},
+      "died": {"date": "1980-05-04"},
+      "birth_place": "kumrovec",
+      "death_place": "ljubljana",
+      "summary": {
+        "fr": "Ouvrier métallurgiste devenu dirigeant communiste, chef des partisans yougoslaves pendant la Seconde Guerre mondiale puis chef de l'État jusqu'à sa mort ; il rompt avec Staline en 1948 et incarne l'autogestion et le non-alignement.",
+        "en": "A metalworker turned communist leader, head of the Yugoslav Partisans during the Second World War and then head of state until his death; he broke with Stalin in 1948 and embodied self-management and non-alignment.",
+        "de": "Metallarbeiter und kommunistischer Führer, Kopf der jugoslawischen Partisanen im Zweiten Weltkrieg und danach bis zu seinem Tod Staatschef; er brach 1948 mit Stalin und verkörperte Selbstverwaltung und Blockfreiheit.",
+        "draft": ["en", "de"]
+      },
+      "bio": {
+        "fr": "Né en 1892 à Kumrovec, en Croatie austro-hongroise, d'un père croate et d'une mère slovène, il apprend le métier de serrurier et travaille comme métallurgiste syndiqué. Mobilisé dans l'armée austro-hongroise, il est blessé et fait prisonnier par les Russes en 1915 ; évadé en 1917, il entre dans une Garde rouge internationale à Omsk, puis rentre au pays à l'automne 1920 et adhère au Parti communiste de Yougoslavie. Condamné en 1928 à cinq ans de prison au « procès des bombes », il devient après sa libération en 1934 un permanent du Komintern à Moscou, puis prend en 1937 la tête du parti décimé par les purges staliniennes, nomination confirmée en 1939. Commandant des partisans de 1941 à 1945 et maréchal en 1943, il dirige la guerre de libération et la prise du pouvoir. Chef du gouvernement dès 1945 et président de 1953 à sa mort, il rompt avec Staline en 1948, lance l'autogestion et fonde le mouvement des non-alignés, tout en conservant le monopole du parti et en réprimant les oppositions. Il meurt à Ljubljana le 4 mai 1980.",
+        "en": "Born in 1892 in Kumrovec, in Austro-Hungarian Croatia, to a Croat father and a Slovene mother, he trained as a locksmith and worked as a unionised metalworker. Conscripted into the Austro-Hungarian army, he was wounded and taken prisoner by the Russians in 1915; escaping in 1917, he joined an International Red Guard in Omsk, then returned home in autumn 1920 and joined the Communist Party of Yugoslavia. Sentenced in 1928 to five years in prison at the 'Bombers' trial', after his release in 1934 he became a full-time Comintern official in Moscow, then in 1937 took over the leadership of a party decimated by the Stalinist purges, an appointment confirmed in 1939. Commander of the Partisans from 1941 to 1945 and marshal from 1943, he led the war of liberation and the seizure of power. Head of government from 1945 and president from 1953 until his death, he broke with Stalin in 1948, launched self-management and founded the Non-Aligned Movement, while keeping the party's monopoly and repressing opposition. He died in Ljubljana on 4 May 1980.",
+        "de": "1892 in Kumrovec im österreichisch-ungarischen Kroatien als Sohn eines kroatischen Vaters und einer slowenischen Mutter geboren, erlernte er den Schlosserberuf und arbeitete als gewerkschaftlich organisierter Metallarbeiter. In die österreichisch-ungarische Armee eingezogen, wurde er 1915 verwundet und geriet in russische Gefangenschaft; 1917 entkommen, schloss er sich in Omsk einer Internationalen Roten Garde an, kehrte im Herbst 1920 heim und trat der Kommunistischen Partei Jugoslawiens bei. 1928 im „Bombenprozess“ zu fünf Jahren Haft verurteilt, wurde er nach seiner Freilassung 1934 hauptamtlicher Komintern-Funktionär in Moskau und übernahm 1937 die Führung der durch die stalinistischen Säuberungen dezimierten Partei, 1939 bestätigt. Als Kommandant der Partisanen 1941–1945 und Marschall ab 1943 führte er den Befreiungskrieg und die Machtübernahme. Ab 1945 Regierungschef und von 1953 bis zu seinem Tod Präsident, brach er 1948 mit Stalin, führte die Selbstverwaltung ein und gründete die Bewegung der Blockfreien, behielt aber das Parteimonopol bei und unterdrückte die Opposition. Er starb am 4. Mai 1980 in Ljubljana.",
+        "draft": ["en", "de"]
+      },
+      "memberships": [
+        {
+          "org": "kpj",
+          "from": {"date": "1920"},
+          "to": {"date": "1980-05-04"},
+          "role": {
+            "fr": "militant, secrétaire général (1937), puis président de la Ligue des communistes",
+            "en": "member, General Secretary (1937), then President of the League of Communists",
+            "de": "Mitglied, Generalsekretär (1937), dann Vorsitzender des Bundes der Kommunisten",
+            "draft": ["en", "de"]
+          }
+        },
+        {
+          "org": "comintern",
+          "from": {"date": "1935-02"},
+          "role": {
+            "fr": "permanent à Moscou",
+            "en": "full-time official in Moscow",
+            "de": "hauptamtlicher Funktionär in Moskau",
+            "draft": ["en", "de"]
+          }
+        },
+        {
+          "org": "yugoslav-partisans",
+          "from": {"date": "1941"},
+          "to": {"date": "1945"},
+          "role": {
+            "fr": "commandant suprême",
+            "en": "supreme commander",
+            "de": "Oberbefehlshaber",
+            "draft": ["en", "de"]
+          }
+        }
+      ],
+      "wikidata": "Q915",
+      "sources": [{"ref": "wp-en-josip-broz-tito"}],
       "status": "draft"
     },
     {
@@ -15742,6 +15802,204 @@
       "name": {"fr": "Bülent Ecevit", "en": "Bülent Ecevit", "de": "Bülent Ecevit", "draft": ["en", "de"]},
       "born": {"date": "1925"},
       "died": {"date": "2006-11-05"},
+      "status": "draft"
+    },
+    {
+      "id": "svetozar-markovic",
+      "name": {
+        "fr": "Svetozar Marković",
+        "en": "Svetozar Marković",
+        "de": "Svetozar Marković",
+        "draft": ["en", "de"]
+      },
+      "born": {"date": "1846"},
+      "died": {"date": "1875"},
+      "status": "draft"
+    },
+    {
+      "id": "dimitrije-tucovic",
+      "name": {
+        "fr": "Dimitrije Tucović",
+        "en": "Dimitrije Tucović",
+        "de": "Dimitrije Tucović",
+        "draft": ["en", "de"]
+      },
+      "born": {"date": "1881"},
+      "died": {"date": "1914"},
+      "status": "draft"
+    },
+    {
+      "id": "stjepan-radic",
+      "name": {"fr": "Stjepan Radić", "en": "Stjepan Radić", "de": "Stjepan Radić", "draft": ["en", "de"]},
+      "born": {"date": "1871"},
+      "died": {"date": "1928-08-08"},
+      "status": "draft"
+    },
+    {
+      "id": "alexander-i-of-yugoslavia",
+      "name": {
+        "fr": "Alexandre Ier de Yougoslavie",
+        "en": "Alexander I of Yugoslavia",
+        "de": "Alexander I. (Jugoslawien)",
+        "draft": ["en", "de"]
+      },
+      "died": {"date": "1934-10-09"},
+      "status": "draft"
+    },
+    {
+      "id": "milan-gorkic",
+      "name": {"fr": "Milan Gorkić", "en": "Milan Gorkić", "de": "Milan Gorkić", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "vladko-macek",
+      "name": {"fr": "Vladko Maček", "en": "Vladko Maček", "de": "Vladko Maček", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "ante-pavelic",
+      "name": {"fr": "Ante Pavelić", "en": "Ante Pavelić", "de": "Ante Pavelić", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "draza-mihailovic",
+      "name": {
+        "fr": "Draža Mihailović",
+        "en": "Draža Mihailović",
+        "de": "Draža Mihailović",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "milovan-djilas",
+      "name": {"fr": "Milovan Djilas", "en": "Milovan Djilas", "de": "Milovan Đilas", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "aleksandar-rankovic",
+      "name": {
+        "fr": "Aleksandar Ranković",
+        "en": "Aleksandar Ranković",
+        "de": "Aleksandar Ranković",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "edvard-kardelj",
+      "name": {
+        "fr": "Edvard Kardelj",
+        "en": "Edvard Kardelj",
+        "de": "Edvard Kardelj",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "savka-dabcevic-kucar",
+      "name": {
+        "fr": "Savka Dabčević-Kučar",
+        "en": "Savka Dabčević-Kučar",
+        "de": "Savka Dabčević-Kučar",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "miko-tripalo",
+      "name": {"fr": "Miko Tripalo", "en": "Miko Tripalo", "de": "Miko Tripalo", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "slobodan-milosevic",
+      "name": {
+        "fr": "Slobodan Milošević",
+        "en": "Slobodan Milošević",
+        "de": "Slobodan Milošević",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "ivan-stambolic",
+      "name": {
+        "fr": "Ivan Stambolić",
+        "en": "Ivan Stambolić",
+        "de": "Ivan Stambolić",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "ante-markovic",
+      "name": {"fr": "Ante Marković", "en": "Ante Marković", "de": "Ante Marković", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "milan-kucan",
+      "name": {"fr": "Milan Kučan", "en": "Milan Kučan", "de": "Milan Kučan", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "franjo-tudjman",
+      "name": {"fr": "Franjo Tuđman", "en": "Franjo Tuđman", "de": "Franjo Tuđman", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "alija-izetbegovic",
+      "name": {
+        "fr": "Alija Izetbegović",
+        "en": "Alija Izetbegović",
+        "de": "Alija Izetbegović",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "vojislav-kostunica",
+      "name": {
+        "fr": "Vojislav Koštunica",
+        "en": "Vojislav Koštunica",
+        "de": "Vojislav Koštunica",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "ivan-subasic",
+      "name": {"fr": "Ivan Šubašić", "en": "Ivan Šubašić", "de": "Ivan Šubašić", "draft": ["en", "de"]},
+      "status": "draft"
+    },
+    {
+      "id": "zikica-jovanovic-spanac",
+      "name": {
+        "fr": "Žikica Jovanović Španac",
+        "en": "Žikica Jovanović Španac",
+        "de": "Žikica Jovanović Španac",
+        "draft": ["en", "de"]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "milorad-draskovic",
+      "name": {
+        "fr": "Milorad Drašković",
+        "en": "Milorad Drašković",
+        "de": "Milorad Drašković",
+        "draft": ["en", "de"]
+      },
+      "died": {"date": "1921-07-21"},
+      "status": "draft"
+    },
+    {
+      "id": "juro-kerosevic",
+      "name": {
+        "fr": "Juro Kerošević",
+        "en": "Juro Kerošević",
+        "de": "Juro Kerošević",
+        "draft": ["en", "de"]
+      },
       "status": "draft"
     }
   ]

@@ -3553,6 +3553,65 @@
       "authors": ["ghassan-kanafani"],
       "date": {"date": "1963"},
       "status": "draft"
+    },
+    {
+      "id": "radenik",
+      "title": {"fr": "Radenik", "en": "Radenik", "de": "Radenik"},
+      "type": "newspaper",
+      "authors": ["svetozar-markovic"],
+      "date": {"date": "1871"},
+      "status": "draft"
+    },
+    {
+      "id": "serbia-and-albania",
+      "title": {
+        "orig": "sr",
+        "sr": "Србија и Арбанија",
+        "fr": "La Serbie et l'Albanie",
+        "en": "Serbia and Albania",
+        "de": "Serbien und Albanien",
+        "draft": ["en", "de"]
+      },
+      "type": "book",
+      "authors": ["dimitrije-tucovic"],
+      "date": {"date": "1914"},
+      "status": "draft"
+    },
+    {
+      "id": "the-new-class",
+      "title": {
+        "orig": "sr",
+        "sr": "Нова класа",
+        "fr": "La Nouvelle Classe",
+        "en": "The New Class",
+        "de": "Die neue Klasse",
+        "draft": ["en", "de"]
+      },
+      "type": "book",
+      "authors": ["milovan-djilas"],
+      "date": {"date": "1957"},
+      "status": "draft"
+    },
+    {
+      "id": "praxis-journal",
+      "title": {"fr": "Praxis", "en": "Praxis", "de": "Praxis"},
+      "type": "newspaper",
+      "organizations": ["praxis-school"],
+      "date": {"date": "1964"},
+      "status": "draft"
+    },
+    {
+      "id": "sanu-memorandum",
+      "title": {
+        "fr": "Mémorandum de l'Académie serbe",
+        "en": "SANU Memorandum",
+        "de": "SANU-Memorandum",
+        "draft": ["en", "de"]
+      },
+      "type": "other",
+      "organizations": ["sanu"],
+      "date": {"date": "1986"},
+      "status": "draft"
     }
   ]
 }

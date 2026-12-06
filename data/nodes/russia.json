@@ -4388,7 +4388,12 @@
         "de": "Als Antwort auf den Marshallplan versammelt Moskau die kommunistischen Parteien Europas in einem Informationsbüro, das Gleichschaltung durchsetzt; Titos Jugoslawien wird im Juni 1948 ausgeschlossen.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1945-late-stalinism"}, {"id": "1945-peoples-democracies"}],
+      "parents": [
+        {"id": "1945-late-stalinism"},
+        {"id": "1945-peoples-democracies"},
+        {"id": "1945-peoples-republic"},
+        {"id": "yugoslavia-great-powers-and-non-alignment"}
+      ],
       "persons": ["stalin", "tito"],
       "organizations": ["cominform"],
       "sources": [{"ref": "wp-en-timeline-of-russian-history"}],

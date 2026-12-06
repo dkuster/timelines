@@ -4635,6 +4635,114 @@
       "status": "draft",
       "provenance": {"by": "claude", "date": "2026-12-02"},
       "justification": "L'état d'urgence décrété après le putsch manqué encadre le référendum sur le régime présidentiel."
+    },
+    {
+      "id": "1921-assassination-of-milorad-draskovic-causes-1921-law-on-the-protection-of-the-state",
+      "from": "node:1921-assassination-of-milorad-draskovic",
+      "to": "node:1921-law-on-the-protection-of-the-state",
+      "type": "causes",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "L'attentat sert de prétexte immédiat à la loi qui met le parti communiste hors la loi."
+    },
+    {
+      "id": "1941-march-27-coup-causes-1941-april-war",
+      "from": "node:1941-march-27-coup",
+      "to": "node:1941-april-war",
+      "type": "causes",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Le renversement du gouvernement signataire du pacte décide Hitler à envahir la Yougoslavie."
+    },
+    {
+      "id": "1943-second-session-of-avnoj-leads-to-1945-proclamation-of-the-federal-peoples-republic",
+      "from": "node:1943-second-session-of-avnoj",
+      "to": "node:1945-proclamation-of-the-federal-peoples-republic",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Les décisions de Jajce (pouvoir de l'AVNOJ, refus du retour du roi, fédération) sont consacrées par la proclamation de 1945."
+    },
+    {
+      "id": "1947-bled-agreement-and-balkan-federation-leads-to-1948-tito-stalin-split",
+      "from": "node:1947-bled-agreement-and-balkan-federation",
+      "to": "node:1948-tito-stalin-split",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Le projet de fédération balkanique mené sans Moscou est l'un des griefs de Staline qui conduisent à la rupture."
+    },
+    {
+      "id": "1948-tito-stalin-split-causes-1949-goli-otok-camp",
+      "from": "node:1948-tito-stalin-split",
+      "to": "node:1949-goli-otok-camp",
+      "type": "causes",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Le camp est créé pour enfermer les partisans, réels ou supposés, de la résolution du Kominform."
+    },
+    {
+      "id": "1948-tito-stalin-split-leads-to-1950-workers-self-management-law",
+      "from": "node:1948-tito-stalin-split",
+      "to": "node:1950-workers-self-management-law",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Exclue du bloc, la direction yougoslave cherche une légitimité propre et la trouve dans l'autogestion opposée au modèle soviétique."
+    },
+    {
+      "id": "1961-belgrade-conference-of-non-aligned-countries-continues-1955-bandung-conference",
+      "from": "node:1961-belgrade-conference-of-non-aligned-countries",
+      "to": "node:1955-bandung-conference",
+      "type": "continues",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "La conférence de Belgrade prolonge Bandung en fondant un mouvement permanent des pays refusant les blocs."
+    },
+    {
+      "id": "1968-june-student-demonstrations-comparable-to-1968-may-68",
+      "from": "node:1968-june-student-demonstrations",
+      "to": "node:1968-may-68",
+      "type": "comparable_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Même année, même génération étudiante contestant l'ordre établi, l'une en régime bureaucratique, l'autre en régime capitaliste."
+    },
+    {
+      "id": "1956-hungarian-workers-councils-comparable-to-1950-workers-self-management-law",
+      "from": "node:1956-hungarian-workers-councils",
+      "to": "node:1950-workers-self-management-law",
+      "type": "comparable_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Deux formes de conseils ouvriers dans le bloc de l'Est : nés d'en bas contre la bureaucratie en Hongrie, octroyés d'en haut par elle en Yougoslavie."
+    },
+    {
+      "id": "1982-imf-austerity-causes-1987-strike-wave",
+      "from": "node:1982-imf-austerity",
+      "to": "node:1987-strike-wave",
+      "type": "causes",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Le gel des salaires et l'inflation imposés par les programmes d'austérité déclenchent la vague de grèves."
+    },
+    {
+      "id": "1986-sanu-memorandum-influences-1987-eighth-session-of-the-serbian-league-of-communists",
+      "from": "node:1986-sanu-memorandum",
+      "to": "node:1987-eighth-session-of-the-serbian-league-of-communists",
+      "type": "influences",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "Milošević reprend le discours de victimisation serbe du mémorandum pour s'emparer du parti serbe."
+    },
+    {
+      "id": "2000-kolubara-miners-strike-leads-to-2000-overthrow-of-slobodan-milosevic",
+      "from": "node:2000-kolubara-miners-strike",
+      "to": "node:2000-overthrow-of-slobodan-milosevic",
+      "type": "leads_to",
+      "status": "draft",
+      "provenance": {"by": "claude", "date": "2026-12-06"},
+      "justification": "La grève des mines qui fournissent l'électricité du pays paralyse le régime et ouvre la voie à la marche sur Belgrade."
     }
   ]
 }

@@ -881,7 +881,9 @@
       "parents": [
         {"id": "1867-dual-monarchy-and-labour-movement"},
         {"id": "1867-dual-monarchy-in-hungary"},
-        {"id": "world-states"}
+        {"id": "world-states"},
+        {"id": "1804-south-slavs-between-empires"},
+        {"id": "yugoslavia-great-powers-and-non-alignment"}
       ],
       "persons": ["franz-joseph"],
       "places": ["sarajevo"],
@@ -926,7 +928,8 @@
       "parents": [
         {"id": "1867-dual-monarchy-and-labour-movement"},
         {"id": "1867-dual-monarchy-in-hungary"},
-        {"id": "world-wars"}
+        {"id": "world-wars"},
+        {"id": "1804-south-slavs-between-empires"}
       ],
       "persons": ["franz-ferdinand", "gavrilo-princip"],
       "places": ["sarajevo"],
@@ -1043,7 +1046,9 @@
       },
       "parents": [
         {"id": "1914-world-war-and-collapse-of-the-empire"},
-        {"id": "1914-hungary-in-the-first-world-war"}
+        {"id": "1914-hungary-in-the-first-world-war"},
+        {"id": "1804-south-slavs-between-empires"},
+        {"id": "yugoslavia-labour-and-left"}
       ],
       "places": ["kotor"],
       "status": "draft"

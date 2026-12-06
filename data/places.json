@@ -10123,6 +10123,383 @@
       "country": "SY",
       "coords": {"lat": 36.85, "lon": 40.07},
       "status": "draft"
+    },
+    {
+      "id": "zagreb",
+      "name": {"fr": "Zagreb", "en": "Zagreb", "de": "Zagreb", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "HR",
+      "coords": {"lat": 45.81, "lon": 15.98},
+      "status": "draft"
+    },
+    {
+      "id": "ljubljana",
+      "name": {"fr": "Ljubljana", "en": "Ljubljana", "de": "Laibach", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "SI",
+      "coords": {"lat": 46.05, "lon": 14.51},
+      "status": "draft"
+    },
+    {
+      "id": "skopje",
+      "name": {"fr": "Skopje", "en": "Skopje", "de": "Skopje", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "MK",
+      "coords": {"lat": 42.0, "lon": 21.43},
+      "status": "draft"
+    },
+    {
+      "id": "pristina",
+      "name": {"fr": "Pristina", "en": "Pristina", "de": "Pristina", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "XK",
+      "coords": {"lat": 42.66, "lon": 21.16},
+      "status": "draft"
+    },
+    {
+      "id": "kosovo",
+      "name": {"fr": "Kosovo", "en": "Kosovo", "de": "Kosovo", "draft": ["en", "de"]},
+      "kind": "region",
+      "country": "XK",
+      "coords": {"lat": 42.58, "lon": 20.89},
+      "status": "draft"
+    },
+    {
+      "id": "montenegro",
+      "name": {"fr": "Monténégro", "en": "Montenegro", "de": "Montenegro", "draft": ["en", "de"]},
+      "kind": "country",
+      "country": "ME",
+      "coords": {"lat": 42.78, "lon": 19.25},
+      "status": "draft"
+    },
+    {
+      "id": "croatia",
+      "name": {"fr": "Croatie", "en": "Croatia", "de": "Kroatien", "draft": ["en", "de"]},
+      "kind": "country",
+      "country": "HR",
+      "coords": {"lat": 45.45, "lon": 16.3},
+      "status": "draft"
+    },
+    {
+      "id": "slovenia",
+      "name": {"fr": "Slovénie", "en": "Slovenia", "de": "Slowenien", "draft": ["en", "de"]},
+      "kind": "country",
+      "country": "SI",
+      "coords": {"lat": 46.12, "lon": 14.82},
+      "status": "draft"
+    },
+    {
+      "id": "bosnia-and-herzegovina",
+      "name": {
+        "fr": "Bosnie-Herzégovine",
+        "en": "Bosnia and Herzegovina",
+        "de": "Bosnien und Herzegowina",
+        "draft": ["en", "de"]
+      },
+      "kind": "country",
+      "country": "BA",
+      "coords": {"lat": 44.17, "lon": 17.79},
+      "status": "draft"
+    },
+    {
+      "id": "north-macedonia",
+      "name": {
+        "fr": "Macédoine du Nord",
+        "en": "North Macedonia",
+        "de": "Nordmazedonien",
+        "draft": ["en", "de"]
+      },
+      "kind": "country",
+      "country": "MK",
+      "coords": {"lat": 41.6, "lon": 21.7},
+      "status": "draft"
+    },
+    {
+      "id": "serbia",
+      "name": {"fr": "Serbie", "en": "Serbia", "de": "Serbien", "draft": ["en", "de"]},
+      "kind": "country",
+      "country": "RS",
+      "coords": {"lat": 44.02, "lon": 20.92},
+      "status": "draft"
+    },
+    {
+      "id": "sremski-karlovci",
+      "name": {
+        "fr": "Sremski Karlovci",
+        "en": "Sremski Karlovci",
+        "de": "Sremski Karlovci",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "country": "RS",
+      "coords": {"lat": 45.2, "lon": 19.93},
+      "status": "draft"
+    },
+    {
+      "id": "takovo",
+      "name": {"fr": "Takovo", "en": "Takovo", "de": "Takovo", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "RS",
+      "coords": {"lat": 44.03, "lon": 20.41},
+      "status": "draft"
+    },
+    {
+      "id": "nevesinje",
+      "name": {"fr": "Nevesinje", "en": "Nevesinje", "de": "Nevesinje", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "BA",
+      "coords": {"lat": 43.26, "lon": 18.11},
+      "status": "draft"
+    },
+    {
+      "id": "kragujevac",
+      "name": {"fr": "Kragujevac", "en": "Kragujevac", "de": "Kragujevac", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "RS",
+      "coords": {"lat": 44.01, "lon": 20.91},
+      "status": "draft"
+    },
+    {
+      "id": "zajecar",
+      "name": {"fr": "Zaječar", "en": "Zaječar", "de": "Zaječar", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "RS",
+      "coords": {"lat": 43.9, "lon": 22.28},
+      "status": "draft"
+    },
+    {
+      "id": "nis",
+      "name": {"fr": "Niš", "en": "Niš", "de": "Niš", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "RS",
+      "coords": {"lat": 43.32, "lon": 21.9},
+      "status": "draft"
+    },
+    {
+      "id": "corfu",
+      "name": {"fr": "Corfou", "en": "Corfu", "de": "Korfu", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "GR",
+      "coords": {"lat": 39.62, "lon": 19.92},
+      "status": "draft"
+    },
+    {
+      "id": "husino",
+      "name": {"fr": "Husino", "en": "Husino", "de": "Husino", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "BA",
+      "coords": {"lat": 44.52, "lon": 18.75},
+      "status": "draft"
+    },
+    {
+      "id": "vukovar",
+      "name": {"fr": "Vukovar", "en": "Vukovar", "de": "Vukovar", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "HR",
+      "coords": {"lat": 45.35, "lon": 19.0},
+      "status": "draft"
+    },
+    {
+      "id": "bela-crkva-krupanj",
+      "name": {
+        "fr": "Bela Crkva (Krupanj)",
+        "en": "Bela Crkva (Krupanj)",
+        "de": "Bela Crkva (Krupanj)",
+        "draft": ["en", "de"]
+      },
+      "kind": "city",
+      "country": "RS",
+      "coords": {"lat": 44.39, "lon": 19.4},
+      "status": "draft"
+    },
+    {
+      "id": "uzice",
+      "name": {"fr": "Užice", "en": "Užice", "de": "Užice", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "RS",
+      "coords": {"lat": 43.86, "lon": 19.85},
+      "status": "draft"
+    },
+    {
+      "id": "rudo",
+      "name": {"fr": "Rudo", "en": "Rudo", "de": "Rudo", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "BA",
+      "coords": {"lat": 43.62, "lon": 19.37},
+      "status": "draft"
+    },
+    {
+      "id": "bihac",
+      "name": {"fr": "Bihać", "en": "Bihać", "de": "Bihać", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "BA",
+      "coords": {"lat": 44.82, "lon": 15.87},
+      "status": "draft"
+    },
+    {
+      "id": "jablanica",
+      "name": {"fr": "Jablanica", "en": "Jablanica", "de": "Jablanica", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "BA",
+      "coords": {"lat": 43.66, "lon": 17.76},
+      "status": "draft"
+    },
+    {
+      "id": "tjentiste",
+      "name": {"fr": "Tjentište", "en": "Tjentište", "de": "Tjentište", "draft": ["en", "de"]},
+      "kind": "site",
+      "country": "BA",
+      "coords": {"lat": 43.35, "lon": 18.69},
+      "status": "draft"
+    },
+    {
+      "id": "jajce",
+      "name": {"fr": "Jajce", "en": "Jajce", "de": "Jajce", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "BA",
+      "coords": {"lat": 44.34, "lon": 17.27},
+      "status": "draft"
+    },
+    {
+      "id": "drvar",
+      "name": {"fr": "Drvar", "en": "Drvar", "de": "Drvar", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "BA",
+      "coords": {"lat": 44.37, "lon": 16.38},
+      "status": "draft"
+    },
+    {
+      "id": "jasenovac-camp",
+      "name": {
+        "fr": "Camp de Jasenovac",
+        "en": "Jasenovac camp",
+        "de": "KZ Jasenovac",
+        "draft": ["en", "de"]
+      },
+      "kind": "site",
+      "country": "HR",
+      "coords": {"lat": 45.27, "lon": 16.91},
+      "status": "draft"
+    },
+    {
+      "id": "bleiburg",
+      "name": {"fr": "Bleiburg", "en": "Bleiburg", "de": "Bleiburg", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "AT",
+      "coords": {"lat": 46.59, "lon": 14.8},
+      "status": "draft"
+    },
+    {
+      "id": "goli-otok",
+      "name": {"fr": "Goli otok", "en": "Goli otok", "de": "Goli otok", "draft": ["en", "de"]},
+      "kind": "region",
+      "country": "HR",
+      "coords": {"lat": 44.84, "lon": 14.82},
+      "status": "draft"
+    },
+    {
+      "id": "trbovlje",
+      "name": {"fr": "Trbovlje", "en": "Trbovlje", "de": "Trbovlje", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "SI",
+      "coords": {"lat": 46.15, "lon": 15.05},
+      "status": "draft"
+    },
+    {
+      "id": "brijuni",
+      "name": {"fr": "Brioni", "en": "Brijuni", "de": "Brijuni", "draft": ["en", "de"]},
+      "kind": "region",
+      "country": "HR",
+      "coords": {"lat": 44.91, "lon": 13.76},
+      "status": "draft"
+    },
+    {
+      "id": "karadjordjevo",
+      "name": {"fr": "Karađorđevo", "en": "Karađorđevo", "de": "Karađorđevo", "draft": ["en", "de"]},
+      "kind": "site",
+      "country": "RS",
+      "coords": {"lat": 45.3, "lon": 19.27},
+      "status": "draft"
+    },
+    {
+      "id": "labin",
+      "name": {"fr": "Labin", "en": "Labin", "de": "Labin", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "HR",
+      "coords": {"lat": 45.09, "lon": 14.12},
+      "status": "draft"
+    },
+    {
+      "id": "trepca-mine",
+      "name": {"fr": "Mine de Trepča", "en": "Trepča mine", "de": "Bergwerk Trepča", "draft": ["en", "de"]},
+      "kind": "site",
+      "country": "XK",
+      "coords": {"lat": 42.92, "lon": 20.93},
+      "status": "draft"
+    },
+    {
+      "id": "gazimestan",
+      "name": {"fr": "Gazimestan", "en": "Gazimestan", "de": "Gazimestan", "draft": ["en", "de"]},
+      "kind": "site",
+      "country": "XK",
+      "coords": {"lat": 42.69, "lon": 21.12},
+      "status": "draft"
+    },
+    {
+      "id": "knin",
+      "name": {"fr": "Knin", "en": "Knin", "de": "Knin", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "HR",
+      "coords": {"lat": 44.04, "lon": 16.2},
+      "status": "draft"
+    },
+    {
+      "id": "dayton",
+      "name": {"fr": "Dayton", "en": "Dayton", "de": "Dayton", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "US",
+      "coords": {"lat": 39.76, "lon": -84.19},
+      "status": "draft"
+    },
+    {
+      "id": "racak",
+      "name": {"fr": "Račak", "en": "Račak", "de": "Račak", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "XK",
+      "coords": {"lat": 42.43, "lon": 21.02},
+      "status": "draft"
+    },
+    {
+      "id": "lazarevac",
+      "name": {"fr": "Lazarevac", "en": "Lazarevac", "de": "Lazarevac", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "RS",
+      "coords": {"lat": 44.38, "lon": 20.26},
+      "status": "draft"
+    },
+    {
+      "id": "tetovo",
+      "name": {"fr": "Tetovo", "en": "Tetovo", "de": "Tetovo", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "MK",
+      "coords": {"lat": 42.01, "lon": 20.97},
+      "status": "draft"
+    },
+    {
+      "id": "ohrid",
+      "name": {"fr": "Ohrid", "en": "Ohrid", "de": "Ohrid", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "MK",
+      "coords": {"lat": 41.12, "lon": 20.8},
+      "status": "draft"
+    },
+    {
+      "id": "kumrovec",
+      "name": {"fr": "Kumrovec", "en": "Kumrovec", "de": "Kumrovec", "draft": ["en", "de"]},
+      "kind": "city",
+      "country": "HR",
+      "coords": {"lat": 46.08, "lon": 15.68},
+      "status": "draft"
     }
   ]
 }

@@ -501,7 +501,10 @@
         "de": "Vom Hof unterstützt, fällt der Banus von Kroatien mit 50.000 Mann in Ungarn ein; das junge ungarische Heer stoppt ihn bei Pákozd, und der offene Krieg mit Wien beginnt.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1848-hungarian-revolution-and-war-of-independence"}],
+      "parents": [
+        {"id": "1848-hungarian-revolution-and-war-of-independence"},
+        {"id": "1804-south-slavs-between-empires"}
+      ],
       "persons": ["josip-jelacic"],
       "places": ["pakozd"],
       "sources": [{"ref": "wp-en-hungarian-revolution-of-1848"}],
@@ -1281,7 +1284,10 @@
         "de": "Unter dem Vorwand der Partisanenbekämpfung ermorden ungarische Truppen und Gendarmen in der besetzten Batschka rund 3000 Serben und Juden.",
         "draft": ["en", "de"]
       },
-      "parents": [{"id": "1941-war-occupation-and-holocaust-in-hungary"}],
+      "parents": [
+        {"id": "1941-war-occupation-and-holocaust-in-hungary"},
+        {"id": "1941-occupation-war-and-revolution"}
+      ],
       "places": ["novi-sad"],
       "sources": [{"ref": "wp-en-hungary-in-world-war-ii"}],
       "status": "draft"
